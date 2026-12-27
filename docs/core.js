@@ -78,7 +78,7 @@ const ReplicateMap = (() => {
   }
   function read(text, mapping) {
     const h = headers(text);
-    const keys = ["donor", "condition", "type", "count", "id"];
+    const keys = ["donor", "condition", "type", "count", "id", "batch"];
     const cols = keys.map((k) => mapping[k] || null);
     check(cols[0] && cols[1], "Choose donor and condition columns.");
     const selected = cols.filter(Boolean);
@@ -111,8 +111,10 @@ const ReplicateMap = (() => {
           h.length +
           ".",
       );
-      const [d, c, t = "All cells", n = "1", id] = indices.map((j) => row[j]);
-      for (const field of [d, c, t, id]) {
+      const [d, c, t = "All cells", n = "1", id, batch] = indices.map(
+        (j) => row[j],
+      );
+      for (const field of [d, c, t, id, batch]) {
         if (field === undefined) continue;
         check(
           !/^(?:|na|n\/a|null|nan|none|<na>)$/i.test(field) &&
@@ -139,20 +141,142 @@ const ReplicateMap = (() => {
       );
       conditions.add(c);
       if (!types.has(t)) types.set(t, new Map());
-      const donors = types.get(t);
-      if (!donors.has(d)) donors.set(d, new Map());
-      const values = donors.get(d);
-      values.set(c, (values.get(c) || 0) + cells);
       check(
         types.size <= 3000 && conditions.size <= 500,
         "Too many cell types or conditions. Check the column mapping.",
       );
+      const donors = types.get(t);
+      if (!donors.has(d)) donors.set(d, new Map());
+      const values = donors.get(d);
+      if (!cells) continue;
+      const prev = values.get(c);
+      check(
+        !prev || prev.batch === batch,
+        "Data row " +
+          rows +
+          " combines batches within a donor, condition and cell type. This model needs one batch per profile. Use a multi-library model or omit batch for coverage only.",
+      );
+      values.set(c, { cells: (prev?.cells || 0) + cells, batch });
     }
     check(
       conditions.size >= 2,
       "Choose a column with at least two conditions.",
     );
     return { mapping, rows, total, types, conditions: [...conditions].sort() };
+  }
+  function auditDesign(counts, paired, minimum, adjusted) {
+    const edges = [];
+    const nodes = new Map();
+    function vertex(batch) {
+      if (!nodes.has(batch))
+        nodes.set(batch, {
+          links: [],
+          depth: -1,
+          level: 0,
+          crossings: 0,
+          sum: 0,
+        });
+      return nodes.get(batch);
+    }
+    for (const d of counts) {
+      const x = d.x >= minimum,
+        y = d.y >= minimum;
+      if (paired ? !(x && y) : !(x || y)) continue;
+      const u = vertex(paired ? d.batchA : null);
+      const v = vertex(paired || y ? d.batchB : d.batchA);
+      const edge = { id: d.id, u, v, weight: Number(y) };
+      u.links.push(edge);
+      v.links.push(edge);
+      edges.push(edge);
+    }
+    let forest = 0,
+      energy = 0,
+      violations = 0,
+      only;
+    const order = [];
+    for (const root of nodes.values()) {
+      if (root.depth >= 0) continue;
+      root.depth = 0;
+      const stack = [root];
+      order.push(root);
+      while (stack.length) {
+        const u = stack[stack.length - 1];
+        const e = u.links.pop();
+        if (!e) {
+          stack.pop();
+          continue;
+        }
+        if (e.visited) continue;
+        e.visited = true;
+        const v = e.u === u ? e.v : e.u;
+        const step = e.u === u ? e.weight : -e.weight;
+        if (v.depth < 0) {
+          forest++;
+          v.parent = u;
+          v.edge = e;
+          v.depth = u.depth + 1;
+          v.level = u.level + step;
+          order.push(v);
+          stack.push(v);
+        } else {
+          const defect = u.level + step - v.level;
+          if (defect) {
+            violations++;
+            only = e.id;
+          }
+          energy += defect * defect;
+          u.crossings++;
+          v.crossings--;
+          u.sum += defect;
+          v.sum -= defect;
+        }
+      }
+    }
+    const estimable = energy !== 0;
+    const critical = violations === 1 ? [only] : [];
+    if (estimable) {
+      for (let i = order.length - 1; i >= 0; i--) {
+        const v = order[i];
+        if (!v.parent) continue;
+        if (
+          v.crossings > 0 &&
+          BigInt(v.crossings) * BigInt(energy) === BigInt(v.sum) ** 2n
+        )
+          critical.push(v.edge.id);
+        v.parent.sum += v.sum;
+        v.parent.crossings += v.crossings;
+      }
+    }
+    const profiles = edges.length * (paired ? 2 : 1);
+    const rank = (paired ? edges.length : 0) + forest + Number(estimable);
+    const batchLevels = adjusted
+      ? nodes.size - Number(!paired && nodes.size > 0)
+      : 0;
+    const redundant = paired ? Math.max(0, batchLevels - 1 - forest) : 0;
+    const residualDf = profiles - rank;
+    const both = paired
+      ? edges.length > 0
+      : edges.some((e) => e.weight) && edges.some((e) => !e.weight);
+    const status = !both
+      ? "missing"
+      : !estimable
+        ? "confounded"
+        : !residualDf
+          ? "saturated"
+          : critical.length
+            ? "fragile"
+            : "supported";
+    return {
+      status,
+      estimable,
+      profiles,
+      rank,
+      residualDf,
+      batchLevels,
+      redundant,
+      criticalCount: critical.length,
+      critical: critical.sort(),
+    };
   }
   function compare(input, { a, b, design, minimum = 10, target = 3 }) {
     check(
@@ -172,13 +296,20 @@ const ReplicateMap = (() => {
     for (const [name, donors] of input.types) {
       const counts = [];
       for (const [id, v] of donors) {
-        const x = v.get(a) || 0,
-          y = v.get(b) || 0;
+        const x = v.get(a)?.cells || 0,
+          y = v.get(b)?.cells || 0;
         if (!x && !y) continue;
         const seen = (groups.get(id) || 0) | (x ? 1 : 0) | (y ? 2 : 0);
         groups.set(id, seen);
         cells += x + y;
-        counts.push({ id, x, y });
+        counts.push({
+          id,
+          x,
+          y,
+          ...(input.mapping.batch
+            ? { batchA: v.get(a)?.batch, batchB: v.get(b)?.batch }
+            : {}),
+        });
       }
       if (counts.length) items.push({ name, counts });
     }
@@ -220,12 +351,13 @@ const ReplicateMap = (() => {
           baseline: support.length,
           ceiling: support[target - 1] ?? null,
           meets: n >= target,
+          audit: auditDesign(counts, paired, minimum, !!input.mapping.batch),
           counts,
         };
       })
       .sort((x, y) => y.cells - x.cells || (x.name < y.name ? -1 : 1));
     return {
-      version: "1.0.0",
+      version: "1.1.0",
       mapping: input.mapping,
       rows: input.rows,
       total: input.total,
@@ -245,8 +377,55 @@ const ReplicateMap = (() => {
     return {
       ...rest,
       donors: ids.length,
-      results: results.map(({ counts, ...r }) => r),
+      results: results.map(
+        ({ counts, audit: { critical, ...audit }, ...r }) => ({ ...r, audit }),
+      ),
     };
+  }
+  const safe = (value) =>
+    '"' +
+    String(value ?? "")
+      .replace(/^[\s]*[=+@-]/, (m) => "'" + m)
+      .replaceAll('"', '""') +
+    '"';
+  function roster(report) {
+    const lines = [
+      "cell_type,donor,condition,batch,cells,design,min_cells,decision,essential_donor",
+    ];
+    const { a, b, design, minimum } = report;
+    for (const r of report.results) {
+      const ids = new Set(r.audit.critical);
+      for (const d of r.counts) {
+        for (const [condition, batch, count, other] of [
+          [a, d.batchA, d.x, d.y],
+          [b, d.batchB, d.y, d.x],
+        ]) {
+          if (!count) continue;
+          const decision =
+            count < minimum
+              ? "below_cutoff"
+              : design === "paired" && other < minimum
+                ? "incomplete_pair"
+                : "retained";
+          lines.push(
+            [
+              r.name,
+              d.id,
+              condition,
+              batch,
+              count,
+              design,
+              minimum,
+              decision,
+              ids.has(d.id),
+            ]
+              .map(safe)
+              .join(","),
+          );
+        }
+      }
+    }
+    return lines.join("\r\n") + "\r\n";
   }
   function csv(report) {
     const keys = [
@@ -259,12 +438,6 @@ const ReplicateMap = (() => {
       "ceiling",
       "meets",
     ];
-    const safe = (value) =>
-      '"' +
-      String(value ?? "")
-        .replace(/^[\s]*[=+@-]/, (m) => "'" + m)
-        .replaceAll('"', '""') +
-      '"';
     const { a, b, design, minimum, target } = report;
     return (
       [
@@ -282,6 +455,15 @@ const ReplicateMap = (() => {
           "support_at_one_cell",
           "max_min_cells_for_target",
           "meets_target",
+          "batch_column",
+          "model_status",
+          "estimable",
+          "profiles",
+          "rank",
+          "residual_df",
+          "batch_levels",
+          "redundant_batch_columns",
+          "critical_donors",
         ],
         ...report.results.map((r) => [
           a,
@@ -290,6 +472,15 @@ const ReplicateMap = (() => {
           minimum,
           target,
           ...keys.map((k) => r[k]),
+          report.mapping.batch,
+          r.audit.status,
+          r.audit.estimable,
+          r.audit.profiles,
+          r.audit.rank,
+          r.audit.residualDf,
+          r.audit.batchLevels,
+          r.audit.redundant,
+          r.audit.criticalCount,
         ]),
       ]
         .map((row) => row.map(safe).join(","))
@@ -303,6 +494,6 @@ const ReplicateMap = (() => {
     check(row, "Include at least one data row.");
     return row;
   }
-  return { firstRow, headers, read, compare, summary, csv };
+  return { roster, firstRow, headers, read, compare, summary, csv };
 })();
 if (typeof module !== "undefined") module.exports = ReplicateMap;

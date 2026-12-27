@@ -157,3 +157,57 @@ test("cutoff boundary agrees with direct enumeration across paired and independe
       }
     }
 });
+const batchMap = { ...basic, batch: "k" };
+function pairedRuns(edges) {
+  const rows = edges.flatMap(([a, b], i) => [i + ",A," + a, i + ",B," + b]);
+  return compare(read(["d,c,k", ...rows].join("\n"), batchMap), spec).results[0]
+    .audit;
+}
+test("a shared batch across groups can still be confounded after pairing", () => {
+  const a = pairedRuns(["ab", "bc", "ab", "bc"]);
+  assert.equal(a.status, "confounded");
+  assert.equal(a.residualDf, 2);
+  const b = pairedRuns(["ab", "bc", "ac", "ab", "bc"]);
+  assert.equal(b.status, "fragile");
+  assert.deepEqual(b.critical, ["2"]);
+});
+test("disconnected batch terms can be redundant without masking condition", () => {
+  const a = pairedRuns(["aa", "bb", "cc"]);
+  assert.equal(a.redundant, 2);
+  assert.equal(a.status, "supported");
+  assert.equal(a.rank, 4);
+  assert.equal(a.residualDf, 2);
+});
+test("mixed-batch profile fails explicitly", () => {
+  assert.throws(
+    () => read("d,c,k\n1,A,x\n1,A,y\n1,B,z", batchMap),
+    /combines batches/,
+  );
+});
+test("summary excludes donor identifiers even when a donor anchors the comparison", () => {
+  const data = read("d,c,k\nsecret,A,x\n2,A,y\n3,B,x\n4,B,x", batchMap);
+  const report = compare(data, { ...spec, design: "independent" });
+  assert.deepEqual(report.results[0].audit.critical, ["secret"]);
+  assert.ok(!JSON.stringify(summary(report)).includes("secret"));
+  assert.ok(!csv(report).includes("secret"));
+});
+test("offline examples match their downloadable tables", () => {
+  const expected = ["islets", "simulation"]
+    .map(
+      (k) =>
+        "const " +
+        k +
+        " = `" +
+        fs.readFileSync("docs/" + k + ".csv", "utf8") +
+        "`\n",
+    )
+    .join("");
+  assert.equal(fs.readFileSync("docs/examples.js", "utf8"), expected);
+});
+test("donor roster distinguishes low, missing partner and retained profiles", () => {
+  const text = require("../docs/core.js").roster(compare(dataset, config));
+  const rows = text.split("\r\n").filter((x) => x.startsWith('"RGC"'));
+  assert.equal(rows.length, 6);
+  for (const decision of ["retained", "incomplete_pair", "below_cutoff"])
+    assert.equal(rows.filter((x) => x.includes(decision)).length, 2);
+});

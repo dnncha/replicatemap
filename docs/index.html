@@ -16,6 +16,7 @@
     <link rel="stylesheet" href="style.css" />
     <script defer src="core.js"></script>
     <script defer src="example.js"></script>
+    <script defer src="examples.js"></script>
     <script defer src="figure.js"></script>
     <script defer src="app.js"></script>
   </head>
@@ -43,8 +44,8 @@
         <div>
           <h1>How many donors remain?</h1>
           <p>
-            Check biological replication across cell types before comparing two
-            conditions.
+            See which cell types retain enough donors and where batch effects
+            block a comparison.
           </p>
         </div>
         <div class="upload">
@@ -55,6 +56,11 @@
           <small>CSV or TSV · Processed on this device</small>
         </div>
       </section>
+      <div class="demos" id="demos">
+        <b>Explore</b><button id="retinaDemo">Retina · paired</button
+        ><button id="isletsDemo">Islets · independent</button
+        ><button id="batchDemo">Batch effects · simulated</button>
+      </div>
       <section class="paper" aria-label="Comparison settings">
         <div class="bar">
           <div>
@@ -88,6 +94,7 @@
           <div id="outcome" aria-live="polite"></div>
         </div>
       </section>
+      <div id="auditSummary" aria-live="polite"></div>
       <p class="hint" id="hint"></p>
       <div class="layout">
         <section class="paper matrix">
@@ -105,12 +112,16 @@
               <option value="lost">Lost at cutoff</option>
               <option value="below">Below target</option>
               <option value="met">Meet target</option>
+              <option value="issues">Model warnings</option>
+              <option value="fragile">Essential donors</option>
+              <option value="confounded">Confounded</option>
             </select>
           </div>
           <div class="legend">
             <span class="key a" id="a"></span><span class="key b" id="b"></span
-            ><span class="key low">Below cutoff</span
-            ><span>– &nbsp;No cells</span>
+            ><span id="low" class="key low">Below cutoff</span
+            ><span id="zero">– &nbsp;No cells</span
+            ><button id="view">Overview</button>
           </div>
           <div
             class="scroll"
@@ -126,7 +137,7 @@
       </div>
       <div id="citation"></div>
       <footer>
-        ReplicateMap 1.0.0 · MIT licensed
+        ReplicateMap 1.1.0 · MIT licensed
         <a
           href="https://github.com/dnncha/replicatemap#command-line"
           target="_blank"
@@ -181,6 +192,7 @@
             <label>Donor ID<select id="donor"></select></label
             ><label>Condition<select id="condition"></select></label
             ><label>Cell type<select id="type"></select></label
+            ><label>Batch or site (optional)<select id="batch"></select></label
             ><label id="countLabel"
               >Number of cells<select id="count"></select></label
             ><label id="idLabel">Unique cell ID<select id="id"></select></label>
@@ -229,11 +241,12 @@
         </p>
         <h3>Read across a row</h3>
         <p>
-          Each tile shows a cell count. We sum rows for each donor, cell type
-          and condition. A dash means zero observed cells, which may reflect
-          missing sampling. In a paired design both tiles must reach the cutoff
-          for a donor to count. In an independent design we compare the smaller
-          group size to your target.
+          Overview bars show support relative to the one-cell baseline. Choose
+          Show donors to see individual counts. Each tile shows a cell count. We
+          sum rows for each donor, cell type and condition. A dash means zero
+          observed cells, which may reflect missing sampling. In a paired design
+          both tiles must reach the cutoff for a donor to count. In an
+          independent design we compare the smaller group size to your target.
         </p>
         <h3>Check sensitivity</h3>
         <p>
@@ -243,13 +256,38 @@
           and falls below it now. The ceiling is the highest cell minimum that
           retains the target.
         </p>
+        <h3>Can you separate the effects?</h3>
+        <p>
+          Choose one categorical batch column to check an additive fixed-effects
+          model for each cell type. Each donor and condition must have one batch
+          within that type. Paired comparisons also include donor effects and
+          use complete pairs only. Independent comparisons use one profile per
+          retained donor.
+        </p>
+        <p>
+          A condition is separable if adding it increases the rank of the model
+          matrix. We repeat that check with each donor omitted. An essential
+          donor is one whose removal makes the effect impossible to separate.
+          This does not measure changes in effect size.
+        </p>
+        <p>
+          Residual degrees of freedom (df) equal retained profiles minus model
+          rank. Zero leaves no degrees of freedom to estimate residual variance.
+          Redundant terms can require a different parameterization.
+          <a
+            href="https://github.com/dnncha/replicatemap/blob/main/METHODS.md"
+            target="_blank"
+            rel="noreferrer"
+            >Model and validation ↗</a
+          >
+        </p>
         <h3>What this cannot tell you</h3>
         <p>
-          Coverage alone cannot establish power, independence, absence of batch
-          confounding or statistical significance. This tool does not test
-          expression, check sequencing depth or validate annotations. Partial
-          pairs are excluded from paired counts. Review missingness and possible
-          selection bias before fitting a model.
+          Coverage alone cannot establish power, independence, absence of
+          unmeasured confounding or statistical significance. This tool does not
+          test expression, check sequencing depth or validate annotations.
+          Partial pairs are excluded from paired counts. Review missingness and
+          possible selection bias before fitting a model.
         </p>
         <p>
           Read
@@ -294,7 +332,11 @@
         <textarea readonly id="note" rows="7"></textarea
         ><button id="copy">Copy note</button>
         <h3>Full record</h3>
-        <p>Includes donor IDs and counts. Keep this file private.</p>
+        <p>
+          Private files include donor IDs. The CSV lists each observed profile
+          and why it was kept or excluded.
+        </p>
+        <button id="roster">Donor decisions CSV ↓</button>
         <button id="full">Detailed JSON ↓</button>
       </div>
     </dialog>

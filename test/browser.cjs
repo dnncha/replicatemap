@@ -1,10 +1,10 @@
-const { chromium } = require("playwright");
+const engine = require("playwright")[process.env.ENGINE || "chromium"];
 const assert = require("node:assert/strict");
 const path = require("node:path");
 const fs = require("node:fs");
 const { pathToFileURL } = require("node:url");
 async function run() {
-  const browser = await chromium.launch({ args: ["--no-sandbox"] });
+  const browser = await engine.launch();
   try {
     for (const width of [1366, 390]) {
       const page = await browser.newPage({ viewport: { width, height: 900 } });
@@ -43,6 +43,24 @@ async function run() {
       await check("#detail", "3 / 3");
       await page.click("#map button:text-is('Bipolar-2')");
       await check("#detail", "1,384");
+      await page.click("#batchDemo");
+      await check("#detail", "Donor dependent");
+      await check("#detail", "D5");
+      await check("#auditSummary", "2 of 3");
+      await check("#map", "Confounded");
+      await fit();
+      await page.fill("#minimum", "4");
+      await check("#auditSummary", "0 of 3");
+      await page.click("#isletsDemo");
+      await check("#subtitle", "166,303 cells");
+      await page.fill("#minimum", "50");
+      await page.selectOption("#filter", "confounded");
+      await check("#map", "Immune");
+      await check("#detail", "cannot separate");
+      await page.click("#view");
+      await check("#map", "P01");
+      await fit();
+      await page.click("#retinaDemo");
       await page.click("#paste");
       await page.fill(
         "#raw",
@@ -102,6 +120,16 @@ async function run() {
       await page.click("#apply");
       await check("#outcome", "6 of 18");
       assert.deepEqual(errors, []);
+      await page.goto(
+        pathToFileURL(path.resolve("docs/index.html")).href + "#batch",
+      );
+      await page.reload();
+      await check("#detail", "D5");
+      await page.click("#export");
+      const roster = page.waitForEvent("download");
+      await page.click("#roster");
+      const details = fs.readFileSync(await (await roster).path(), "utf8");
+      assert.ok(details.includes('"D5"') && details.includes('"below_cutoff"'));
       await page.close();
       console.log(width, "browser workflow passed");
     }

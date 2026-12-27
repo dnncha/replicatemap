@@ -41,3 +41,28 @@ python3 scripts/compare.py < derived.csv
 ```
 
 The Python comparison uses set intersections, separately from the JavaScript engine. The test suite checks the example, parsing errors, partial pairs, unequal groups, overlapping IDs, CLI equivalence and threshold boundaries across 4,200 generated design and cutoff combinations. The fixtures test arithmetic and input handling. They do not establish that a given cutoff is appropriate.
+
+## Version 1.1 design checks
+
+We evaluated the additive fixed-effect models described in [Methods](METHODS.md). The reference independently constructs a full design matrix and a reduced matrix without condition, evaluates NumPy's singular-value rank on both, then physically removes each donor and repeats the check whenever the original contrast is estimable. The reference checks rank, residual degrees of freedom, estimability and the exact list of essential donor IDs. This validates agreement for the stated model. It does not measure scientific effect sizes, sensitivity to real biological signals, or the performance of other packages.
+
+| Input | Designs checked | Individual donor deletions | Disagreements |
+| --- | ---: | ---: | ---: |
+| Generated paired and independent designs | 2,000 | 9,386 | 0 |
+| Public retina and islet metadata | 360 | 5,651 | 0 |
+| Total | 2,360 | 15,037 | 0 |
+
+The second public dataset is the [human islet atlas](https://doi.org/10.1038/s44318-026-00744-w). The [UCSC table](https://cells.ucsc.edu/pancreas-diabetes/integrated/meta.tsv) covers 245,878 cells, 48 donors and 14 labels. We counted rows by donor, cluster, condition and chemistry, replacing source IDs with sequential labels. The browser starts on ND versus T2D, a subset with 166,303 cells. PD is available through Edit comparison. For validation we tested all three pairwise comparisons at 1, 5, 10, 20, 50 and 100 cells. For retina we tested the original 18 labels at those six cutoffs. The 360 checks are repeated views of two studies, not 360 independent datasets.
+
+```sh
+curl -fsSL https://cells.ucsc.edu/pancreas-diabetes/integrated/meta.tsv | python3 scripts/pancreas.py > derived-islets.csv
+diff docs/islets.csv derived-islets.csv
+```
+
+**Why model rank matters.** Among 1,000 seeded paired designs, 865 had at least one batch with both conditions after filtering. Of those, 68 were still confounded after blocking by donor. For example, pairs moving from run A to B or B to C give apparent overlap in B, but a batch effect with values 0, 1, 2 reproduces the condition difference in every pair. In the 1,000 independent designs, the overlap rule and rank check always agreed. These frequencies depend on the simulation and cannot estimate prevalence.
+
+**Scale check.** One Linux x64 run with Node 24.22.1 took 1,050 ms to parse 400,000 synthetic count rows (20 types, 10,000 paired donors and 8 million represented cells). Seven successive comparisons took 225, 177, 197, 166, 157, 171 and 163 ms, median 171 ms. Peak process RSS was 506 MiB. The [fixture](scripts/scale.cjs) asserts 10 confounded types and 10 types each dependent on a single known donor. These are engine timings on a shared worker. They exclude UI rendering and file selection. Use aggregate counts on memory-constrained devices.
+
+### Reproduce
+
+Run [the validation script](scripts/validate.py) with Python 3.11, NumPy 2.2.6, a single OpenBLAS thread and Node.js. The seed is 9017. See [Methods](METHODS.md) for commands and model scope. No expression matrix is used. We have not conducted a prospective usability study or established superiority over all other tools.

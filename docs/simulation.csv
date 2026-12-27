@@ -1,0 +1,25 @@
+cell_type,donor,condition,batch,cells
+Balanced,D1,Control,Run 1,52
+Balanced,D2,Control,Run 1,55
+Balanced,D3,Control,Run 1,58
+Balanced,D4,Control,Run 2,32
+Balanced,D5,Case,Run 1,41
+Balanced,D6,Case,Run 2,67
+Balanced,D7,Case,Run 2,70
+Balanced,D8,Case,Run 2,73
+Bridge,D1,Control,Run 1,52
+Bridge,D2,Control,Run 1,55
+Bridge,D3,Control,Run 1,58
+Bridge,D4,Control,Run 2,6
+Bridge,D5,Case,Run 1,35
+Bridge,D6,Case,Run 2,67
+Bridge,D7,Case,Run 2,70
+Bridge,D8,Case,Run 2,73
+Separated,D1,Control,Run 1,52
+Separated,D2,Control,Run 1,55
+Separated,D3,Control,Run 1,58
+Separated,D4,Control,Run 2,4
+Separated,D5,Case,Run 1,7
+Separated,D6,Case,Run 2,67
+Separated,D7,Case,Run 2,70
+Separated,D8,Case,Run 2,73

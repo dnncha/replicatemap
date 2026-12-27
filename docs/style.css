@@ -697,3 +697,191 @@ textarea {
     font-size: 15px;
   }
 }
+.demos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+  margin-bottom: 16px;
+  font-size: 13px;
+}
+.demos b {
+  margin-right: 6px;
+}
+.demos button {
+  border-radius: 24px;
+  padding: 7px 12px;
+  font-size: 13px;
+  background: transparent;
+  border: 1px solid #c7d3ce;
+}
+.demos button:hover,
+.demos [aria-pressed="true"] {
+  background: #e2f0e9;
+  border-color: #76a694;
+  color: #005445;
+}
+#auditSummary {
+  font-size: 14px;
+  background: #e8f1ec;
+  color: #204e42;
+  margin-top: 12px;
+  padding: 10px 15px;
+  border-radius: 8px;
+  overflow-wrap: anywhere;
+}
+.audit {
+  margin: 18px 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  padding: 16px 0;
+}
+.audit h3 {
+  margin: 4px 0;
+}
+.audit p {
+  margin-bottom: 8px;
+}
+.audit details {
+  margin: 8px 0 0;
+  font-size: 14px;
+}
+.audit summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+.audit summary:hover {
+  text-decoration: underline;
+}
+.ids,
+.batchlist {
+  max-height: 150px;
+  overflow: auto;
+  overflow-wrap: anywhere;
+}
+.ids b {
+  display: inline-block;
+  background: #ffedd9;
+  border-radius: 4px;
+  padding: 2px 6px;
+  font-size: 13px;
+  margin: 2px;
+  max-width: 95%;
+}
+.batchlist div {
+  display: grid;
+  grid-template-columns: 1fr 54px 54px;
+  margin-top: 4px;
+  gap: 3px;
+}
+.batchlist b {
+  background: #e8f4ee;
+  color: #005d50;
+  border-radius: 4px;
+  text-align: center;
+  padding: 2px;
+}
+.batchlist b:last-child {
+  background: #e9effc;
+  color: #224780;
+}
+#view {
+  font-size: 13px;
+  padding: 6px 10px;
+  margin-left: auto;
+}
+.overview th:first-child {
+  width: 26%;
+}
+.overview td:nth-child(3) {
+  font-size: 13px;
+}
+.overview meter {
+  min-width: 45px;
+}
+.overview td:nth-child(4) {
+  width: 21%;
+}
+.hint {
+  margin-bottom: 16px;
+}
+.intro {
+  padding: 30px 0 22px;
+}
+@media (max-width: 560px) {
+  .demos b {
+    display: none;
+  }
+  .demos button {
+    font-size: 12px;
+    padding: 5px 8px;
+  }
+  .intro {
+    padding: 18px 0;
+  }
+  .overview th:first-child {
+    min-width: 85px;
+  }
+  .overview td:last-child,
+  .overview th:last-child {
+    padding-right: 7px;
+  }
+  .overview td:nth-child(4),
+  .overview th:nth-child(4) {
+    display: none;
+  }
+  #view {
+    margin-left: 0;
+  }
+  .overview td {
+    font-size: 13px;
+  }
+}
+#auditSummary.alert {
+  background: #ffefd9;
+  color: #803d1b;
+}
+#downloads button {
+  margin-bottom: 5px;
+}
+@media (max-width: 560px) {
+  .intro h1 {
+    max-width: none;
+    font-size: 29px;
+    margin-bottom: 7px;
+  }
+  .intro p {
+    font-size: 15px;
+  }
+  .intro {
+    gap: 10px;
+    padding-block: 14px;
+  }
+  .upload button {
+    padding: 9px 16px;
+  }
+  .demos {
+    margin-bottom: 10px;
+  }
+  .demos button {
+    font-size: 12px;
+  }
+  .controls {
+    row-gap: 7px;
+  }
+  .controls small {
+    font-size: 12px;
+  }
+  .bar,
+  .controls {
+    padding: 13px;
+  }
+  .hint {
+    font-size: 13px;
+    margin: 9px 0;
+  }
+  #auditSummary {
+    font-size: 13px;
+    margin-top: 8px;
+  }
+}
