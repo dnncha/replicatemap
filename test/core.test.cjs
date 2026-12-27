@@ -254,3 +254,52 @@ test("batch association weights donors equally even with unequal cell counts", (
   assert.equal(query({ minimum: 21 }).results[0].audit.cramersV, 1);
   assert.equal(query({ minimum: 100 }).results[0].audit.cramersV, null);
 });
+test("streamed CSV and TSV preserve labels, quotes and UTF-8 across chunks", async () => {
+  const { readStream } = require("../docs/core.js");
+  for (const sep of [",", "\t"]) {
+    const text =
+      '\ufeffd,c,t,extra\r\n"α""β",A,μ,"two\nlines"\r\n"α""β",B,μ,ok'.replaceAll(
+        ",",
+        sep,
+      );
+    const mapping = { ...basic, type: "t" };
+    const expected = compare(read(text, mapping), spec);
+    const bytes = Buffer.from(text);
+    for (const n of [1, 2, 7, 13, 16, 30, 100]) {
+      const parts = [];
+      for (let i = 0; i < bytes.length; i += n)
+        parts.push(bytes.subarray(i, i + n));
+      assert.deepEqual(
+        compare(await readStream(parts, mapping), spec),
+        expected,
+      );
+    }
+  }
+  await assert.rejects(
+    readStream([Buffer.from("d,c\n1,A\n"), Buffer.from('2,"B')], basic),
+    /closing quote/,
+  );
+  await assert.rejects(
+    readStream([Buffer.from("d,c,id\n1,A,x\n"), Buffer.from("2,B,x")], {
+      ...basic,
+      id: "id",
+    }),
+    /Repeated/,
+  );
+});
+test("large groups preserve counts, order statistics and unique survivors", () => {
+  const text = ["d,c,n"];
+  for (let i = 1; i <= 201; i++)
+    text.push("X" + i + ",A," + i, "Y" + i + ",B," + i);
+  const input = read(text.join("\n"), { ...basic, count: "n" });
+  const query = require("../docs/core.js").prepare(input, {
+    ...spec,
+    design: "independent",
+  });
+  for (const n of [1, 2, 60, 200, 201, 202]) {
+    const row = query({ minimum: n, target: 25 }).results[0];
+    assert.equal(row.n, 202 - n);
+    assert.equal(row.ceiling, 177);
+    assert.deepEqual(row.audit.critical, n === 201 ? ["X201", "Y201"] : []);
+  }
+});

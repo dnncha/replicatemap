@@ -9,7 +9,9 @@ const esc = (s) =>
     .replaceAll(">", "&gt;")
     .replaceAll('"', "&quot;");
 const core = ReplicateMap;
-let overview = false,
+let sortKey = "",
+  direction = 1,
+  overview = false,
   current,
   draft,
   report,
@@ -43,30 +45,29 @@ function auditPanel(r) {
     profiles,
     rank,
     residualDf,
-    estimable,
     batchLevels,
     redundant,
   } = r.audit;
   const adjusted = report.mapping.batch;
   const descriptions = {
     missing: paired()
-      ? "No complete pair survives the cutoff."
-      : "One or both groups have no retained donors.",
+      ? "No donor reaches the minimum in both conditions."
+      : "At least one group has no donors at this cutoff.",
     confounded:
       "The condition label can be reproduced by " +
       (paired() ? "donor and batch together" : "batch alone") +
       ". The model cannot separate their effects.",
     saturated:
-      "The condition is separable, but the model uses all remaining degrees of freedom. There is no residual variation to estimate.",
+      "There are as many fitted parameters as observations. The model cannot estimate residual variance.",
     fragile:
-      "The condition can be separated only while the listed donors remain.",
+      "Removing any donor listed below makes the condition effect impossible to estimate.",
     supported:
-      "The condition remains separable after removing any single retained donor. Precision may still be poor.",
+      "The model can estimate the condition effect after removing any one donor.",
   };
   const model =
     (paired() ? "Donor + " : "") + (adjusted ? "Batch + " : "") + "Condition";
   const risk = critical.length
-    ? '<h3>Essential donors</h3><p>Removing any one of these IDs loses the contrast.</p><div class="ids">' +
+    ? '<h3>Essential donors</h3><div class="ids">' +
       critical.map((id) => "<b>" + esc(id) + "</b>").join(" ") +
       "</div>"
     : "";
@@ -105,7 +106,7 @@ function auditPanel(r) {
     }
   }
   const distribution = rows.size
-    ? '<details open><summary>Retained profiles by batch</summary><div class="batchlist">' +
+    ? '<details open><summary>Profiles by batch</summary><div class="batchlist">' +
       [...rows]
         .map(
           ([key, [x, y]]) =>
@@ -134,9 +135,9 @@ function auditPanel(r) {
     warning +
     distribution +
     (r.audit.cramersV != null
-      ? "<p>Batch association · Cramér’s V = " +
+      ? "<p>Cramér’s V = " +
         r.audit.cramersV.toFixed(3) +
-        "</p><small>0 means equal group proportions across batches. 1 means complete separation. Values are rounded.</small>"
+        "</p><small>0 = balanced proportions, 1 = complete separation. Rounded to three decimals.</small>"
       : "") +
     "<details><summary>Model details</summary><p>" +
     profiles +
@@ -144,13 +145,44 @@ function auditPanel(r) {
     rank +
     " · " +
     residualDf +
-    " residual degrees of freedom</p><p>Condition adds rank: " +
-    (estimable ? "yes" : "no") +
-    ". " +
+    " residual df</p><p>" +
     (adjusted
       ? batchLevels + " levels of " + esc(adjusted) + "."
       : "No batch column selected.") +
     "</p></details></div>"
+  );
+}
+function bloodTable([groups, counts]) {
+  const lines = ["cell_type,donor,condition,cells"];
+  for (const [label, row] of Object.entries(counts))
+    row.forEach((value, i) => {
+      if (value)
+        lines.push(
+          [label, "D" + String(i + 1).padStart(4, "0"), groups[i], value].join(
+            ",",
+          ),
+        );
+    });
+  return lines.join("\n") + "\n";
+}
+function blood() {
+  const text = bloodTable(bloodAtlas);
+  $("minimum").value = 10;
+  $("target").value = 100;
+  load(
+    {
+      example: "blood",
+      name: "blood.csv",
+      text,
+      input: core.read(text, {
+        donor: "donor",
+        condition: "condition",
+        type: "cell_type",
+        count: "cells",
+      }),
+    },
+    { a: "female", b: "male", design: "independent" },
+    "CD4 TCM",
   );
 }
 function demo(kind, benchmark = false) {
@@ -191,6 +223,7 @@ function load(data, config, preferred) {
   const evaluate = core.prepare(data.input, config);
   const next = calculate(evaluate);
   data.evaluate = evaluate;
+  sortKey = "";
   overview = next.ids.length > 5;
   current = data;
   report = next;
@@ -200,22 +233,29 @@ function load(data, config, preferred) {
   $("search").value = "";
   $("source").textContent = data.example
     ? {
-        retina: "Worked example · Human retina",
-        islets: "Worked example · Human islets",
-        simulation: "Synthetic example · Batch effects",
+        retina: "Human retina",
+        blood: "Human blood",
+        islets: "Human islets",
+        simulation: "Simulated batches",
       }[data.example]
     : data.name;
   $("demos").hidden = !data.example;
   for (const [id, k] of [
     ["retinaDemo", "retina"],
     ["isletsDemo", "islets"],
+    ["bloodDemo", "blood"],
     ["batchDemo", "simulation"],
   ])
     $(id).setAttribute("aria-pressed", data.example === k);
   $("reset").hidden = !!data.example;
-  $("title").textContent = next.a + " vs " + next.b;
-  $("a").textContent = "A · " + next.a;
-  $("b").textContent = "B · " + next.b;
+  $("title").textContent =
+    data.example === "retina" && next.a === "fovea" && next.b === "peripheral"
+      ? "Fovea vs peripheral retina"
+      : next.a + " vs " + next.b;
+  $("source").hidden = data.example === "retina";
+
+  $("a").textContent = "A  " + next.a;
+  $("b").textContent = "B  " + next.b;
   $("subtitle").textContent =
     (paired() ? "Paired" : "Independent") +
     " · " +
@@ -229,21 +269,21 @@ function load(data, config, preferred) {
       ? " · " + fmt(next.total - next.cells) + " cells outside comparison"
       : "");
   $("citation").innerHTML = data.example
-    ? 'Example from <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6596422/" target="_blank" rel="noreferrer">Voigt et al. (2019)</a> · Counts derived from <a href="https://cells.ucsc.edu/?ds=human-fovea-periphery" target="_blank" rel="noreferrer">UCSC Cell Browser</a>. Original cluster labels retained, including region-specific clusters. This illustrates coverage only. <a href="retina.csv" download>Get CSV ↓</a>'
+    ? 'Source <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6596422/" target="_blank" rel="noreferrer">Voigt et al. (2019)</a> · <a href="https://cells.ucsc.edu/?ds=human-fovea-periphery" target="_blank" rel="noreferrer">UCSC Cell Browser</a> · <a href="retina.csv" download>Download counts</a>'
     : "Counts are summed within each donor and condition. Missing combinations display as zero. Check for duplicate rows and consistent IDs.";
   if (data.example === "islets")
     $("citation").innerHTML =
-      'Human islet atlas · ND = non-diabetic, PD = prediabetic, T2D = type 2 diabetes. The batch column records sequencing chemistry. Counts derived from <a target="_blank" rel="noreferrer" href="https://cells.ucsc.edu/?ds=pancreas-diabetes+integrated">UCSC</a> · <a target="_blank" rel="noreferrer" href="https://doi.org/10.1038/s44318-026-00744-w">Original study</a> · <a href="islets.csv" download>Get CSV ↓</a>';
+      'Human islet atlas · ND = non-diabetic, PD = prediabetic, T2D = type 2 diabetes. The batch column records sequencing chemistry. Counts derived from <a target="_blank" rel="noreferrer" href="https://cells.ucsc.edu/?ds=pancreas-diabetes+integrated">UCSC</a> · <a target="_blank" rel="noreferrer" href="https://doi.org/10.1038/s44318-026-00744-w">Original study</a> · <a href="islets.csv" download>Download counts</a>';
+  if (data.example === "blood")
+    $("citation").innerHTML =
+      'Blood atlas · <a target="_blank" rel="noreferrer" href="https://cells.ucsc.edu/?ds=eqtl-autoimmune">UCSC metadata</a> · Sex labels and predicted cell types follow the source. Sample IDs have been recoded. <a href="https://raw.githubusercontent.com/dnncha/replicatemap/v1.3.0/benchmark/atlas/eqtl-autoimmune.csv" target="_blank" rel="noreferrer">Count table</a>';
   if (data.example === "simulation")
     $("citation").innerHTML =
-      'Synthetic illustration. Change the minimum from 10 to 4. Donors D4 and D5 connect conditions across runs. <a href="simulation.csv" download>Get CSV ↓</a>';
+      'Synthetic illustration. Change the minimum from 10 to 4. Donors D4 and D5 connect conditions across runs. <a href="simulation.csv" download>Download counts</a>';
   $("targetLabel").textContent = paired() ? "Target pairs" : "Target per group";
-  $("hint").textContent =
-    "Choose a row to inspect it. " +
-    (paired()
-      ? "Both conditions must reach the minimum for a pair to count."
-      : "Each group must reach the donor target.") +
-    " Targets describe coverage only, not statistical power.";
+  $("hint").textContent = paired()
+    ? "Per donor in each condition."
+    : "Count donors separately in each condition.";
   render();
 }
 function example() {
@@ -274,27 +314,79 @@ function render() {
     meets() +
     " of " +
     results.length +
-    "</strong> types meet target<small>" +
-    lost +
-    " fall below target when moving from 1 to " +
-    fmt(report.minimum) +
-    " cells.</small>";
+    "</strong> cell types meet the target" +
+    (lost
+      ? ' <button class="link" id="showLost">' +
+        lost +
+        " lost at this cutoff</button>"
+      : "");
+  if (lost) on("showLost", () => showFilter("lost"));
   const flagged = results.filter(
     (r) => r.meets && (r.audit.status !== "supported" || r.audit.redundant),
   ).length;
-  $("auditSummary").textContent =
-    (report.mapping.batch
-      ? "Batch check · " + report.mapping.batch
-      : "No batch selected · Donor checks only") +
-    " · " +
-    flagged +
-    " of " +
-    meets() +
-    " types meeting the target have model warnings.";
-  $("auditSummary").classList.toggle("alert", flagged > 0);
+  $("auditSummary").innerHTML = flagged
+    ? '<button class="link" id="showFlags">' +
+      flagged +
+      " of " +
+      meets() +
+      " with model warnings</button>"
+    : "";
+  if (flagged) on("showFlags", () => showFilter("flagged"));
+  const cutoffs = [...new Set([1, 5, 10, 20, 50, 100, report.minimum])].sort(
+    (a, b) => a - b,
+  );
+  $("trends").innerHTML =
+    "<span>Types at target<small>by min. cells</small></span>" +
+    cutoffs
+      .map((k) => {
+        const n = results.reduce(
+          (sum, r) => sum + Number(r.ceiling !== null && r.ceiling >= k),
+          0,
+        );
+        const label =
+          n +
+          " of " +
+          results.length +
+          " cell types at " +
+          k +
+          " " +
+          (k === 1 ? "cell" : "cells");
+        return (
+          '<button data-minimum="' +
+          k +
+          '" title="' +
+          label +
+          '" aria-label="' +
+          label +
+          '" aria-pressed="' +
+          (k === report.minimum) +
+          '"><b>' +
+          n +
+          '</b><svg viewBox="0 0 26 28" aria-hidden="true"><rect width="26" y="' +
+          (28 - Math.round((n / results.length) * 28)) +
+          '" height="' +
+          Math.round((n / results.length) * 28) +
+          '"/></svg><span>' +
+          k +
+          "</span></button>"
+        );
+      })
+      .join("");
   $("export").disabled = false;
   table();
 }
+function showFilter(value) {
+  $("filter").value = value;
+  $("search").value = "";
+  page = 0;
+  table();
+  $("filter").focus();
+}
+on("backTable", () => {
+  const el = $("map").querySelector("tbody .active button") || $("search");
+  el.focus();
+  el.scrollIntoView({ block: "center" });
+});
 function tile(n, side) {
   return (
     '<span class="tile ' +
@@ -327,22 +419,34 @@ function table() {
         all: true,
         met: r.meets,
         below: !r.meets,
+        flagged:
+          r.meets && (r.audit.status !== "supported" || r.audit.redundant),
         issues: r.audit.status !== "supported" || r.audit.redundant,
         fragile: r.audit.criticalCount > 0,
         confounded: r.audit.status === "confounded",
         lost: !r.meets && r.baseline >= report.target,
       }[filter],
   );
+  if (sortKey) {
+    const value = (r) =>
+      sortKey === "model" ? statuses[r.audit.status] : r[sortKey];
+    rows.sort((a, b) => {
+      const x = value(a),
+        y = value(b);
+      return direction * (typeof x === "string" ? x.localeCompare(y) : x - y);
+    });
+  }
   if (page >= rows.length) page = 0;
   const visible = rows.slice(page, page + 40);
   const ids = overview ? [] : report.ids.slice(offset, offset + 30);
   $("view").textContent = overview ? "Show donors" : "Overview";
   $("low").hidden = $("zero").hidden = overview;
+  $("map").classList.toggle("compact", !overview && report.ids.length <= 3);
   $("map").classList.toggle("overview", overview);
   if (!visible.some((r) => r.name === selected)) selected = visible[0]?.name;
   const content = visible
     .map((r) => {
-      const counts = new Map(r.counts.map((d) => [d.id, d]));
+      const counts = overview ? null : new Map(r.counts.map((d) => [d.id, d]));
       const cells = overview
         ? '<td><meter aria-label="Retained donor support out of ' +
           r.baseline +
@@ -369,7 +473,14 @@ function table() {
         (r.name === selected) +
         '">' +
         esc(r.name) +
-        '</button></th><td class="' +
+        '</button><small class="rowModel ' +
+        (r.audit.status === "supported" && !r.audit.redundant
+          ? "met"
+          : "below") +
+        '">' +
+        statuses[r.audit.status] +
+        (r.audit.redundant ? " *" : "") +
+        '</small></th><td class="' +
         (r.meets ? "met" : "below") +
         '"><b>' +
         (paired() ? r.n : r.left + " / " + r.right) +
@@ -390,17 +501,44 @@ function table() {
       );
     })
     .join("");
+  function header(key, label) {
+    const active = key === sortKey;
+    return (
+      '<th scope="col" aria-sort="' +
+      (active ? (direction === 1 ? "ascending" : "descending") : "none") +
+      '"><button data-sort="' +
+      key +
+      '">' +
+      label +
+      (active ? (direction === 1 ? " ↑" : " ↓") : "") +
+      "</button></th>"
+    );
+  }
   $("map").innerHTML = visible.length
-    ? '<thead><tr><th scope="col">Cell type</th><th scope="col">' +
-      (paired() ? "Pairs" : "A / B") +
-      "</th><th>Model</th>" +
+    ? "<thead><tr>" +
+      header("name", "Cell type") +
+      header("n", paired() ? "Pairs" : "A / B") +
+      header("model", "Model") +
       (overview
-        ? '<th scope="col">Retained vs 1 cell</th>'
+        ? '<th scope="col">Retained donors</th>'
         : ids.map((id) => '<th scope="col">' + esc(id) + "</th>").join("")) +
-      '<th scope="col">Cells</th></tr></thead><tbody>' +
+      header("cells", "Cells") +
+      "</tr></thead><tbody>" +
       content +
       "</tbody>"
     : "";
+  for (const button of $("map").querySelectorAll("[data-sort]"))
+    button.onclick = () => {
+      const k = button.dataset.sort;
+      direction =
+        k === sortKey ? -direction : ["n", "cells"].includes(k) ? -1 : 1;
+      sortKey = k;
+      page = 0;
+      table();
+      $("map")
+        .querySelector('[data-sort="' + k + '"]')
+        .focus({ preventScroll: true });
+    };
   const detail = () => inspect(visible.find((r) => r.name === selected));
   $("map")
     .querySelectorAll("tbody tr")
@@ -433,7 +571,7 @@ function table() {
   }
   if (page) move("Previous types", () => (page -= 40));
   if (page + 40 < rows.length) move("Next types", () => (page += 40));
-  if (offset) move("Previous donors", () => (offset -= 30));
+  if (!overview && offset) move("Previous donors", () => (offset -= 30));
   if (!overview && offset + 30 < report.ids.length)
     move("Next donors", () => (offset += 30));
   detail();
@@ -446,7 +584,7 @@ function inspect(r) {
   }
   const { target, minimum } = report;
   const levels = [
-    ...new Set([1, 5, 10, 20, 50, minimum, r.ceiling].filter(Boolean)),
+    ...new Set([1, 5, 10, 20, 50, 100, minimum, r.ceiling].filter(Boolean)),
   ].sort((a, b) => a - b);
   const bars = levels
     .map((k) => {
@@ -479,70 +617,88 @@ function inspect(r) {
   const lost = r.counts.filter(
     (d) => d.x && d.y && Math.min(d.x, d.y) < minimum,
   );
-  const why =
+  const reasons =
     paired() && lost.length
-      ? "<h3>Pairs lost at this cutoff</h3><p>" +
+      ? '<div class="exclusions"><h3>Excluded pairs</h3>' +
         lost
           .slice(0, 5)
-          .map((d) => esc(d.id) + " (" + fmt(d.x) + " / " + fmt(d.y) + ")")
-          .join(", ") +
-        (lost.length > 5 ? " and " + (lost.length - 5) + " more" : "") +
-        "</p>"
+          .map((d) => {
+            const missed = [];
+            if (d.x < minimum)
+              missed.push(esc(report.a) + " (" + fmt(d.x) + ")");
+            if (d.y < minimum)
+              missed.push(esc(report.b) + " (" + fmt(d.y) + ")");
+            return (
+              "<div><b>" +
+              esc(d.id) +
+              "</b><span>" +
+              missed.join(", ") +
+              "</span></div>"
+            );
+          })
+          .join("") +
+        (lost.length > 5
+          ? "<p>+" + (lost.length - 5) + " more in the donor CSV</p>"
+          : "") +
+        "</div>"
       : "";
   const boundary =
     r.ceiling === null
-      ? "Even one cell per condition leaves fewer than " +
+      ? "At 1 cell, support is still below target."
+      : "Highest cutoff for " +
         target +
         " " +
         unit() +
-        "."
-      : "The highest cutoff that keeps " +
-        target +
-        " " +
-        unit() +
-        " is <b>" +
+        "<b>" +
         fmt(r.ceiling) +
-        (r.ceiling === 1 ? " cell</b>." : " cells</b>.");
+        (r.ceiling === 1 ? " cell" : " cells") +
+        "</b>";
+  const label = paired() ? "Pairs" : "Smaller group";
   box.innerHTML =
-    '<div class="eyebrow">Selected cell type</div><h2>' +
+    '<div class="detailHeading"><h2>' +
     esc(r.name) +
-    "</h2><p>" +
+    "</h2><span>" +
     fmt(r.cells) +
-    ' cells before filtering</p><div class="rule"></div><div class="big ' +
+    " cells</span></div>" +
+    '<div class="support"><strong class="' +
     (r.meets ? "met" : "below") +
     '">' +
     r.n +
-    " <span> / " +
+    " / " +
     target +
-    "</span></div><b>" +
-    (paired() ? "pairs vs target" : "smaller group vs target") +
-    " · " +
-    (r.meets ? "target met" : "below target") +
-    "</b><p>" +
+    "</strong><div>" +
+    label +
+    " / target<small>" +
+    esc(report.a) +
+    " " +
     r.left +
-    " donors in A · " +
+    " · " +
+    esc(report.b) +
+    " " +
     r.right +
-    " in B</p>" +
-    auditPanel(r) +
-    why +
-    '<div class="rule"></div><h3>What if the cutoff changes?</h3><p>Cells required → ' +
-    (paired() ? "complete pairs" : "smaller group size") +
-    ". Select a cutoff to update the map.</p>" +
+    "</small></div></div>" +
+    (report.mapping.batch ? auditPanel(r) : "") +
+    reasons +
+    '<div class="sensitivity"><h3>Cutoff sensitivity</h3><div class="axes"><span>Min. cells</span><span>' +
+    label +
+    "</span><span>Model</span></div>" +
     bars +
-    "<p>" +
+    '<p class="limit">' +
     boundary +
-    "</p>";
+    "</p></div>" +
+    (!report.mapping.batch ? auditPanel(r) : "");
 }
-on("detail", (event) => {
-  const button = event.target.closest("[data-minimum]");
-  if (!button || !button.dataset.minimum) return;
-  const value = button.dataset.minimum;
-  $("minimum").value = value;
-  $("minimum").dispatchEvent(new Event("input"));
-  $("detail")
-    .querySelector('[data-minimum="' + value + '"]')
-    ?.focus({ preventScroll: true });
-});
+for (const container of ["detail", "trends"])
+  on(container, (event) => {
+    const button = event.target.closest("[data-minimum]");
+    if (!button || !button.dataset.minimum) return;
+    const value = button.dataset.minimum;
+    $("minimum").value = value;
+    $("minimum").dispatchEvent(new Event("input"));
+    $(container)
+      .querySelector('[data-minimum="' + value + '"]')
+      ?.focus({ preventScroll: true });
+  });
 function step(id) {
   for (const name of ["entry", "columns", "comparison"])
     $(name).hidden = name !== id;
@@ -603,7 +759,7 @@ function columns() {
   $("preview").textContent =
     "First row · " +
     h.map((key, i) => key + " = " + (first[i] || "—")).join("  /  ");
-  $("filename").textContent = draft.name + " · Verify the column choices.";
+  $("filename").textContent = draft.name;
   units();
   step("columns");
 }
@@ -633,15 +789,11 @@ on(
   async () => {
     const file = $("file").files[0];
     if (!file) return;
-    if (file.size > 67108864) {
-      $("error").textContent = "Use a CSV or TSV up to 64 MiB.";
-      return;
-    }
     try {
-      const text = await file.text();
+      const text = await file.slice(0, 524288).text();
       if ($("importer").open && $("file").files[0] === file)
         attempt(() => {
-          draft = { name: file.name, text };
+          draft = { name: file.name, text, file };
           columns();
         });
     } catch {
@@ -662,8 +814,19 @@ on("back", () => {
   $("file").value = "";
   step("entry");
 });
-on("review", () =>
-  attempt(() => {
+async function* fileChunks(file, active) {
+  for (let i = 0; i < file.size; i += 1048576) {
+    if (draft !== active || !$("importer").open)
+      throw Error("Import cancelled.");
+    yield new Uint8Array(await file.slice(i, i + 1048576).arrayBuffer());
+  }
+}
+on("review", async () => {
+  const active = draft;
+  $("error").textContent = "";
+  const review = $("review");
+  const inputs = [...$("columns").querySelectorAll("select,button")];
+  try {
     if (!$("unit").value) throw Error("Choose what each row represents.");
     if ($("unit").value === "counts" && !$("count").value)
       throw Error("Choose the column containing cell counts.");
@@ -676,10 +839,28 @@ on("review", () =>
       $("unit").value === "counts" ? "count" : "id",
     ])
       if ($(id).value) mapping[id] = $(id).value;
-    draft.input = core.read(draft.text, mapping);
+    inputs.forEach((el) => (el.disabled = true));
+    const input = active.file
+      ? await core.readStream(
+          fileChunks(active.file, active),
+          mapping,
+          (bytes) => {
+            if (draft === active)
+              review.textContent =
+                "Reading " + Math.floor((bytes / active.file.size) * 100) + "%";
+          },
+        )
+      : core.read(active.text, mapping);
+    if (draft !== active || !$("importer").open) return;
+    active.input = input;
     comparison();
-  }),
-);
+  } catch (error) {
+    if (draft === active) $("error").textContent = error.message;
+  } finally {
+    inputs.forEach((el) => (el.disabled = false));
+    review.textContent = "Review conditions";
+  }
+});
 on("remap", columns);
 on("apply", () =>
   attempt(() => {
@@ -721,6 +902,7 @@ on("reset", example);
 on("retinaDemo", example);
 on("isletsDemo", () => demo("islets"));
 on("batchDemo", () => demo("simulation"));
+on("bloodDemo", blood);
 for (const id of ["minimum", "target"])
   on(
     id,
@@ -789,7 +971,7 @@ on("export", () => {
     results.filter((r) => r.audit.status === "confounded").length +
     " types were confounded and " +
     results.filter((r) => r.audit.criticalCount > 0).length +
-    " depended on at least one essential donor. This is a descriptive check, not a power analysis.";
+    " depended on at least one essential donor. We did not assess power.";
   $("copy").textContent = "Copy note";
   $("downloads").showModal();
 });
@@ -841,7 +1023,8 @@ on("json", () =>
 on("full", () =>
   save("donors.json", JSON.stringify(report, null, 2), "application/json"),
 );
-if (location.hash === "#benchmark") demo("islets", true);
+if (location.hash === "#blood") blood();
+else if (location.hash === "#benchmark") demo("islets", true);
 else if (location.hash === "#batch") demo("simulation");
 else if (location.hash === "#islets") demo("islets");
 else example();

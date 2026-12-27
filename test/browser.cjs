@@ -39,20 +39,34 @@ async function run() {
           ),
         );
       await fit();
-      await page.click('[data-minimum="1"]');
+      await page.click('#trends [data-minimum="5"]');
+      await check("#outcome", "8 of 18");
+      await page.click('#detail [data-minimum="1"]');
       await check("#detail", "3 / 3");
       await page.click("#map button:text-is('Bipolar-2')");
       await check("#detail", "1,384");
+      await page.click('[data-sort="cells"]');
+      assert.equal(
+        await page.locator("tbody tr:first-child button").innerText(),
+        "Bipolar-2",
+      );
+      await page.click("#bloodDemo");
+      await check("#subtitle", "1,248,980 cells");
+      await check("#subtitle", "981 donors");
+      await check("#detail", "CD4 TCM");
+      await page.click("#view");
+      await check("#map", "D0001");
+      await fit();
       await page.click("#batchDemo");
       await check("#detail", "Donor dependent");
       await check("#detail", "D5");
-      await check('[data-minimum="5"]', "Separable");
-      await check('[data-minimum="10"]', "Donor dependent");
+      await check('#detail [data-minimum="5"]', "Separable");
+      await check('#detail [data-minimum="10"]', "Donor dependent");
       await check("#auditSummary", "2 of 3");
       await check("#map", "Confounded");
       await fit();
       await page.fill("#minimum", "4");
-      await check("#auditSummary", "0 of 3");
+      assert.equal(await page.innerText("#auditSummary"), "");
       await page.click("#isletsDemo");
       await check("#subtitle", "166,303 cells");
       await page.fill("#minimum", "50");
@@ -127,8 +141,8 @@ async function run() {
       );
       await page.reload();
       await check("#detail", "D5");
-      await check('[data-minimum="5"]', "Separable");
-      await check('[data-minimum="10"]', "Donor dependent");
+      await check('#detail [data-minimum="5"]', "Separable");
+      await check('#detail [data-minimum="10"]', "Donor dependent");
       await page.click("#export");
       const roster = page.waitForEvent("download");
       await page.click("#roster");

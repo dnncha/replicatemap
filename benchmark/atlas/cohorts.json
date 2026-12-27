@@ -1,0 +1,6 @@
+[
+  ["brain","benchmark/atlas/whole-brain-perturb.csv","F","M","independent",false],
+  ["embryos","benchmark/atlas/mouse-organogenesis.csv","F","M","independent",false],
+  ["caudate","benchmark/atlas/caudate-aud.csv","Control","AUD","independent",false],
+  ["blood","benchmark/atlas/eqtl-autoimmune.csv","female","male","independent",false]
+]

@@ -1,7 +1,9 @@
 const fs = require("node:fs");
 const { performance } = require("node:perf_hooks");
 const core = require(process.argv[2] || "../docs/core.js");
-const cohorts = require("./cohorts.json");
+const cohorts = process.env.COHORTS
+  ? JSON.parse(fs.readFileSync(process.env.COHORTS, "utf8"))
+  : require("./cohorts.json");
 const cutoffs = [1, 5, 10, 20, 50, 100];
 function load([name, file, a, b, design, adjusted]) {
   let text = fs.readFileSync(file, "utf8");

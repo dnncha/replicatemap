@@ -53,8 +53,8 @@ function coverageFigure(report) {
     const y = 145 + i * 31;
     return (
       text(32, y, r.name) +
-      rect(310, y - 14, (490 * r.baseline) / max, 16, "#cdd8dd") +
-      rect(310, y - 14, (490 * r.n) / max, 16, "#00695a") +
+      rect(310, y - 14, (490 * r.baseline) / max, 16, "#d6dce5") +
+      rect(310, y - 14, (490 * r.n) / max, 16, "#193f99") +
       text(885, y, r.n, "16", "end", 700) +
       text(965, y, r.baseline, "16", "end")
     );
@@ -64,20 +64,20 @@ function coverageFigure(report) {
       height +
       '" viewBox="0 0 1000 ' +
       height +
-      '" font-family="Arial,sans-serif" fill="#153737">',
+      '" font-family="Arial,sans-serif" fill="#17243a">',
     "<title>" + title + "</title>",
     rect(0, 0, width, height, "white"),
     text(32, 43, title, 28, "start", 700),
     text(32, 73, a + " vs " + b + " · " + design + " design", 18),
-    rect(310, 96, 14, 14, "#00695a"),
+    rect(310, 96, 14, 14, "#193f99"),
     text(332, 109, "≥ " + minimum + " cells", 15),
-    rect(575, 96, 14, 14, "#cdd8dd"),
+    rect(575, 96, 14, 14, "#d6dce5"),
     text(598, 109, "≥ 1 cell", 15),
     text(32, 109, "Cell type", 15),
     text(885, 109, "Retained", 15, "end"),
     text(965, 109, "At 1", 15, "end"),
     ...rows,
-    rect(32, height - 62, 933, 1, "#cdd8dd"),
+    rect(32, height - 62, 933, 1, "#d6dce5"),
     text(
       32,
       height - 36,

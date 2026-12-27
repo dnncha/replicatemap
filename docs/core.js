@@ -12,14 +12,15 @@ const ReplicateMap = (() => {
     );
     return +value;
   }
-  function* records(text) {
+  function* records(text, delimiter) {
     check(
       text.length <= 67108864,
       "Table too large. Aggregate to donor counts first (64 MiB limit).",
     );
     check(!/[\0\uFFFD]/.test(text), "Save your table as UTF-8 text.");
-    const sep = text.split(/[\r\n]/, 1)[0].includes("\t") ? "\t" : ",";
-    let i = text.charCodeAt(0) === 65279 ? 1 : 0;
+    const sep =
+      delimiter ?? (text.split(/[\r\n]/, 1)[0].includes("\t") ? "\t" : ",");
+    let i = !delimiter && text.charCodeAt(0) === 65279 ? 1 : 0;
     while (i < text.length) {
       if (text[i] === "\r" || text[i] === "\n") {
         i++;
@@ -76,8 +77,7 @@ const ReplicateMap = (() => {
     );
     return h;
   }
-  function read(text, mapping) {
-    const h = headers(text);
+  function collector(h, mapping) {
     const keys = ["donor", "condition", "type", "count", "id", "batch"];
     const cols = keys.map((k) => mapping[k] || null);
     check(cols[0] && cols[1], "Choose donor and condition columns.");
@@ -95,11 +95,10 @@ const ReplicateMap = (() => {
     let rows = 0,
       total = 0;
     const types = new Map(),
-      conditions = new Set(),
+      conditions = new Map(),
+      names = new Map(),
       ids = new Set();
-    const source = records(text);
-    source.next();
-    for (const row of source) {
+    function add(row) {
       rows++;
       if (row.length !== h.length)
         throw Error(
@@ -146,31 +145,102 @@ const ReplicateMap = (() => {
         Number.isSafeInteger(total),
         "Total exceeds the supported integer range.",
       );
-      conditions.add(c);
+      if (!conditions.has(c)) conditions.set(c, conditions.size);
       if (!types.has(t)) types.set(t, new Map());
       check(
         types.size <= 3000 && conditions.size <= 500,
         "Too many cell types or conditions. Check the column mapping.",
       );
       const donors = types.get(t);
-      if (!donors.has(d)) donors.set(d, new Map());
-      const values = donors.get(d);
-      if (!cells) continue;
-      const prev = values.get(c);
-      if (!prev) values.set(c, { cells, batch });
-      else if (prev.batch !== batch)
+      if (!cells) return;
+      let profile = donors.get(d);
+      if (!profile) {
+        if (!names.has(d)) names.set(d, names.size);
+        profile = {
+          id: d,
+          uid: names.get(d),
+          values: [],
+          batches: batch === undefined ? null : [],
+        };
+        donors.set(d, profile);
+      }
+      const code = conditions.get(c),
+        prev = profile.values[code];
+      if (!prev) {
+        profile.values[code] = cells;
+        if (profile.batches) profile.batches[code] = batch;
+      } else if (profile.batches && profile.batches[code] !== batch)
         throw Error(
           "Data row " +
             rows +
             " combines batches within a donor, condition and cell type. This model needs one batch per profile. Use a multi-library model or omit batch for coverage only.",
         );
-      else prev.cells += cells;
+      else profile.values[code] += cells;
     }
-    check(
-      conditions.size >= 2,
-      "Choose a column with at least two conditions.",
-    );
-    return { mapping, rows, total, types, conditions: [...conditions].sort() };
+    function finish() {
+      check(
+        conditions.size >= 2,
+        "Choose a column with at least two conditions.",
+      );
+      return {
+        mapping,
+        rows,
+        total,
+        types,
+        donors: names.size,
+        columns: conditions,
+        conditions: [...conditions.keys()].sort(),
+      };
+    }
+    return { add, finish };
+  }
+  function read(text, mapping) {
+    const table = collector(headers(text), mapping);
+    const source = records(text);
+    source.next();
+    for (const row of source) table.add(row);
+    return table.finish();
+  }
+  async function readStream(source, mapping, progress) {
+    const decoder = new TextDecoder("utf-8", { fatal: true });
+    let table,
+      delimiter,
+      buffer = "",
+      bytes = 0,
+      quoted = false;
+    function consume(part) {
+      if (!part || (!table && /^[\r\n]*$/.test(part))) return;
+      const first = !table;
+      if (first) {
+        table = collector(headers(part), mapping);
+        delimiter = part.split(/[\r\n]/, 1)[0].includes("\t") ? "\t" : ",";
+      }
+      const rows = records(part, delimiter);
+      if (first) rows.next();
+      for (const row of rows) table.add(row);
+    }
+    for await (const chunk of source) {
+      bytes += chunk.byteLength;
+      const text = decoder.decode(chunk, { stream: true });
+      const boundary = /["\r\n]/g;
+      let end = 0;
+      for (let match; (match = boundary.exec(text)); ) {
+        if (match[0] === '"') quoted = !quoted;
+        else if (!quoted) end = boundary.lastIndex;
+      }
+      if (end) {
+        consume(buffer + text.slice(0, end));
+        buffer = text.slice(end);
+      } else buffer += text;
+      check(
+        buffer.length <= 67108864,
+        "Row exceeds 64 MiB. Check quotation marks.",
+      );
+      progress?.(bytes);
+    }
+    consume(buffer + decoder.decode());
+    check(table, "The table is empty.");
+    return table.finish();
   }
   function auditPairs(counts, minimum) {
     const edges = [];
@@ -298,7 +368,7 @@ const ReplicateMap = (() => {
       batchLevels,
       redundant,
       criticalCount: critical.length,
-      critical: critical.sort(),
+      critical: critical.length > 1 ? critical.sort() : critical,
     };
   }
   function qualifying(values, minimum) {
@@ -311,22 +381,42 @@ const ReplicateMap = (() => {
     }
     return lo;
   }
-  function independentIndex(counts) {
-    const groups = new Map();
-    for (const d of counts) {
-      const group = d.x ? d.batchA : d.batchB;
-      if (!groups.has(group)) groups.set(group, [{ sizes: [] }, { sizes: [] }]);
-      const side = groups.get(group)[d.x ? 0 : 1];
-      const value = d.x || d.y;
-      if (!side.sizes.length || value > side.best) {
-        side.best = value;
-        side.id = d.id;
+  function sorted(values) {
+    const n = values.length;
+    if (n <= 48) {
+      for (let i = 1; i < n; i++) {
+        const v = values[i];
+        let j = i;
+        while (j > 0 && values[j - 1] < v) {
+          values[j] = values[j - 1];
+          j--;
+        }
+        values[j] = v;
       }
-      side.sizes.push(value);
+      return values;
     }
-    for (const group of groups.values())
-      for (const side of group) side.sizes.sort((x, y) => y - x);
-    return [...groups.values()];
+    let peak = 0;
+    for (let i = 0; i < n; i++) if (values[i] > peak) peak = values[i];
+    if (peak > n * 4) return Float64Array.from(values).sort().reverse();
+    const histogram = new Uint32Array(peak + 1);
+    for (let i = 0; i < n; i++) histogram[values[i]]++;
+    let out = 0;
+    for (let i = peak; i > 0; i--)
+      for (let j = histogram[i]; j > 0; j--) values[out++] = i;
+    return values;
+  }
+  function sides() {
+    return [
+      { sizes: [], best: 0, id: null },
+      { sizes: [], best: 0, id: null },
+    ];
+  }
+  function include(side, value, id) {
+    if (value > side.best) {
+      side.best = value;
+      side.id = id;
+    }
+    side.sizes.push(value);
   }
   function independentAudit(index, minimum, left, right, adjusted) {
     let levels = 0,
@@ -346,7 +436,11 @@ const ReplicateMap = (() => {
         second = y === 1 ? b.id : null;
       }
     }
-    const critical = shared === 1 ? [first, second].filter(Boolean) : [];
+    const critical = [];
+    if (shared === 1) {
+      if (first) critical.push(first);
+      if (second) critical.push(second);
+    }
     const result = verdict(
       left + right,
       levels + Number(shared > 0),
@@ -363,18 +457,46 @@ const ReplicateMap = (() => {
     return result;
   }
   function indexType({ name, counts }, paired, adjusted) {
-    const sorted = (values) => values.filter(Boolean).sort((a, b) => b - a);
-    const left = sorted(counts.map((d) => d.x));
-    const right = sorted(counts.map((d) => d.y));
-    const support = paired
-      ? sorted(counts.map((d) => Math.min(d.x, d.y)))
-      : left.slice(0, right.length).map((x, i) => Math.min(x, right[i]));
-    const index = paired ? null : independentIndex(counts);
-    const cells = counts.reduce((sum, d) => sum + d.x + d.y, 0);
-    const best =
-      paired && !adjusted && support.length
-        ? counts.find((d) => Math.min(d.x, d.y) === support[0]).id
-        : null;
+    const all = sides(),
+      levels = adjusted && !paired ? new Map() : null;
+    let cells = 0,
+      best = null,
+      peak = 0;
+    const minima = [];
+    for (let i = 0; i < counts.length; i++) {
+      const d = counts[i],
+        x = d.x,
+        y = d.y;
+      cells += x + y;
+      if (x) include(all[0], x, d.id);
+      if (y) include(all[1], y, d.id);
+      if (paired && x && y) {
+        const n = Math.min(x, y);
+        minima.push(n);
+        if (n > peak) {
+          best = d.id;
+          peak = n;
+        }
+      } else if (levels) {
+        const k = x ? d.batchA : d.batchB;
+        let group = levels.get(k);
+        if (!group) {
+          group = sides();
+          levels.set(k, group);
+        }
+        include(group[x ? 0 : 1], x || y, d.id);
+      }
+    }
+    const left = (all[0].sizes = sorted(all[0].sizes));
+    const right = (all[1].sizes = sorted(all[1].sizes));
+    const support = paired ? sorted(minima) : null;
+    const baseline = paired
+      ? support.length
+      : Math.min(left.length, right.length);
+    const index = levels ? [...levels.values()] : [all];
+    if (levels)
+      for (const group of index)
+        for (const side of group) side.sizes = sorted(side.sizes);
     function at(minimum, target) {
       const a = qualifying(left, minimum),
         b = qualifying(right, minimum);
@@ -398,8 +520,13 @@ const ReplicateMap = (() => {
         left: a,
         right: b,
         n,
-        baseline: support.length,
-        ceiling: support[target - 1] ?? null,
+        baseline,
+        ceiling:
+          target > baseline
+            ? null
+            : paired
+              ? support[target - 1]
+              : Math.min(left[target - 1], right[target - 1]),
         meets: n >= target,
         audit,
         counts,
@@ -420,35 +547,39 @@ const ReplicateMap = (() => {
       "Choose paired or independent donors.",
     );
     const paired = design === "paired",
-      groups = new Map(),
-      items = [];
-    let cells = 0;
+      items = [],
+      flags = new Uint8Array(input.donors),
+      ids = [];
+    let cells = 0,
+      shared = 0,
+      present = 0;
+    const adjusted = !!input.mapping.batch,
+      ca = input.columns.get(a),
+      cb = input.columns.get(b);
     for (const [name, donors] of input.types) {
       const counts = [];
-      for (const [id, v] of donors) {
-        const x = v.get(a)?.cells || 0,
-          y = v.get(b)?.cells || 0;
+      for (const row of donors.values()) {
+        const x = row.values[ca] || 0,
+          y = row.values[cb] || 0;
         if (!x && !y) continue;
-        const seen = (groups.get(id) || 0) | (x ? 1 : 0) | (y ? 2 : 0);
-        groups.set(id, seen);
+        const id = row.id,
+          uid = row.uid,
+          prev = flags[uid],
+          mask = prev | (x ? 1 : 0) | (y ? 2 : 0);
+        if (!prev) ids.push(id);
+        if (mask === 3 && prev !== 3) shared++;
+        flags[uid] = mask;
+        present |= mask;
         cells += x + y;
-        counts.push({
-          id,
-          x,
-          y,
-          ...(input.mapping.batch
-            ? { batchA: v.get(a)?.batch, batchB: v.get(b)?.batch }
-            : {}),
-        });
+        counts.push(
+          adjusted
+            ? { id, x, y, batchA: row.batches[ca], batchB: row.batches[cb] }
+            : { id, x, y },
+        );
       }
       if (counts.length) items.push({ name, counts });
     }
-    check(
-      [...groups.values()].some((v) => v & 1) &&
-        [...groups.values()].some((v) => v & 2),
-      "Each selected condition needs at least one cell.",
-    );
-    const shared = [...groups.values()].filter((v) => v === 3).length;
+    check(present === 3, "Each selected condition needs at least one cell.");
     check(
       paired || !shared,
       shared +
@@ -458,7 +589,7 @@ const ReplicateMap = (() => {
       !paired || shared,
       "No donor IDs match between conditions. Check the identifiers or use independent donors.",
     );
-    const ids = [...groups.keys()].sort();
+    ids.sort();
     check(
       ids.length * items.length <= 1000000 && ids.length <= 10000,
       "Too many donors or donor × type combinations. Check that donor IDs identify biological units, not individual cells.",
@@ -471,7 +602,7 @@ const ReplicateMap = (() => {
       target = integer(target, "Donor target", 2);
       const results = types.map((t) => t.at(minimum, target));
       return {
-        version: "1.2.0",
+        version: "1.3.0",
         mapping: input.mapping,
         rows: input.rows,
         total: input.total,
@@ -620,6 +751,16 @@ const ReplicateMap = (() => {
     check(row, "Include at least one data row.");
     return row;
   }
-  return { prepare, roster, firstRow, headers, read, compare, summary, csv };
+  return {
+    readStream,
+    prepare,
+    roster,
+    firstRow,
+    headers,
+    read,
+    compare,
+    summary,
+    csv,
+  };
 })();
 if (typeof module !== "undefined") module.exports = ReplicateMap;

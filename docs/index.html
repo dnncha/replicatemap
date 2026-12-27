@@ -18,6 +18,7 @@
     <script defer src="example.js"></script>
     <script defer src="examples.js"></script>
     <script defer src="figure.js"></script>
+    <script defer src="blood.js"></script>
     <script defer src="app.js"></script>
   </head>
   <body>
@@ -30,76 +31,79 @@
             width="32"
             height="32"
           />ReplicateMap</strong
-        ><button class="link" id="guide">How it works</button
-        ><a
+        >
+        <span class="tag">Single-cell donor coverage</span>
+        <button class="link" id="guide">Guide</button>
+        <a
+          class="repo"
           href="https://github.com/dnncha/replicatemap"
           target="_blank"
-          rel="noopener noreferrer"
-          >GitHub ↗</a
+          rel="noreferrer"
+          >GitHub</a
         >
+        <div class="upload">
+          <button id="paste">Paste table</button>
+          <button id="open" class="primary">
+            <svg viewBox="0 0 16 16" aria-hidden="true">
+              <path d="M8 11V2m-4 4 4-4 4 4M2 10v4h12v-4" /></svg
+            >Open CSV / TSV
+          </button>
+        </div>
       </nav>
     </header>
     <main>
-      <section class="intro">
-        <div>
-          <h1>How many donors remain?</h1>
-          <p>
-            See which cell types retain enough donors and where batch effects
-            block a comparison.
-          </p>
-        </div>
-        <div class="upload">
-          <div>
-            <button id="open" class="primary">Import table</button>
-            <button id="paste">Paste data</button>
-          </div>
-          <small>CSV or TSV · Processed on this device</small>
-        </div>
-      </section>
       <div class="demos" id="demos">
-        <b>Explore</b><button id="retinaDemo">Retina · paired</button
-        ><button id="isletsDemo">Islets · independent</button
-        ><button id="batchDemo">Batch effects · simulated</button>
+        <span>Examples</span> <button id="retinaDemo">Retina</button
+        ><button id="isletsDemo">Islets</button
+        ><button id="bloodDemo">Blood · 981 donors</button
+        ><button id="batchDemo">Batch demo</button>
       </div>
-      <section class="paper" aria-label="Comparison settings">
+      <section class="study" aria-label="Comparison settings">
         <div class="bar">
           <div>
-            <div class="eyebrow" id="source"></div>
-            <h2 id="title"></h2>
+            <span id="source"></span>
+            <h1 id="title"></h1>
             <p id="subtitle"></p>
           </div>
           <div class="actions">
-            <button id="edit">Edit comparison</button
-            ><button id="reset" hidden>Clear &amp; use example</button
-            ><button id="export">Export ↓</button>
+            <button id="reset" hidden>Close table</button>
+            <button id="edit">Edit comparison</button>
+            <button id="export">
+              <svg viewBox="0 0 16 16" aria-hidden="true">
+                <path d="M8 1v10m-4-4 4 4 4-4M2 10v4h12v-4" /></svg
+              >Export
+            </button>
           </div>
         </div>
         <div class="controls">
           <label
-            >Minimum cells
-            <input
+            >Min. cells<input
               id="minimum"
               type="number"
               min="1"
               value="10"
               required
-            /><small>Per donor, per condition</small></label
-          >
+              aria-describedby="hint"
+          /></label>
           <label
-            ><span id="targetLabel">Target pairs</span>
-            <input id="target" type="number" min="2" value="3" required /><small
-              >For each cell type</small
-            ></label
-          >
-          <div id="outcome" aria-live="polite"></div>
+            ><span id="targetLabel">Target pairs</span
+            ><input id="target" type="number" min="2" value="3" required
+          /></label>
+          <span id="hint"></span>
+          <div
+            id="trends"
+            role="group"
+            aria-label="Cell types meeting target by minimum cells"
+          ></div>
         </div>
       </section>
-      <div id="auditSummary" aria-live="polite"></div>
-      <p class="hint" id="hint"></p>
       <div class="layout">
-        <section class="paper matrix">
+        <section class="matrix">
+          <div class="line">
+            <div id="outcome" aria-live="polite"></div>
+            <div id="auditSummary" aria-live="polite"></div>
+          </div>
           <div class="tools">
-            <h2>Donor map</h2>
             <input
               id="search"
               autocomplete="off"
@@ -107,21 +111,23 @@
               type="search"
               placeholder="Find cell type"
               aria-label="Find cell type"
-            /><select id="filter" aria-label="Filter cell types">
-              <option value="all">All types</option>
+            />
+            <select id="filter" aria-label="Filter cell types">
+              <option value="all">All cell types</option>
               <option value="lost">Lost at cutoff</option>
               <option value="below">Below target</option>
               <option value="met">Meet target</option>
+              <option value="flagged">Met target with warnings</option>
               <option value="issues">Model warnings</option>
               <option value="fragile">Essential donors</option>
               <option value="confounded">Confounded</option>
             </select>
+            <button id="view">Overview</button>
           </div>
           <div class="legend">
             <span class="key a" id="a"></span><span class="key b" id="b"></span
             ><span id="low" class="key low">Below cutoff</span
-            ><span id="zero">– &nbsp;No cells</span
-            ><button id="view">Overview</button>
+            ><span id="zero">– No cells</span>
           </div>
           <div
             class="scroll"
@@ -133,23 +139,26 @@
           </div>
           <div class="pager" id="pager"></div>
         </section>
-        <aside class="paper" id="detail" aria-live="polite"></aside>
+        <aside>
+          <button id="backTable">↑ Cell types</button>
+          <div id="detail" aria-live="polite"></div>
+        </aside>
       </div>
       <div id="citation"></div>
       <footer>
-        ReplicateMap 1.2.0 · MIT licensed
+        ReplicateMap 1.3.0 · MIT
         <a
-          href="https://github.com/dnncha/replicatemap/blob/main/benchmark/README.md"
+          href="https://github.com/dnncha/replicatemap/blob/main/benchmark/atlas/README.md"
           target="_blank"
           rel="noreferrer"
-          >Benchmarks ↗</a
+          >Benchmarks</a
         >
         <a
           href="https://github.com/dnncha/replicatemap#command-line"
           target="_blank"
           rel="noopener noreferrer"
-          >Command line ↗</a
-        ><button class="link" id="methods">Methods &amp; limits</button>
+          >Command line</a
+        ><button class="link" id="methods">Methods</button>
       </footer>
     </main>
     <dialog id="importer" aria-labelledby="heading">
@@ -160,8 +169,8 @@
       <div class="body">
         <section id="entry">
           <p>
-            Use one row per cell, or a table of cell counts. Include a donor ID
-            and condition on every row. Use de-identified data.
+            Files stay in this tab. Each row needs a donor ID and condition. Use
+            de-identified data.
           </p>
           <label class="file"
             >Choose a CSV or TSV file
@@ -180,10 +189,10 @@
             ></textarea>
           </label>
           <p>
-            <a href="retina.csv" download>Example CSV ↓</a> · UTF-8, up to 64
-            MiB
+            <a href="retina.csv" download>Example CSV</a> · UTF-8. Paste up to
+            64 MiB or open a larger file.
           </p>
-          <button id="next" class="primary">Choose columns →</button>
+          <button id="next" class="primary">Choose columns</button>
         </section>
         <section id="columns" hidden>
           <p id="filename"></p>
@@ -206,7 +215,7 @@
           <div id="preview"></div>
           <p id="warning"></p>
           <button id="back">Change table</button>
-          <button class="primary" id="review">Review conditions →</button>
+          <button class="primary" id="review">Review conditions</button>
         </section>
         <section id="comparison" hidden>
           <p id="facts"></p>
@@ -222,9 +231,8 @@
             </select></label
           >
           <p>
-            Use globally unique donor IDs. For paired data, only donors with
-            enough cells on both sides count. For independent groups, IDs must
-            never overlap.
+            Choose paired if the same donors appear in both conditions.
+            Independent groups must have distinct donor IDs.
           </p>
           <button id="remap">Change columns</button>
           <button class="primary" id="apply">Show donor map</button>
@@ -238,85 +246,60 @@
         <button class="close" aria-label="Close">×</button>
       </div>
       <div class="body prose">
-        <h3>Count independent donors</h3>
+        <h3>Donors and pairs</h3>
         <p>
-          Cells from the same donor share biology. A thousand cells from one
-          person still represent one donor. Choose the independent biological
-          unit in your study. Separate libraries from one donor usually share an
-          ID.
-        </p>
-        <h3>Read across a row</h3>
-        <p>
-          Overview bars show support relative to the one-cell baseline. Choose
-          Show donors to see individual counts. Each tile shows a cell count. We
-          sum rows for each donor, cell type and condition. A dash means zero
-          observed cells, which may reflect missing sampling. In a paired design
-          both tiles must reach the cutoff for a donor to count. In an
-          independent design we compare the smaller group size to your target.
-        </p>
-        <h3>Check sensitivity</h3>
-        <p>
-          The starting values of 10 cells and 3 donors are illustrations. Use
-          thresholds justified for your study and report how they change
-          coverage. “Lost at cutoff” means the type met your target at one cell
-          and falls below it now. The ceiling is the highest cell minimum that
-          retains the target.
-        </p>
-        <h3>Can you separate the effects?</h3>
-        <p>
-          Choose one categorical batch column to check an additive fixed-effects
-          model for each cell type. Each donor and condition must have one batch
-          within that type. Paired comparisons also include donor effects and
-          use complete pairs only. Independent comparisons use one profile per
-          retained donor.
+          Each row of the map is a cell type. Within a donor, the two counts
+          follow the order of the conditions above the table. A dash means no
+          cells were observed.
         </p>
         <p>
-          A condition is separable if adding it increases the rank of the model
-          matrix. We repeat that check with each donor omitted. An essential
-          donor is one whose removal makes the effect impossible to separate.
-          This does not measure changes in effect size.
+          The minimum applies separately to each count. Paired comparisons keep
+          donors who pass on both sides. Independent comparisons require enough
+          donors in each group. Use the same ID across libraries from one donor.
+        </p>
+        <h3>Changing the cutoff</h3>
+        <p>
+          Select a cell type to see how many donors remain at each minimum.
+          “Lost at cutoff” shows types that met the target at one cell and fall
+          short at the current minimum. The initial values are examples. Set
+          thresholds from your study plan.
+        </p>
+        <h3>Model checks</h3>
+        <p>
+          Condition is estimable if adding it increases the model rank. Paired
+          models include a donor term. You can also adjust for one categorical
+          batch variable, with one batch per donor, condition and cell type. A
+          donor is essential when removing them makes the condition effect
+          impossible to estimate.
         </p>
         <p>
-          Residual degrees of freedom (df) equal retained profiles minus model
-          rank. Zero leaves no degrees of freedom to estimate residual variance.
-          Redundant terms can require a different parameterization.
+          Residual degrees of freedom equal the number of retained profiles
+          minus model rank. At zero, the model has no residual information to
+          estimate variance.
           <a
             href="https://github.com/dnncha/replicatemap/blob/main/METHODS.md"
             target="_blank"
             rel="noreferrer"
-            >Model and validation ↗</a
+            >Model specification</a
           >
         </p>
-        <h3>What this cannot tell you</h3>
+        <h3>Limits</h3>
         <p>
-          Coverage alone cannot establish power, independence, absence of
-          unmeasured confounding or statistical significance. This tool does not
-          test expression, check sequencing depth or validate annotations.
-          Partial pairs are excluded from paired counts. Review missingness and
-          possible selection bias before fitting a model.
+          Coverage alone cannot establish power or independence. Check missing
+          samples and excluded pairs before fitting a model. ReplicateMap does
+          not test expression or verify cell annotations.
         </p>
+        <h3>Privacy</h3>
         <p>
-          Read
+          Tables stay in this tab. Reload to clear your data. Detailed exports
+          include donor IDs. For restricted data, follow your institution’s
+          policy and use the
           <a
-            href="https://www.nature.com/articles/s41467-021-25960-2"
+            href="https://github.com/dnncha/replicatemap/releases/latest"
             target="_blank"
             rel="noreferrer"
-            >Squair et al. on false discoveries</a
-          >
-          and the
-          <a
-            href="https://decoupler.scverse.org/en/stable/notebooks/scell/rna_psbk.html"
-            target="_blank"
-            rel="noreferrer"
-            >decoupler pseudobulk guide</a
+            >offline download</a
           >.
-        </p>
-        <h3>Data handling</h3>
-        <p>
-          Tables stay in this tab. The app makes no analytics or upload
-          requests. Clear the table or reload to return to the example. Exports
-          can contain sensitive labels. Use an offline copy for restricted data
-          and follow institutional policy.
         </p>
       </div>
     </dialog>
@@ -326,20 +309,17 @@
         <button class="close" aria-label="Close">×</button>
       </div>
       <div class="body prose">
-        <p>
-          Includes all cell types in this comparison, even when filtered.
-          Summaries omit donor IDs but retain labels.
-        </p>
-        <button id="csv">Summary CSV ↓</button>
-        <button id="json">Summary JSON ↓</button>
+        <p>Exports include all cell types. Summaries omit donor IDs.</p>
+        <button id="csv">Summary CSV</button>
+        <button id="json">Summary JSON</button>
         <p></p>
-        <button id="sweep">Cutoff sensitivity CSV ↓</button
+        <button id="sweep">Cutoff sensitivity CSV</button
         ><small
           >Compare 1, 5, 10, 20, 50 and 100 cells plus the current
           cutoff.</small
         >
         <p></p>
-        <button id="figure">Coverage figure (SVG) ↓</button>
+        <button id="figure">Coverage figure (SVG)</button>
         <h3>Methods note</h3>
         <textarea readonly id="note" rows="7"></textarea
         ><button id="copy">Copy note</button>
@@ -348,8 +328,8 @@
           Private files include donor IDs. The CSV lists each observed profile
           and why it was kept or excluded.
         </p>
-        <button id="roster">Donor decisions CSV ↓</button>
-        <button id="full">Detailed JSON ↓</button>
+        <button id="roster">Donor decisions CSV</button>
+        <button id="full">Detailed JSON</button>
       </div>
     </dialog>
     <noscript>Enable JavaScript to calculate donor coverage locally.</noscript>

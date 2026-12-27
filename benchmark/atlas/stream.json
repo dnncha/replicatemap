@@ -1,0 +1,66 @@
+[
+  {
+    "table": "benchmark/atlas/whole-brain-perturb.csv",
+    "rows": 6348631,
+    "bytes": 173443667,
+    "types": 31,
+    "ids": 74,
+    "ms": [
+      10299.508822,
+      10657.932222000001,
+      10047.392476999998
+    ],
+    "median": 10299.508822,
+    "peakRSSKiB": 401760,
+    "engine": "7f7006aac7c666765a3f38f97c5ce8bd71fc79aa96e2141c1696a4bfbecb115b",
+    "source_sha256": "78dd6fb8e0dae2371c3be288d345c20595672886641a2157b065e44cc8b2ff27"
+  },
+  {
+    "table": "benchmark/atlas/mouse-organogenesis.csv",
+    "rows": 2058652,
+    "bytes": 60320807,
+    "types": 39,
+    "ids": 61,
+    "ms": [
+      3672.375599,
+      3788.8928870000004,
+      3704.8979710000003
+    ],
+    "median": 3704.8979710000003,
+    "peakRSSKiB": 298176,
+    "engine": "7f7006aac7c666765a3f38f97c5ce8bd71fc79aa96e2141c1696a4bfbecb115b",
+    "source_sha256": "e6772a3bce69d965d16ed711f1548f76b9be988547307e458ba1d393d7fd27ca"
+  },
+  {
+    "table": "benchmark/atlas/eqtl-autoimmune.csv",
+    "rows": 1248980,
+    "bytes": 25209849,
+    "types": 31,
+    "ids": 981,
+    "ms": [
+      2246.7073109999997,
+      1954.2085379999999,
+      1826.505185
+    ],
+    "median": 1954.2085379999999,
+    "peakRSSKiB": 399408,
+    "engine": "7f7006aac7c666765a3f38f97c5ce8bd71fc79aa96e2141c1696a4bfbecb115b",
+    "source_sha256": "cbf1414e09cbd3de85bc31aef58ff582796b431c12a4e8c012cfe10c3003020f"
+  },
+  {
+    "table": "benchmark/atlas/caudate-aud.csv",
+    "rows": 1307323,
+    "bytes": 21974723,
+    "types": 17,
+    "ids": 163,
+    "ms": [
+      1863.689805,
+      1880.429238,
+      1704.287432
+    ],
+    "median": 1863.689805,
+    "peakRSSKiB": 244176,
+    "engine": "7f7006aac7c666765a3f38f97c5ce8bd71fc79aa96e2141c1696a4bfbecb115b",
+    "source_sha256": "c761c61419691d0a81021ca1fe3d82d3717ff8831e422ece4248c2994445b2a7"
+  }
+]

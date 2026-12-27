@@ -28,13 +28,19 @@ These are unweighted fixed-effect designs. The tool does not check arbitrary for
 
 ## Checking several cutoffs
 
-Version 1.2 sorts the donor counts for each side and the complete-pair minima once per comparison. Each change of cutoff uses binary search to count surviving profiles. The browser reuses this index and displays the model result alongside each cutoff. The sensitivity CSV applies the six benchmark thresholds plus the active minimum to every cell type, using the same two conditions and donor target.
+ReplicateMap sorts the donor counts for each side and the complete-pair minima once per comparison. Each change of cutoff uses binary search to count surviving profiles. The browser reuses this index and displays the model result alongside each cutoff. The sensitivity CSV applies the six benchmark thresholds plus the active minimum to every cell type, using the same two conditions and donor target.
 
 For independent donors the rank without condition equals the number of retained batch levels, including a single implicit level if no batch was selected. Condition adds one exactly when at least one batch contains both groups. If there is exactly one such batch, deleting a donor removes estimability precisely when the donor is alone on their side of that batch. The index keeps the identity of the largest count for each batch and condition. When only one donor passes a cutoff, that donor must have the largest count. Ties cannot leave a sole survivor.
 
 For independent groups with at least two batches and both conditions present, the table also reports uncorrected donor-level Cramér’s V. Let L and R denote the total retained donors on each side and x and y their counts in a batch. We compute V² as the sum of (xR − yL)² / (x + y) over nonempty batches, divided by LR(L + R). This equals Pearson’s chi-squared divided by the number of donors for a two-column table. A value near one can indicate heavy imbalance even if the condition remains estimable. The exact separation check uses counts and never rounds V. The statistic is omitted for pairs or a constant variable.
 
 For paired comparisons without batch, n complete pairs give rank n + 1 when n is positive and zero otherwise. The only possible essential donor is the sole remaining pair. For paired comparisons with batch, we use the graph calculation below at each cutoff.
+
+## Input and indexing
+
+Version 1.3 assigns each donor and condition a numeric code while aggregating rows. It retains each cell type’s counts in donor order. Selecting a comparison scans the two condition columns and records group membership with a two-bit mask per donor. No cutoff or comparison result is stored during parsing.
+
+Short count vectors use insertion sort. Longer vectors use a frequency table when the largest value is at most four times the vector length. Sparse, high-count vectors use numeric typed-array sorting. These paths preserve ties. The empirical comparison with the previous engine and grouped NumPy is in [the atlas benchmark](benchmark/atlas/README.md).
 
 ## Graph implementation and proof sketch
 

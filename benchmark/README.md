@@ -1,4 +1,6 @@
-# Real-data benchmarks
+# ReplicateMap 1.2 benchmarks
+
+[Version 1.3 results and streaming measurements](atlas/README.md) · [Version 1.2 source for reproducing this page](https://github.com/dnncha/replicatemap/tree/v1.2.0)
 
 [Inspect a real donor-dependent comparison](https://dnncha.github.io/replicatemap/#benchmark) · [Raw timings, versions and input digests](results.json) · [Model assumptions](../METHODS.md)
 

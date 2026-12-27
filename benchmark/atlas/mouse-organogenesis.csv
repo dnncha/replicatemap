@@ -1,0 +1,2340 @@
+cell_type,donor,condition,cells
+Cardiac muscle lineages,D0001,F,62
+Cardiac muscle lineages,D0002,M,40
+Cardiac muscle lineages,D0003,F,144
+Cardiac muscle lineages,D0004,F,27
+Cardiac muscle lineages,D0005,M,107
+Cardiac muscle lineages,D0006,M,151
+Cardiac muscle lineages,D0007,M,32
+Cardiac muscle lineages,D0008,F,211
+Cardiac muscle lineages,D0009,M,108
+Cardiac muscle lineages,D0010,M,32
+Cardiac muscle lineages,D0011,F,252
+Cardiac muscle lineages,D0012,F,104
+Cardiac muscle lineages,D0013,F,40
+Cardiac muscle lineages,D0014,M,55
+Cardiac muscle lineages,D0015,F,36
+Cardiac muscle lineages,D0016,M,75
+Cardiac muscle lineages,D0017,F,65
+Cardiac muscle lineages,D0018,F,53
+Cardiac muscle lineages,D0019,F,50
+Cardiac muscle lineages,D0020,M,66
+Cardiac muscle lineages,D0021,M,41
+Cardiac muscle lineages,D0022,M,142
+Cardiac muscle lineages,D0023,F,48
+Cardiac muscle lineages,D0024,F,70
+Cardiac muscle lineages,D0025,F,36
+Cardiac muscle lineages,D0026,M,37
+Cardiac muscle lineages,D0027,F,167
+Cardiac muscle lineages,D0028,M,70
+Cardiac muscle lineages,D0029,M,32
+Cardiac muscle lineages,D0030,F,77
+Cardiac muscle lineages,D0031,M,15
+Cardiac muscle lineages,D0032,F,69
+Cardiac muscle lineages,D0033,F,211
+Cardiac muscle lineages,D0034,M,41
+Cardiac muscle lineages,D0035,M,45
+Cardiac muscle lineages,D0036,F,402
+Cardiac muscle lineages,D0037,F,418
+Cardiac muscle lineages,D0038,M,235
+Cardiac muscle lineages,D0039,M,221
+Cardiac muscle lineages,D0040,F,340
+Cardiac muscle lineages,D0041,M,270
+Cardiac muscle lineages,D0042,M,80
+Cardiac muscle lineages,D0043,F,26
+Cardiac muscle lineages,D0044,F,47
+Cardiac muscle lineages,D0045,M,56
+Cardiac muscle lineages,D0046,M,83
+Cardiac muscle lineages,D0047,M,140
+Cardiac muscle lineages,D0048,M,14
+Cardiac muscle lineages,D0049,F,115
+Cardiac muscle lineages,D0050,M,360
+Cardiac muscle lineages,D0051,F,330
+Cardiac muscle lineages,D0052,F,67
+Cardiac muscle lineages,D0053,M,27
+Cardiac muscle lineages,D0054,M,36
+Cardiac muscle lineages,D0055,F,145
+Cardiac muscle lineages,D0056,M,175
+Cardiac muscle lineages,D0057,F,138
+Cardiac muscle lineages,D0058,M,25
+Cardiac muscle lineages,D0059,M,346
+Cardiac muscle lineages,D0060,F,166
+Cardiac muscle lineages,D0061,F,16
+Cholinergic neurons,D0001,F,2
+Cholinergic neurons,D0002,M,83
+Cholinergic neurons,D0003,F,501
+Cholinergic neurons,D0004,F,3
+Cholinergic neurons,D0005,M,46
+Cholinergic neurons,D0006,M,502
+Cholinergic neurons,D0007,M,137
+Cholinergic neurons,D0008,F,45
+Cholinergic neurons,D0009,M,326
+Cholinergic neurons,D0010,M,8
+Cholinergic neurons,D0011,F,11
+Cholinergic neurons,D0012,F,477
+Cholinergic neurons,D0013,F,136
+Cholinergic neurons,D0014,M,261
+Cholinergic neurons,D0015,F,19
+Cholinergic neurons,D0016,M,225
+Cholinergic neurons,D0017,F,3
+Cholinergic neurons,D0018,F,196
+Cholinergic neurons,D0019,F,126
+Cholinergic neurons,D0020,M,1
+Cholinergic neurons,D0021,M,27
+Cholinergic neurons,D0022,M,506
+Cholinergic neurons,D0023,F,156
+Cholinergic neurons,D0024,F,43
+Cholinergic neurons,D0025,F,9
+Cholinergic neurons,D0026,M,1
+Cholinergic neurons,D0027,F,578
+Cholinergic neurons,D0028,M,35
+Cholinergic neurons,D0029,M,40
+Cholinergic neurons,D0030,F,143
+Cholinergic neurons,D0031,M,2
+Cholinergic neurons,D0032,F,187
+Cholinergic neurons,D0033,F,69
+Cholinergic neurons,D0034,M,143
+Cholinergic neurons,D0035,M,6
+Cholinergic neurons,D0036,F,840
+Cholinergic neurons,D0037,F,130
+Cholinergic neurons,D0038,M,26
+Cholinergic neurons,D0039,M,485
+Cholinergic neurons,D0040,F,411
+Cholinergic neurons,D0041,M,42
+Cholinergic neurons,D0042,M,5
+Cholinergic neurons,D0043,F,23
+Cholinergic neurons,D0044,F,2
+Cholinergic neurons,D0045,M,253
+Cholinergic neurons,D0046,M,122
+Cholinergic neurons,D0047,M,577
+Cholinergic neurons,D0048,M,2
+Cholinergic neurons,D0049,F,14
+Cholinergic neurons,D0050,M,62
+Cholinergic neurons,D0051,F,93
+Cholinergic neurons,D0052,F,19
+Cholinergic neurons,D0053,M,22
+Cholinergic neurons,D0054,M,6
+Cholinergic neurons,D0055,F,37
+Cholinergic neurons,D0056,M,18
+Cholinergic neurons,D0057,F,567
+Cholinergic neurons,D0058,M,3
+Cholinergic neurons,D0059,M,28
+Cholinergic neurons,D0060,F,16
+Cholinergic neurons,D0061,F,3
+Chondroctye progenitors,D0001,F,793
+Chondroctye progenitors,D0002,M,753
+Chondroctye progenitors,D0003,F,962
+Chondroctye progenitors,D0004,F,489
+Chondroctye progenitors,D0005,M,2020
+Chondroctye progenitors,D0006,M,733
+Chondroctye progenitors,D0007,M,948
+Chondroctye progenitors,D0008,F,218
+Chondroctye progenitors,D0009,M,1179
+Chondroctye progenitors,D0010,M,902
+Chondroctye progenitors,D0011,F,114
+Chondroctye progenitors,D0012,F,841
+Chondroctye progenitors,D0013,F,900
+Chondroctye progenitors,D0014,M,1087
+Chondroctye progenitors,D0015,F,710
+Chondroctye progenitors,D0016,M,1103
+Chondroctye progenitors,D0017,F,587
+Chondroctye progenitors,D0018,F,896
+Chondroctye progenitors,D0019,F,869
+Chondroctye progenitors,D0020,M,826
+Chondroctye progenitors,D0021,M,771
+Chondroctye progenitors,D0022,M,928
+Chondroctye progenitors,D0023,F,1275
+Chondroctye progenitors,D0024,F,1215
+Chondroctye progenitors,D0025,F,476
+Chondroctye progenitors,D0026,M,660
+Chondroctye progenitors,D0027,F,1066
+Chondroctye progenitors,D0028,M,1206
+Chondroctye progenitors,D0029,M,655
+Chondroctye progenitors,D0030,F,1166
+Chondroctye progenitors,D0031,M,611
+Chondroctye progenitors,D0032,F,1264
+Chondroctye progenitors,D0033,F,201
+Chondroctye progenitors,D0034,M,930
+Chondroctye progenitors,D0035,M,697
+Chondroctye progenitors,D0036,F,1312
+Chondroctye progenitors,D0037,F,402
+Chondroctye progenitors,D0038,M,212
+Chondroctye progenitors,D0039,M,1067
+Chondroctye progenitors,D0040,F,602
+Chondroctye progenitors,D0041,M,219
+Chondroctye progenitors,D0042,M,834
+Chondroctye progenitors,D0043,F,459
+Chondroctye progenitors,D0044,F,739
+Chondroctye progenitors,D0045,M,456
+Chondroctye progenitors,D0046,M,908
+Chondroctye progenitors,D0047,M,970
+Chondroctye progenitors,D0048,M,495
+Chondroctye progenitors,D0049,F,105
+Chondroctye progenitors,D0050,M,253
+Chondroctye progenitors,D0051,F,427
+Chondroctye progenitors,D0052,F,485
+Chondroctye progenitors,D0053,M,587
+Chondroctye progenitors,D0054,M,647
+Chondroctye progenitors,D0055,F,192
+Chondroctye progenitors,D0056,M,122
+Chondroctye progenitors,D0057,F,1141
+Chondroctye progenitors,D0058,M,48
+Chondroctye progenitors,D0059,M,140
+Chondroctye progenitors,D0060,F,63
+Chondroctye progenitors,D0061,F,8
+Chondrocytes & osteoblasts,D0001,F,1252
+Chondrocytes & osteoblasts,D0002,M,4001
+Chondrocytes & osteoblasts,D0003,F,1229
+Chondrocytes & osteoblasts,D0004,F,655
+Chondrocytes & osteoblasts,D0005,M,7993
+Chondrocytes & osteoblasts,D0006,M,328
+Chondrocytes & osteoblasts,D0007,M,5566
+Chondrocytes & osteoblasts,D0008,F,10
+Chondrocytes & osteoblasts,D0009,M,3996
+Chondrocytes & osteoblasts,D0010,M,2041
+Chondrocytes & osteoblasts,D0012,F,618
+Chondrocytes & osteoblasts,D0013,F,5181
+Chondrocytes & osteoblasts,D0014,M,4446
+Chondrocytes & osteoblasts,D0015,F,3196
+Chondrocytes & osteoblasts,D0016,M,4448
+Chondrocytes & osteoblasts,D0017,F,1261
+Chondrocytes & osteoblasts,D0018,F,4434
+Chondrocytes & osteoblasts,D0019,F,5088
+Chondrocytes & osteoblasts,D0020,M,1514
+Chondrocytes & osteoblasts,D0021,M,3046
+Chondrocytes & osteoblasts,D0022,M,1786
+Chondrocytes & osteoblasts,D0023,F,5249
+Chondrocytes & osteoblasts,D0024,F,5123
+Chondrocytes & osteoblasts,D0025,F,1337
+Chondrocytes & osteoblasts,D0026,M,831
+Chondrocytes & osteoblasts,D0027,F,1586
+Chondrocytes & osteoblasts,D0028,M,6046
+Chondrocytes & osteoblasts,D0029,M,3675
+Chondrocytes & osteoblasts,D0030,F,6152
+Chondrocytes & osteoblasts,D0031,M,1001
+Chondrocytes & osteoblasts,D0032,F,6388
+Chondrocytes & osteoblasts,D0033,F,8
+Chondrocytes & osteoblasts,D0034,M,4864
+Chondrocytes & osteoblasts,D0035,M,1458
+Chondrocytes & osteoblasts,D0036,F,1375
+Chondrocytes & osteoblasts,D0037,F,20
+Chondrocytes & osteoblasts,D0038,M,14
+Chondrocytes & osteoblasts,D0039,M,2168
+Chondrocytes & osteoblasts,D0040,F,291
+Chondrocytes & osteoblasts,D0041,M,6
+Chondrocytes & osteoblasts,D0042,M,2181
+Chondrocytes & osteoblasts,D0043,F,1910
+Chondrocytes & osteoblasts,D0044,F,1017
+Chondrocytes & osteoblasts,D0045,M,800
+Chondrocytes & osteoblasts,D0046,M,5752
+Chondrocytes & osteoblasts,D0047,M,1823
+Chondrocytes & osteoblasts,D0048,M,853
+Chondrocytes & osteoblasts,D0049,F,3
+Chondrocytes & osteoblasts,D0050,M,3
+Chondrocytes & osteoblasts,D0051,F,11
+Chondrocytes & osteoblasts,D0052,F,2164
+Chondrocytes & osteoblasts,D0053,M,2922
+Chondrocytes & osteoblasts,D0054,M,1250
+Chondrocytes & osteoblasts,D0055,F,2
+Chondrocytes & osteoblasts,D0057,F,1649
+Chondrocytes & osteoblasts,D0059,M,4
+Connective tissue progenitors,D0001,F,6465
+Connective tissue progenitors,D0002,M,1541
+Connective tissue progenitors,D0003,F,118
+Connective tissue progenitors,D0004,F,4061
+Connective tissue progenitors,D0005,M,12193
+Connective tissue progenitors,D0006,M,71
+Connective tissue progenitors,D0007,M,1917
+Connective tissue progenitors,D0008,F,2
+Connective tissue progenitors,D0009,M,689
+Connective tissue progenitors,D0010,M,8275
+Connective tissue progenitors,D0011,F,3
+Connective tissue progenitors,D0012,F,72
+Connective tissue progenitors,D0013,F,1988
+Connective tissue progenitors,D0014,M,1080
+Connective tissue progenitors,D0015,F,3667
+Connective tissue progenitors,D0016,M,819
+Connective tissue progenitors,D0017,F,6144
+Connective tissue progenitors,D0018,F,1089
+Connective tissue progenitors,D0019,F,1951
+Connective tissue progenitors,D0020,M,6808
+Connective tissue progenitors,D0021,M,4468
+Connective tissue progenitors,D0022,M,204
+Connective tissue progenitors,D0023,F,1420
+Connective tissue progenitors,D0024,F,6380
+Connective tissue progenitors,D0025,F,3132
+Connective tissue progenitors,D0026,M,5022
+Connective tissue progenitors,D0027,F,163
+Connective tissue progenitors,D0028,M,8634
+Connective tissue progenitors,D0029,M,3687
+Connective tissue progenitors,D0030,F,2736
+Connective tissue progenitors,D0031,M,4896
+Connective tissue progenitors,D0032,F,1849
+Connective tissue progenitors,D0033,F,4
+Connective tissue progenitors,D0034,M,1687
+Connective tissue progenitors,D0035,M,5481
+Connective tissue progenitors,D0036,F,230
+Connective tissue progenitors,D0037,F,11
+Connective tissue progenitors,D0038,M,4
+Connective tissue progenitors,D0039,M,294
+Connective tissue progenitors,D0040,F,65
+Connective tissue progenitors,D0041,M,1
+Connective tissue progenitors,D0042,M,7274
+Connective tissue progenitors,D0043,F,3084
+Connective tissue progenitors,D0044,F,5927
+Connective tissue progenitors,D0045,M,103
+Connective tissue progenitors,D0046,M,2694
+Connective tissue progenitors,D0047,M,236
+Connective tissue progenitors,D0048,M,3994
+Connective tissue progenitors,D0049,F,2
+Connective tissue progenitors,D0050,M,1
+Connective tissue progenitors,D0051,F,9
+Connective tissue progenitors,D0052,F,2688
+Connective tissue progenitors,D0053,M,3830
+Connective tissue progenitors,D0054,M,5275
+Connective tissue progenitors,D0055,F,5
+Connective tissue progenitors,D0057,F,199
+Connective tissue progenitors,D0058,M,1
+Connective tissue progenitors,D0059,M,3
+Connective tissue progenitors,D0061,F,2
+Definitive erythroid lineage,D0001,F,2206
+Definitive erythroid lineage,D0002,M,1163
+Definitive erythroid lineage,D0003,F,500
+Definitive erythroid lineage,D0004,F,1690
+Definitive erythroid lineage,D0005,M,5175
+Definitive erythroid lineage,D0006,M,390
+Definitive erythroid lineage,D0007,M,1165
+Definitive erythroid lineage,D0008,F,39
+Definitive erythroid lineage,D0009,M,689
+Definitive erythroid lineage,D0010,M,4022
+Definitive erythroid lineage,D0011,F,63
+Definitive erythroid lineage,D0012,F,262
+Definitive erythroid lineage,D0013,F,1759
+Definitive erythroid lineage,D0014,M,747
+Definitive erythroid lineage,D0015,F,2170
+Definitive erythroid lineage,D0016,M,992
+Definitive erythroid lineage,D0017,F,2366
+Definitive erythroid lineage,D0018,F,1093
+Definitive erythroid lineage,D0019,F,1648
+Definitive erythroid lineage,D0020,M,2095
+Definitive erythroid lineage,D0021,M,2096
+Definitive erythroid lineage,D0022,M,586
+Definitive erythroid lineage,D0023,F,1457
+Definitive erythroid lineage,D0024,F,3352
+Definitive erythroid lineage,D0025,F,784
+Definitive erythroid lineage,D0026,M,2394
+Definitive erythroid lineage,D0027,F,439
+Definitive erythroid lineage,D0028,M,3434
+Definitive erythroid lineage,D0029,M,1914
+Definitive erythroid lineage,D0030,F,2086
+Definitive erythroid lineage,D0031,M,2999
+Definitive erythroid lineage,D0032,F,1450
+Definitive erythroid lineage,D0033,F,87
+Definitive erythroid lineage,D0034,M,1099
+Definitive erythroid lineage,D0035,M,1955
+Definitive erythroid lineage,D0036,F,966
+Definitive erythroid lineage,D0037,F,168
+Definitive erythroid lineage,D0038,M,51
+Definitive erythroid lineage,D0039,M,728
+Definitive erythroid lineage,D0040,F,310
+Definitive erythroid lineage,D0041,M,97
+Definitive erythroid lineage,D0042,M,2914
+Definitive erythroid lineage,D0043,F,1743
+Definitive erythroid lineage,D0044,F,2899
+Definitive erythroid lineage,D0045,M,249
+Definitive erythroid lineage,D0046,M,1540
+Definitive erythroid lineage,D0047,M,467
+Definitive erythroid lineage,D0048,M,1982
+Definitive erythroid lineage,D0049,F,10
+Definitive erythroid lineage,D0050,M,116
+Definitive erythroid lineage,D0051,F,160
+Definitive erythroid lineage,D0052,F,844
+Definitive erythroid lineage,D0053,M,1745
+Definitive erythroid lineage,D0054,M,1756
+Definitive erythroid lineage,D0055,F,45
+Definitive erythroid lineage,D0056,M,51
+Definitive erythroid lineage,D0057,F,468
+Definitive erythroid lineage,D0058,M,30
+Definitive erythroid lineage,D0059,M,101
+Definitive erythroid lineage,D0060,F,45
+Definitive erythroid lineage,D0061,F,10
+Early mesenchyme,D0001,F,8
+Early mesenchyme,D0002,M,484
+Early mesenchyme,D0003,F,3826
+Early mesenchyme,D0004,F,9
+Early mesenchyme,D0005,M,310
+Early mesenchyme,D0006,M,4453
+Early mesenchyme,D0007,M,736
+Early mesenchyme,D0008,F,2422
+Early mesenchyme,D0009,M,1871
+Early mesenchyme,D0010,M,26
+Early mesenchyme,D0011,F,1790
+Early mesenchyme,D0012,F,4553
+Early mesenchyme,D0013,F,639
+Early mesenchyme,D0014,M,1415
+Early mesenchyme,D0015,F,81
+Early mesenchyme,D0016,M,1406
+Early mesenchyme,D0017,F,20
+Early mesenchyme,D0018,F,1014
+Early mesenchyme,D0019,F,624
+Early mesenchyme,D0020,M,31
+Early mesenchyme,D0021,M,98
+Early mesenchyme,D0022,M,3054
+Early mesenchyme,D0023,F,976
+Early mesenchyme,D0024,F,235
+Early mesenchyme,D0025,F,34
+Early mesenchyme,D0026,M,10
+Early mesenchyme,D0027,F,4395
+Early mesenchyme,D0028,M,256
+Early mesenchyme,D0029,M,143
+Early mesenchyme,D0030,F,742
+Early mesenchyme,D0031,M,9
+Early mesenchyme,D0032,F,767
+Early mesenchyme,D0033,F,2299
+Early mesenchyme,D0034,M,784
+Early mesenchyme,D0035,M,23
+Early mesenchyme,D0036,F,6871
+Early mesenchyme,D0037,F,2948
+Early mesenchyme,D0038,M,2290
+Early mesenchyme,D0039,M,3178
+Early mesenchyme,D0040,F,3855
+Early mesenchyme,D0041,M,2248
+Early mesenchyme,D0042,M,19
+Early mesenchyme,D0043,F,85
+Early mesenchyme,D0044,F,12
+Early mesenchyme,D0045,M,1526
+Early mesenchyme,D0046,M,692
+Early mesenchyme,D0047,M,3625
+Early mesenchyme,D0048,M,4
+Early mesenchyme,D0049,F,921
+Early mesenchyme,D0050,M,2347
+Early mesenchyme,D0051,F,4236
+Early mesenchyme,D0052,F,114
+Early mesenchyme,D0053,M,102
+Early mesenchyme,D0054,M,12
+Early mesenchyme,D0055,F,2824
+Early mesenchyme,D0056,M,1494
+Early mesenchyme,D0057,F,4314
+Early mesenchyme,D0058,M,1112
+Early mesenchyme,D0059,M,2138
+Early mesenchyme,D0060,F,1134
+Early mesenchyme,D0061,F,902
+Endothelial cells,D0001,F,847
+Endothelial cells,D0002,M,527
+Endothelial cells,D0003,F,874
+Endothelial cells,D0004,F,567
+Endothelial cells,D0005,M,1623
+Endothelial cells,D0006,M,849
+Endothelial cells,D0007,M,756
+Endothelial cells,D0008,F,376
+Endothelial cells,D0009,M,830
+Endothelial cells,D0010,M,958
+Endothelial cells,D0011,F,411
+Endothelial cells,D0012,F,857
+Endothelial cells,D0013,F,738
+Endothelial cells,D0014,M,880
+Endothelial cells,D0015,F,644
+Endothelial cells,D0016,M,706
+Endothelial cells,D0017,F,819
+Endothelial cells,D0018,F,559
+Endothelial cells,D0019,F,777
+Endothelial cells,D0020,M,839
+Endothelial cells,D0021,M,807
+Endothelial cells,D0022,M,867
+Endothelial cells,D0023,F,887
+Endothelial cells,D0024,F,1148
+Endothelial cells,D0025,F,455
+Endothelial cells,D0026,M,796
+Endothelial cells,D0027,F,1099
+Endothelial cells,D0028,M,1287
+Endothelial cells,D0029,M,515
+Endothelial cells,D0030,F,1640
+Endothelial cells,D0031,M,756
+Endothelial cells,D0032,F,908
+Endothelial cells,D0033,F,404
+Endothelial cells,D0034,M,697
+Endothelial cells,D0035,M,807
+Endothelial cells,D0036,F,1503
+Endothelial cells,D0037,F,655
+Endothelial cells,D0038,M,331
+Endothelial cells,D0039,M,1000
+Endothelial cells,D0040,F,869
+Endothelial cells,D0041,M,385
+Endothelial cells,D0042,M,944
+Endothelial cells,D0043,F,444
+Endothelial cells,D0044,F,801
+Endothelial cells,D0045,M,388
+Endothelial cells,D0046,M,1158
+Endothelial cells,D0047,M,944
+Endothelial cells,D0048,M,471
+Endothelial cells,D0049,F,191
+Endothelial cells,D0050,M,370
+Endothelial cells,D0051,F,810
+Endothelial cells,D0052,F,597
+Endothelial cells,D0053,M,714
+Endothelial cells,D0054,M,693
+Endothelial cells,D0055,F,518
+Endothelial cells,D0056,M,246
+Endothelial cells,D0057,F,893
+Endothelial cells,D0058,M,174
+Endothelial cells,D0059,M,398
+Endothelial cells,D0060,F,262
+Endothelial cells,D0061,F,164
+Ependymal cell,D0001,F,175
+Ependymal cell,D0002,M,239
+Ependymal cell,D0003,F,210
+Ependymal cell,D0004,F,133
+Ependymal cell,D0005,M,678
+Ependymal cell,D0006,M,177
+Ependymal cell,D0007,M,348
+Ependymal cell,D0008,F,31
+Ependymal cell,D0009,M,269
+Ependymal cell,D0010,M,243
+Ependymal cell,D0011,F,18
+Ependymal cell,D0012,F,177
+Ependymal cell,D0013,F,347
+Ependymal cell,D0014,M,290
+Ependymal cell,D0015,F,251
+Ependymal cell,D0016,M,287
+Ependymal cell,D0017,F,190
+Ependymal cell,D0018,F,301
+Ependymal cell,D0019,F,324
+Ependymal cell,D0020,M,196
+Ependymal cell,D0021,M,221
+Ependymal cell,D0022,M,173
+Ependymal cell,D0023,F,397
+Ependymal cell,D0024,F,410
+Ependymal cell,D0025,F,170
+Ependymal cell,D0026,M,207
+Ependymal cell,D0027,F,198
+Ependymal cell,D0028,M,405
+Ependymal cell,D0029,M,246
+Ependymal cell,D0030,F,401
+Ependymal cell,D0031,M,162
+Ependymal cell,D0032,F,376
+Ependymal cell,D0033,F,33
+Ependymal cell,D0034,M,340
+Ependymal cell,D0035,M,198
+Ependymal cell,D0036,F,333
+Ependymal cell,D0037,F,72
+Ependymal cell,D0038,M,47
+Ependymal cell,D0039,M,227
+Ependymal cell,D0040,F,137
+Ependymal cell,D0041,M,32
+Ependymal cell,D0042,M,251
+Ependymal cell,D0043,F,224
+Ependymal cell,D0044,F,226
+Ependymal cell,D0045,M,101
+Ependymal cell,D0046,M,337
+Ependymal cell,D0047,M,248
+Ependymal cell,D0048,M,115
+Ependymal cell,D0049,F,9
+Ependymal cell,D0050,M,57
+Ependymal cell,D0051,F,51
+Ependymal cell,D0052,F,222
+Ependymal cell,D0053,M,195
+Ependymal cell,D0054,M,175
+Ependymal cell,D0055,F,30
+Ependymal cell,D0056,M,21
+Ependymal cell,D0057,F,237
+Ependymal cell,D0058,M,6
+Ependymal cell,D0059,M,32
+Ependymal cell,D0060,F,8
+Ependymal cell,D0061,F,12
+Epithelial cells,D0001,F,1826
+Epithelial cells,D0002,M,1346
+Epithelial cells,D0003,F,1644
+Epithelial cells,D0004,F,1238
+Epithelial cells,D0005,M,4187
+Epithelial cells,D0006,M,1735
+Epithelial cells,D0007,M,2132
+Epithelial cells,D0008,F,961
+Epithelial cells,D0009,M,1888
+Epithelial cells,D0010,M,2138
+Epithelial cells,D0011,F,910
+Epithelial cells,D0012,F,1575
+Epithelial cells,D0013,F,1821
+Epithelial cells,D0014,M,1811
+Epithelial cells,D0015,F,1536
+Epithelial cells,D0016,M,1645
+Epithelial cells,D0017,F,1600
+Epithelial cells,D0018,F,1644
+Epithelial cells,D0019,F,1838
+Epithelial cells,D0020,M,1790
+Epithelial cells,D0021,M,1393
+Epithelial cells,D0022,M,1649
+Epithelial cells,D0023,F,1938
+Epithelial cells,D0024,F,2449
+Epithelial cells,D0025,F,1071
+Epithelial cells,D0026,M,1487
+Epithelial cells,D0027,F,2028
+Epithelial cells,D0028,M,3006
+Epithelial cells,D0029,M,1567
+Epithelial cells,D0030,F,2475
+Epithelial cells,D0031,M,1421
+Epithelial cells,D0032,F,2118
+Epithelial cells,D0033,F,841
+Epithelial cells,D0034,M,1773
+Epithelial cells,D0035,M,1568
+Epithelial cells,D0036,F,2763
+Epithelial cells,D0037,F,1306
+Epithelial cells,D0038,M,884
+Epithelial cells,D0039,M,1919
+Epithelial cells,D0040,F,1558
+Epithelial cells,D0041,M,927
+Epithelial cells,D0042,M,2010
+Epithelial cells,D0043,F,1178
+Epithelial cells,D0044,F,1634
+Epithelial cells,D0045,M,837
+Epithelial cells,D0046,M,2243
+Epithelial cells,D0047,M,1677
+Epithelial cells,D0048,M,1118
+Epithelial cells,D0049,F,478
+Epithelial cells,D0050,M,894
+Epithelial cells,D0051,F,1628
+Epithelial cells,D0052,F,1225
+Epithelial cells,D0053,M,1407
+Epithelial cells,D0054,M,1454
+Epithelial cells,D0055,F,1392
+Epithelial cells,D0056,M,620
+Epithelial cells,D0057,F,2070
+Epithelial cells,D0058,M,522
+Epithelial cells,D0059,M,1092
+Epithelial cells,D0060,F,494
+Epithelial cells,D0061,F,293
+Excitatory neurons,D0001,F,4434
+Excitatory neurons,D0002,M,875
+Excitatory neurons,D0003,F,132
+Excitatory neurons,D0004,F,3353
+Excitatory neurons,D0005,M,7814
+Excitatory neurons,D0006,M,95
+Excitatory neurons,D0007,M,1083
+Excitatory neurons,D0008,F,15
+Excitatory neurons,D0009,M,574
+Excitatory neurons,D0010,M,5079
+Excitatory neurons,D0011,F,15
+Excitatory neurons,D0012,F,121
+Excitatory neurons,D0013,F,1082
+Excitatory neurons,D0014,M,648
+Excitatory neurons,D0015,F,2191
+Excitatory neurons,D0016,M,510
+Excitatory neurons,D0017,F,4327
+Excitatory neurons,D0018,F,698
+Excitatory neurons,D0019,F,1058
+Excitatory neurons,D0020,M,4812
+Excitatory neurons,D0021,M,2700
+Excitatory neurons,D0022,M,194
+Excitatory neurons,D0023,F,853
+Excitatory neurons,D0024,F,3991
+Excitatory neurons,D0025,F,2504
+Excitatory neurons,D0026,M,4556
+Excitatory neurons,D0027,F,180
+Excitatory neurons,D0028,M,5106
+Excitatory neurons,D0029,M,2039
+Excitatory neurons,D0030,F,1607
+Excitatory neurons,D0031,M,3909
+Excitatory neurons,D0032,F,1027
+Excitatory neurons,D0033,F,15
+Excitatory neurons,D0034,M,958
+Excitatory neurons,D0035,M,3878
+Excitatory neurons,D0036,F,270
+Excitatory neurons,D0037,F,23
+Excitatory neurons,D0038,M,8
+Excitatory neurons,D0039,M,260
+Excitatory neurons,D0040,F,87
+Excitatory neurons,D0041,M,16
+Excitatory neurons,D0042,M,4366
+Excitatory neurons,D0043,F,2272
+Excitatory neurons,D0044,F,4810
+Excitatory neurons,D0045,M,87
+Excitatory neurons,D0046,M,1392
+Excitatory neurons,D0047,M,213
+Excitatory neurons,D0048,M,3069
+Excitatory neurons,D0049,F,4
+Excitatory neurons,D0050,M,13
+Excitatory neurons,D0051,F,18
+Excitatory neurons,D0052,F,1956
+Excitatory neurons,D0053,M,2154
+Excitatory neurons,D0054,M,4189
+Excitatory neurons,D0055,F,30
+Excitatory neurons,D0056,M,4
+Excitatory neurons,D0057,F,208
+Excitatory neurons,D0058,M,3
+Excitatory neurons,D0059,M,11
+Excitatory neurons,D0060,F,2
+Excitatory neurons,D0061,F,1
+Granule neurons,D0001,F,1396
+Granule neurons,D0002,M,224
+Granule neurons,D0003,F,26
+Granule neurons,D0004,F,940
+Granule neurons,D0005,M,1634
+Granule neurons,D0006,M,10
+Granule neurons,D0007,M,266
+Granule neurons,D0009,M,164
+Granule neurons,D0010,M,1866
+Granule neurons,D0012,F,24
+Granule neurons,D0013,F,260
+Granule neurons,D0014,M,164
+Granule neurons,D0015,F,592
+Granule neurons,D0016,M,178
+Granule neurons,D0017,F,1202
+Granule neurons,D0018,F,177
+Granule neurons,D0019,F,303
+Granule neurons,D0020,M,1229
+Granule neurons,D0021,M,524
+Granule neurons,D0022,M,72
+Granule neurons,D0023,F,208
+Granule neurons,D0024,F,870
+Granule neurons,D0025,F,402
+Granule neurons,D0026,M,1284
+Granule neurons,D0027,F,48
+Granule neurons,D0028,M,1060
+Granule neurons,D0029,M,403
+Granule neurons,D0030,F,320
+Granule neurons,D0031,M,1509
+Granule neurons,D0032,F,278
+Granule neurons,D0034,M,244
+Granule neurons,D0035,M,986
+Granule neurons,D0036,F,44
+Granule neurons,D0039,M,55
+Granule neurons,D0040,F,9
+Granule neurons,D0042,M,1472
+Granule neurons,D0043,F,472
+Granule neurons,D0044,F,1579
+Granule neurons,D0045,M,30
+Granule neurons,D0046,M,347
+Granule neurons,D0047,M,46
+Granule neurons,D0048,M,1162
+Granule neurons,D0052,F,384
+Granule neurons,D0053,M,471
+Granule neurons,D0054,M,1296
+Granule neurons,D0057,F,52
+Granule neurons,D0061,F,1
+Hepatocytes,D0001,F,994
+Hepatocytes,D0002,M,215
+Hepatocytes,D0003,F,90
+Hepatocytes,D0004,F,704
+Hepatocytes,D0005,M,1351
+Hepatocytes,D0006,M,78
+Hepatocytes,D0007,M,244
+Hepatocytes,D0008,F,25
+Hepatocytes,D0009,M,198
+Hepatocytes,D0010,M,1152
+Hepatocytes,D0011,F,129
+Hepatocytes,D0012,F,121
+Hepatocytes,D0013,F,338
+Hepatocytes,D0014,M,247
+Hepatocytes,D0015,F,443
+Hepatocytes,D0016,M,279
+Hepatocytes,D0017,F,853
+Hepatocytes,D0018,F,226
+Hepatocytes,D0019,F,314
+Hepatocytes,D0020,M,906
+Hepatocytes,D0021,M,619
+Hepatocytes,D0022,M,106
+Hepatocytes,D0023,F,271
+Hepatocytes,D0024,F,732
+Hepatocytes,D0025,F,333
+Hepatocytes,D0026,M,841
+Hepatocytes,D0027,F,151
+Hepatocytes,D0028,M,794
+Hepatocytes,D0029,M,398
+Hepatocytes,D0030,F,325
+Hepatocytes,D0031,M,1069
+Hepatocytes,D0032,F,201
+Hepatocytes,D0033,F,8
+Hepatocytes,D0034,M,265
+Hepatocytes,D0035,M,677
+Hepatocytes,D0036,F,157
+Hepatocytes,D0037,F,24
+Hepatocytes,D0038,M,28
+Hepatocytes,D0039,M,143
+Hepatocytes,D0040,F,72
+Hepatocytes,D0041,M,12
+Hepatocytes,D0042,M,1050
+Hepatocytes,D0043,F,489
+Hepatocytes,D0044,F,1335
+Hepatocytes,D0045,M,29
+Hepatocytes,D0046,M,389
+Hepatocytes,D0047,M,48
+Hepatocytes,D0048,M,956
+Hepatocytes,D0049,F,14
+Hepatocytes,D0050,M,24
+Hepatocytes,D0051,F,38
+Hepatocytes,D0052,F,205
+Hepatocytes,D0053,M,436
+Hepatocytes,D0054,M,895
+Hepatocytes,D0055,F,27
+Hepatocytes,D0056,M,5
+Hepatocytes,D0057,F,118
+Hepatocytes,D0058,M,21
+Hepatocytes,D0059,M,12
+Hepatocytes,D0060,F,26
+Hepatocytes,D0061,F,9
+Inhibitory interneurons,D0001,F,800
+Inhibitory interneurons,D0002,M,508
+Inhibitory interneurons,D0003,F,110
+Inhibitory interneurons,D0004,F,575
+Inhibitory interneurons,D0005,M,1949
+Inhibitory interneurons,D0006,M,56
+Inhibitory interneurons,D0007,M,632
+Inhibitory interneurons,D0009,M,360
+Inhibitory interneurons,D0010,M,1277
+Inhibitory interneurons,D0011,F,1
+Inhibitory interneurons,D0012,F,68
+Inhibitory interneurons,D0013,F,650
+Inhibitory interneurons,D0014,M,453
+Inhibitory interneurons,D0015,F,761
+Inhibitory interneurons,D0016,M,465
+Inhibitory interneurons,D0017,F,662
+Inhibitory interneurons,D0018,F,431
+Inhibitory interneurons,D0019,F,608
+Inhibitory interneurons,D0020,M,901
+Inhibitory interneurons,D0021,M,724
+Inhibitory interneurons,D0022,M,165
+Inhibitory interneurons,D0023,F,567
+Inhibitory interneurons,D0024,F,1147
+Inhibitory interneurons,D0025,F,424
+Inhibitory interneurons,D0026,M,841
+Inhibitory interneurons,D0027,F,152
+Inhibitory interneurons,D0028,M,1428
+Inhibitory interneurons,D0029,M,646
+Inhibitory interneurons,D0030,F,730
+Inhibitory interneurons,D0031,M,993
+Inhibitory interneurons,D0032,F,658
+Inhibitory interneurons,D0033,F,3
+Inhibitory interneurons,D0034,M,563
+Inhibitory interneurons,D0035,M,652
+Inhibitory interneurons,D0036,F,152
+Inhibitory interneurons,D0037,F,6
+Inhibitory interneurons,D0038,M,1
+Inhibitory interneurons,D0039,M,186
+Inhibitory interneurons,D0040,F,45
+Inhibitory interneurons,D0041,M,1
+Inhibitory interneurons,D0042,M,988
+Inhibitory interneurons,D0043,F,633
+Inhibitory interneurons,D0044,F,986
+Inhibitory interneurons,D0045,M,69
+Inhibitory interneurons,D0046,M,698
+Inhibitory interneurons,D0047,M,185
+Inhibitory interneurons,D0048,M,618
+Inhibitory interneurons,D0051,F,3
+Inhibitory interneurons,D0052,F,510
+Inhibitory interneurons,D0053,M,602
+Inhibitory interneurons,D0054,M,651
+Inhibitory interneurons,D0057,F,148
+Inhibitory interneurons,D0058,M,1
+Inhibitory neuron progenitors,D0001,F,493
+Inhibitory neuron progenitors,D0002,M,1228
+Inhibitory neuron progenitors,D0003,F,418
+Inhibitory neuron progenitors,D0004,F,467
+Inhibitory neuron progenitors,D0005,M,3657
+Inhibitory neuron progenitors,D0006,M,187
+Inhibitory neuron progenitors,D0007,M,1679
+Inhibitory neuron progenitors,D0008,F,8
+Inhibitory neuron progenitors,D0009,M,1132
+Inhibitory neuron progenitors,D0010,M,816
+Inhibitory neuron progenitors,D0012,F,287
+Inhibitory neuron progenitors,D0013,F,1638
+Inhibitory neuron progenitors,D0014,M,1301
+Inhibitory neuron progenitors,D0015,F,1356
+Inhibitory neuron progenitors,D0016,M,1378
+Inhibitory neuron progenitors,D0017,F,536
+Inhibitory neuron progenitors,D0018,F,1384
+Inhibitory neuron progenitors,D0019,F,1624
+Inhibitory neuron progenitors,D0020,M,684
+Inhibitory neuron progenitors,D0021,M,1244
+Inhibitory neuron progenitors,D0022,M,568
+Inhibitory neuron progenitors,D0023,F,1635
+Inhibitory neuron progenitors,D0024,F,2052
+Inhibitory neuron progenitors,D0025,F,746
+Inhibitory neuron progenitors,D0026,M,591
+Inhibitory neuron progenitors,D0027,F,502
+Inhibitory neuron progenitors,D0028,M,2374
+Inhibitory neuron progenitors,D0029,M,1351
+Inhibitory neuron progenitors,D0030,F,2106
+Inhibitory neuron progenitors,D0031,M,496
+Inhibitory neuron progenitors,D0032,F,1849
+Inhibitory neuron progenitors,D0033,F,7
+Inhibitory neuron progenitors,D0034,M,1587
+Inhibitory neuron progenitors,D0035,M,601
+Inhibitory neuron progenitors,D0036,F,579
+Inhibitory neuron progenitors,D0037,F,24
+Inhibitory neuron progenitors,D0038,M,6
+Inhibitory neuron progenitors,D0039,M,674
+Inhibitory neuron progenitors,D0040,F,137
+Inhibitory neuron progenitors,D0041,M,4
+Inhibitory neuron progenitors,D0042,M,730
+Inhibitory neuron progenitors,D0043,F,1282
+Inhibitory neuron progenitors,D0044,F,663
+Inhibitory neuron progenitors,D0045,M,270
+Inhibitory neuron progenitors,D0046,M,1944
+Inhibitory neuron progenitors,D0047,M,580
+Inhibitory neuron progenitors,D0048,M,386
+Inhibitory neuron progenitors,D0049,F,2
+Inhibitory neuron progenitors,D0050,M,9
+Inhibitory neuron progenitors,D0051,F,15
+Inhibitory neuron progenitors,D0052,F,1035
+Inhibitory neuron progenitors,D0053,M,1068
+Inhibitory neuron progenitors,D0054,M,470
+Inhibitory neuron progenitors,D0055,F,5
+Inhibitory neuron progenitors,D0056,M,2
+Inhibitory neuron progenitors,D0057,F,517
+Inhibitory neuron progenitors,D0058,M,2
+Inhibitory neuron progenitors,D0059,M,6
+Inhibitory neuron progenitors,D0060,F,4
+Inhibitory neuron progenitors,D0061,F,2
+Inhibitory neurons,D0001,F,2731
+Inhibitory neurons,D0002,M,515
+Inhibitory neurons,D0003,F,49
+Inhibitory neurons,D0004,F,2007
+Inhibitory neurons,D0005,M,4958
+Inhibitory neurons,D0006,M,27
+Inhibitory neurons,D0007,M,669
+Inhibitory neurons,D0008,F,6
+Inhibitory neurons,D0009,M,259
+Inhibitory neurons,D0010,M,3555
+Inhibitory neurons,D0011,F,7
+Inhibitory neurons,D0012,F,48
+Inhibitory neurons,D0013,F,631
+Inhibitory neurons,D0014,M,336
+Inhibitory neurons,D0015,F,1683
+Inhibitory neurons,D0016,M,250
+Inhibitory neurons,D0017,F,2579
+Inhibitory neurons,D0018,F,367
+Inhibitory neurons,D0019,F,560
+Inhibitory neurons,D0020,M,2884
+Inhibitory neurons,D0021,M,1869
+Inhibitory neurons,D0022,M,113
+Inhibitory neurons,D0023,F,448
+Inhibitory neurons,D0024,F,2458
+Inhibitory neurons,D0025,F,1426
+Inhibitory neurons,D0026,M,2812
+Inhibitory neurons,D0027,F,65
+Inhibitory neurons,D0028,M,3422
+Inhibitory neurons,D0029,M,1388
+Inhibitory neurons,D0030,F,948
+Inhibitory neurons,D0031,M,2676
+Inhibitory neurons,D0032,F,564
+Inhibitory neurons,D0033,F,4
+Inhibitory neurons,D0034,M,535
+Inhibitory neurons,D0035,M,2251
+Inhibitory neurons,D0036,F,83
+Inhibitory neurons,D0037,F,8
+Inhibitory neurons,D0038,M,4
+Inhibitory neurons,D0039,M,105
+Inhibitory neurons,D0040,F,24
+Inhibitory neurons,D0041,M,15
+Inhibitory neurons,D0042,M,2926
+Inhibitory neurons,D0043,F,1508
+Inhibitory neurons,D0044,F,3130
+Inhibitory neurons,D0045,M,32
+Inhibitory neurons,D0046,M,836
+Inhibitory neurons,D0047,M,79
+Inhibitory neurons,D0048,M,2099
+Inhibitory neurons,D0049,F,4
+Inhibitory neurons,D0050,M,6
+Inhibitory neurons,D0051,F,10
+Inhibitory neurons,D0052,F,1135
+Inhibitory neurons,D0053,M,1424
+Inhibitory neurons,D0054,M,2605
+Inhibitory neurons,D0055,F,19
+Inhibitory neurons,D0056,M,6
+Inhibitory neurons,D0057,F,84
+Inhibitory neurons,D0059,M,11
+Inhibitory neurons,D0060,F,6
+Inhibitory neurons,D0061,F,4
+Intermediate Mesoderm,D0001,F,1514
+Intermediate Mesoderm,D0002,M,1900
+Intermediate Mesoderm,D0003,F,2455
+Intermediate Mesoderm,D0004,F,1008
+Intermediate Mesoderm,D0005,M,4403
+Intermediate Mesoderm,D0006,M,2154
+Intermediate Mesoderm,D0007,M,2509
+Intermediate Mesoderm,D0008,F,846
+Intermediate Mesoderm,D0009,M,2578
+Intermediate Mesoderm,D0010,M,2141
+Intermediate Mesoderm,D0011,F,834
+Intermediate Mesoderm,D0012,F,2350
+Intermediate Mesoderm,D0013,F,2582
+Intermediate Mesoderm,D0014,M,2711
+Intermediate Mesoderm,D0015,F,1705
+Intermediate Mesoderm,D0016,M,2198
+Intermediate Mesoderm,D0017,F,1369
+Intermediate Mesoderm,D0018,F,2082
+Intermediate Mesoderm,D0019,F,2807
+Intermediate Mesoderm,D0020,M,1636
+Intermediate Mesoderm,D0021,M,2076
+Intermediate Mesoderm,D0022,M,2498
+Intermediate Mesoderm,D0023,F,2721
+Intermediate Mesoderm,D0024,F,2732
+Intermediate Mesoderm,D0025,F,1025
+Intermediate Mesoderm,D0026,M,1207
+Intermediate Mesoderm,D0027,F,3075
+Intermediate Mesoderm,D0028,M,3561
+Intermediate Mesoderm,D0029,M,1951
+Intermediate Mesoderm,D0030,F,3513
+Intermediate Mesoderm,D0031,M,1593
+Intermediate Mesoderm,D0032,F,3033
+Intermediate Mesoderm,D0033,F,758
+Intermediate Mesoderm,D0034,M,2007
+Intermediate Mesoderm,D0035,M,1347
+Intermediate Mesoderm,D0036,F,3687
+Intermediate Mesoderm,D0037,F,1327
+Intermediate Mesoderm,D0038,M,756
+Intermediate Mesoderm,D0039,M,2862
+Intermediate Mesoderm,D0040,F,1983
+Intermediate Mesoderm,D0041,M,860
+Intermediate Mesoderm,D0042,M,1888
+Intermediate Mesoderm,D0043,F,1374
+Intermediate Mesoderm,D0044,F,1492
+Intermediate Mesoderm,D0045,M,1234
+Intermediate Mesoderm,D0046,M,3208
+Intermediate Mesoderm,D0047,M,2668
+Intermediate Mesoderm,D0048,M,1033
+Intermediate Mesoderm,D0049,F,385
+Intermediate Mesoderm,D0050,M,795
+Intermediate Mesoderm,D0051,F,1827
+Intermediate Mesoderm,D0052,F,1341
+Intermediate Mesoderm,D0053,M,1711
+Intermediate Mesoderm,D0054,M,1275
+Intermediate Mesoderm,D0055,F,1092
+Intermediate Mesoderm,D0056,M,523
+Intermediate Mesoderm,D0057,F,2665
+Intermediate Mesoderm,D0058,M,347
+Intermediate Mesoderm,D0059,M,998
+Intermediate Mesoderm,D0060,F,408
+Intermediate Mesoderm,D0061,F,465
+Isthmic organizer cells,D0001,F,363
+Isthmic organizer cells,D0002,M,1170
+Isthmic organizer cells,D0003,F,1611
+Isthmic organizer cells,D0004,F,318
+Isthmic organizer cells,D0005,M,2346
+Isthmic organizer cells,D0006,M,1563
+Isthmic organizer cells,D0007,M,1834
+Isthmic organizer cells,D0008,F,677
+Isthmic organizer cells,D0009,M,1864
+Isthmic organizer cells,D0010,M,624
+Isthmic organizer cells,D0011,F,426
+Isthmic organizer cells,D0012,F,1609
+Isthmic organizer cells,D0013,F,1832
+Isthmic organizer cells,D0014,M,1947
+Isthmic organizer cells,D0015,F,936
+Isthmic organizer cells,D0016,M,2415
+Isthmic organizer cells,D0017,F,358
+Isthmic organizer cells,D0018,F,1810
+Isthmic organizer cells,D0019,F,1934
+Isthmic organizer cells,D0020,M,461
+Isthmic organizer cells,D0021,M,739
+Isthmic organizer cells,D0022,M,1624
+Isthmic organizer cells,D0023,F,2077
+Isthmic organizer cells,D0024,F,1439
+Isthmic organizer cells,D0025,F,453
+Isthmic organizer cells,D0026,M,430
+Isthmic organizer cells,D0027,F,1864
+Isthmic organizer cells,D0028,M,1491
+Isthmic organizer cells,D0029,M,856
+Isthmic organizer cells,D0030,F,1861
+Isthmic organizer cells,D0031,M,429
+Isthmic organizer cells,D0032,F,1948
+Isthmic organizer cells,D0033,F,609
+Isthmic organizer cells,D0034,M,1728
+Isthmic organizer cells,D0035,M,419
+Isthmic organizer cells,D0036,F,2730
+Isthmic organizer cells,D0037,F,1001
+Isthmic organizer cells,D0038,M,784
+Isthmic organizer cells,D0039,M,1537
+Isthmic organizer cells,D0040,F,1338
+Isthmic organizer cells,D0041,M,644
+Isthmic organizer cells,D0042,M,566
+Isthmic organizer cells,D0043,F,814
+Isthmic organizer cells,D0044,F,493
+Isthmic organizer cells,D0045,M,669
+Isthmic organizer cells,D0046,M,1648
+Isthmic organizer cells,D0047,M,1676
+Isthmic organizer cells,D0048,M,269
+Isthmic organizer cells,D0049,F,395
+Isthmic organizer cells,D0050,M,767
+Isthmic organizer cells,D0051,F,1077
+Isthmic organizer cells,D0052,F,647
+Isthmic organizer cells,D0053,M,673
+Isthmic organizer cells,D0054,M,357
+Isthmic organizer cells,D0055,F,835
+Isthmic organizer cells,D0056,M,444
+Isthmic organizer cells,D0057,F,2001
+Isthmic organizer cells,D0058,M,205
+Isthmic organizer cells,D0059,M,542
+Isthmic organizer cells,D0060,F,232
+Isthmic organizer cells,D0061,F,56
+Jaw and tooth progenitors,D0001,F,972
+Jaw and tooth progenitors,D0002,M,2653
+Jaw and tooth progenitors,D0003,F,1677
+Jaw and tooth progenitors,D0004,F,459
+Jaw and tooth progenitors,D0005,M,5073
+Jaw and tooth progenitors,D0006,M,876
+Jaw and tooth progenitors,D0007,M,4083
+Jaw and tooth progenitors,D0008,F,180
+Jaw and tooth progenitors,D0009,M,3031
+Jaw and tooth progenitors,D0010,M,1388
+Jaw and tooth progenitors,D0011,F,64
+Jaw and tooth progenitors,D0012,F,1226
+Jaw and tooth progenitors,D0013,F,3476
+Jaw and tooth progenitors,D0014,M,3400
+Jaw and tooth progenitors,D0015,F,2380
+Jaw and tooth progenitors,D0016,M,3246
+Jaw and tooth progenitors,D0017,F,857
+Jaw and tooth progenitors,D0018,F,2995
+Jaw and tooth progenitors,D0019,F,3560
+Jaw and tooth progenitors,D0020,M,1112
+Jaw and tooth progenitors,D0021,M,2211
+Jaw and tooth progenitors,D0022,M,1744
+Jaw and tooth progenitors,D0023,F,3878
+Jaw and tooth progenitors,D0024,F,3718
+Jaw and tooth progenitors,D0025,F,903
+Jaw and tooth progenitors,D0026,M,613
+Jaw and tooth progenitors,D0027,F,1931
+Jaw and tooth progenitors,D0028,M,4117
+Jaw and tooth progenitors,D0029,M,2411
+Jaw and tooth progenitors,D0030,F,5037
+Jaw and tooth progenitors,D0031,M,683
+Jaw and tooth progenitors,D0032,F,4912
+Jaw and tooth progenitors,D0033,F,202
+Jaw and tooth progenitors,D0034,M,3426
+Jaw and tooth progenitors,D0035,M,992
+Jaw and tooth progenitors,D0036,F,1988
+Jaw and tooth progenitors,D0037,F,344
+Jaw and tooth progenitors,D0038,M,149
+Jaw and tooth progenitors,D0039,M,2334
+Jaw and tooth progenitors,D0040,F,741
+Jaw and tooth progenitors,D0041,M,161
+Jaw and tooth progenitors,D0042,M,1364
+Jaw and tooth progenitors,D0043,F,1256
+Jaw and tooth progenitors,D0044,F,759
+Jaw and tooth progenitors,D0045,M,884
+Jaw and tooth progenitors,D0046,M,3968
+Jaw and tooth progenitors,D0047,M,2094
+Jaw and tooth progenitors,D0048,M,571
+Jaw and tooth progenitors,D0049,F,74
+Jaw and tooth progenitors,D0050,M,208
+Jaw and tooth progenitors,D0051,F,397
+Jaw and tooth progenitors,D0052,F,1627
+Jaw and tooth progenitors,D0053,M,2248
+Jaw and tooth progenitors,D0054,M,736
+Jaw and tooth progenitors,D0055,F,172
+Jaw and tooth progenitors,D0056,M,106
+Jaw and tooth progenitors,D0057,F,2086
+Jaw and tooth progenitors,D0058,M,18
+Jaw and tooth progenitors,D0059,M,133
+Jaw and tooth progenitors,D0060,F,45
+Jaw and tooth progenitors,D0061,F,13
+Lens,D0001,F,74
+Lens,D0002,M,48
+Lens,D0003,F,40
+Lens,D0004,F,23
+Lens,D0005,M,178
+Lens,D0006,M,25
+Lens,D0007,M,33
+Lens,D0008,F,14
+Lens,D0009,M,40
+Lens,D0010,M,124
+Lens,D0011,F,7
+Lens,D0012,F,32
+Lens,D0013,F,53
+Lens,D0014,M,46
+Lens,D0015,F,29
+Lens,D0016,M,39
+Lens,D0017,F,77
+Lens,D0018,F,38
+Lens,D0019,F,54
+Lens,D0020,M,67
+Lens,D0021,M,91
+Lens,D0022,M,40
+Lens,D0023,F,58
+Lens,D0024,F,56
+Lens,D0025,F,32
+Lens,D0026,M,27
+Lens,D0027,F,41
+Lens,D0028,M,171
+Lens,D0029,M,46
+Lens,D0030,F,65
+Lens,D0031,M,73
+Lens,D0032,F,68
+Lens,D0033,F,4
+Lens,D0034,M,60
+Lens,D0035,M,58
+Lens,D0036,F,35
+Lens,D0037,F,20
+Lens,D0038,M,6
+Lens,D0039,M,29
+Lens,D0040,F,15
+Lens,D0041,M,9
+Lens,D0042,M,44
+Lens,D0043,F,59
+Lens,D0044,F,72
+Lens,D0045,M,9
+Lens,D0046,M,86
+Lens,D0047,M,44
+Lens,D0048,M,23
+Lens,D0049,F,8
+Lens,D0050,M,11
+Lens,D0051,F,14
+Lens,D0052,F,32
+Lens,D0053,M,100
+Lens,D0054,M,64
+Lens,D0055,F,15
+Lens,D0056,M,4
+Lens,D0057,F,34
+Lens,D0058,M,5
+Lens,D0059,M,5
+Lens,D0060,F,4
+Lens,D0061,F,3
+Limb mesenchyme,D0001,F,113
+Limb mesenchyme,D0002,M,960
+Limb mesenchyme,D0003,F,729
+Limb mesenchyme,D0004,F,59
+Limb mesenchyme,D0005,M,1284
+Limb mesenchyme,D0006,M,348
+Limb mesenchyme,D0007,M,1416
+Limb mesenchyme,D0008,F,9
+Limb mesenchyme,D0009,M,1309
+Limb mesenchyme,D0010,M,164
+Limb mesenchyme,D0012,F,359
+Limb mesenchyme,D0013,F,1226
+Limb mesenchyme,D0014,M,1511
+Limb mesenchyme,D0015,F,530
+Limb mesenchyme,D0016,M,1581
+Limb mesenchyme,D0017,F,124
+Limb mesenchyme,D0018,F,1297
+Limb mesenchyme,D0019,F,1206
+Limb mesenchyme,D0020,M,221
+Limb mesenchyme,D0021,M,541
+Limb mesenchyme,D0022,M,935
+Limb mesenchyme,D0023,F,1102
+Limb mesenchyme,D0024,F,811
+Limb mesenchyme,D0025,F,224
+Limb mesenchyme,D0026,M,91
+Limb mesenchyme,D0027,F,944
+Limb mesenchyme,D0028,M,1044
+Limb mesenchyme,D0029,M,572
+Limb mesenchyme,D0030,F,1533
+Limb mesenchyme,D0031,M,83
+Limb mesenchyme,D0032,F,1774
+Limb mesenchyme,D0033,F,8
+Limb mesenchyme,D0034,M,1320
+Limb mesenchyme,D0035,M,190
+Limb mesenchyme,D0036,F,929
+Limb mesenchyme,D0037,F,29
+Limb mesenchyme,D0038,M,23
+Limb mesenchyme,D0039,M,898
+Limb mesenchyme,D0040,F,269
+Limb mesenchyme,D0041,M,12
+Limb mesenchyme,D0042,M,197
+Limb mesenchyme,D0043,F,319
+Limb mesenchyme,D0044,F,99
+Limb mesenchyme,D0045,M,467
+Limb mesenchyme,D0046,M,1096
+Limb mesenchyme,D0047,M,757
+Limb mesenchyme,D0048,M,64
+Limb mesenchyme,D0049,F,1
+Limb mesenchyme,D0050,M,12
+Limb mesenchyme,D0051,F,15
+Limb mesenchyme,D0052,F,413
+Limb mesenchyme,D0053,M,485
+Limb mesenchyme,D0054,M,142
+Limb mesenchyme,D0055,F,2
+Limb mesenchyme,D0056,M,2
+Limb mesenchyme,D0057,F,994
+Limb mesenchyme,D0058,M,1
+Limb mesenchyme,D0059,M,2
+Limb mesenchyme,D0060,F,1
+Limb mesenchyme,D0061,F,2
+Megakaryocytes,D0001,F,105
+Megakaryocytes,D0002,M,111
+Megakaryocytes,D0003,F,96
+Megakaryocytes,D0004,F,95
+Megakaryocytes,D0005,M,460
+Megakaryocytes,D0006,M,88
+Megakaryocytes,D0007,M,129
+Megakaryocytes,D0008,F,18
+Megakaryocytes,D0009,M,101
+Megakaryocytes,D0010,M,139
+Megakaryocytes,D0011,F,18
+Megakaryocytes,D0012,F,68
+Megakaryocytes,D0013,F,192
+Megakaryocytes,D0014,M,136
+Megakaryocytes,D0015,F,142
+Megakaryocytes,D0016,M,149
+Megakaryocytes,D0017,F,137
+Megakaryocytes,D0018,F,75
+Megakaryocytes,D0019,F,141
+Megakaryocytes,D0020,M,135
+Megakaryocytes,D0021,M,121
+Megakaryocytes,D0022,M,92
+Megakaryocytes,D0023,F,168
+Megakaryocytes,D0024,F,235
+Megakaryocytes,D0025,F,105
+Megakaryocytes,D0026,M,178
+Megakaryocytes,D0027,F,100
+Megakaryocytes,D0028,M,242
+Megakaryocytes,D0029,M,113
+Megakaryocytes,D0030,F,250
+Megakaryocytes,D0031,M,126
+Megakaryocytes,D0032,F,131
+Megakaryocytes,D0033,F,20
+Megakaryocytes,D0034,M,105
+Megakaryocytes,D0035,M,108
+Megakaryocytes,D0036,F,189
+Megakaryocytes,D0037,F,39
+Megakaryocytes,D0038,M,24
+Megakaryocytes,D0039,M,117
+Megakaryocytes,D0040,F,67
+Megakaryocytes,D0041,M,17
+Megakaryocytes,D0042,M,149
+Megakaryocytes,D0043,F,129
+Megakaryocytes,D0044,F,143
+Megakaryocytes,D0045,M,50
+Megakaryocytes,D0046,M,245
+Megakaryocytes,D0047,M,88
+Megakaryocytes,D0048,M,83
+Megakaryocytes,D0049,F,6
+Megakaryocytes,D0050,M,15
+Megakaryocytes,D0051,F,43
+Megakaryocytes,D0052,F,106
+Megakaryocytes,D0053,M,125
+Megakaryocytes,D0054,M,112
+Megakaryocytes,D0055,F,14
+Megakaryocytes,D0056,M,8
+Megakaryocytes,D0057,F,118
+Megakaryocytes,D0058,M,8
+Megakaryocytes,D0059,M,14
+Megakaryocytes,D0060,F,13
+Megakaryocytes,D0061,F,11
+Melanocytes,D0001,F,62
+Melanocytes,D0002,M,64
+Melanocytes,D0003,F,109
+Melanocytes,D0004,F,45
+Melanocytes,D0005,M,320
+Melanocytes,D0006,M,106
+Melanocytes,D0007,M,83
+Melanocytes,D0008,F,33
+Melanocytes,D0009,M,128
+Melanocytes,D0010,M,75
+Melanocytes,D0011,F,12
+Melanocytes,D0012,F,93
+Melanocytes,D0013,F,87
+Melanocytes,D0014,M,92
+Melanocytes,D0015,F,59
+Melanocytes,D0016,M,85
+Melanocytes,D0017,F,59
+Melanocytes,D0018,F,90
+Melanocytes,D0019,F,85
+Melanocytes,D0020,M,63
+Melanocytes,D0021,M,70
+Melanocytes,D0022,M,92
+Melanocytes,D0023,F,105
+Melanocytes,D0024,F,109
+Melanocytes,D0025,F,32
+Melanocytes,D0026,M,130
+Melanocytes,D0027,F,101
+Melanocytes,D0028,M,124
+Melanocytes,D0029,M,54
+Melanocytes,D0030,F,131
+Melanocytes,D0031,M,63
+Melanocytes,D0032,F,112
+Melanocytes,D0033,F,18
+Melanocytes,D0034,M,120
+Melanocytes,D0035,M,59
+Melanocytes,D0036,F,181
+Melanocytes,D0037,F,52
+Melanocytes,D0038,M,33
+Melanocytes,D0039,M,89
+Melanocytes,D0040,F,93
+Melanocytes,D0041,M,21
+Melanocytes,D0042,M,69
+Melanocytes,D0043,F,54
+Melanocytes,D0044,F,62
+Melanocytes,D0045,M,59
+Melanocytes,D0046,M,103
+Melanocytes,D0047,M,116
+Melanocytes,D0048,M,36
+Melanocytes,D0049,F,4
+Melanocytes,D0050,M,21
+Melanocytes,D0051,F,40
+Melanocytes,D0052,F,45
+Melanocytes,D0053,M,67
+Melanocytes,D0054,M,58
+Melanocytes,D0055,F,25
+Melanocytes,D0056,M,11
+Melanocytes,D0057,F,145
+Melanocytes,D0058,M,4
+Melanocytes,D0059,M,11
+Melanocytes,D0060,F,15
+Melanocytes,D0061,F,5
+Myocytes,D0001,F,1928
+Myocytes,D0002,M,1107
+Myocytes,D0003,F,592
+Myocytes,D0004,F,1410
+Myocytes,D0005,M,4246
+Myocytes,D0006,M,387
+Myocytes,D0007,M,1512
+Myocytes,D0008,F,66
+Myocytes,D0009,M,1095
+Myocytes,D0010,M,2410
+Myocytes,D0011,F,22
+Myocytes,D0012,F,500
+Myocytes,D0013,F,1433
+Myocytes,D0014,M,1298
+Myocytes,D0015,F,1466
+Myocytes,D0016,M,1234
+Myocytes,D0017,F,1675
+Myocytes,D0018,F,1002
+Myocytes,D0019,F,1364
+Myocytes,D0020,M,1921
+Myocytes,D0021,M,1708
+Myocytes,D0022,M,726
+Myocytes,D0023,F,1303
+Myocytes,D0024,F,2233
+Myocytes,D0025,F,1052
+Myocytes,D0026,M,1826
+Myocytes,D0027,F,789
+Myocytes,D0028,M,2761
+Myocytes,D0029,M,1360
+Myocytes,D0030,F,2165
+Myocytes,D0031,M,1683
+Myocytes,D0032,F,1643
+Myocytes,D0033,F,82
+Myocytes,D0034,M,1306
+Myocytes,D0035,M,1662
+Myocytes,D0036,F,867
+Myocytes,D0037,F,173
+Myocytes,D0038,M,60
+Myocytes,D0039,M,836
+Myocytes,D0040,F,375
+Myocytes,D0041,M,54
+Myocytes,D0042,M,1912
+Myocytes,D0043,F,1221
+Myocytes,D0044,F,1952
+Myocytes,D0045,M,307
+Myocytes,D0046,M,1741
+Myocytes,D0047,M,740
+Myocytes,D0048,M,1264
+Myocytes,D0049,F,27
+Myocytes,D0050,M,75
+Myocytes,D0051,F,100
+Myocytes,D0052,F,1203
+Myocytes,D0053,M,1323
+Myocytes,D0054,M,1479
+Myocytes,D0055,F,54
+Myocytes,D0056,M,36
+Myocytes,D0057,F,885
+Myocytes,D0058,M,5
+Myocytes,D0059,M,47
+Myocytes,D0060,F,17
+Myocytes,D0061,F,13
+Unassigned,D0001,F,219
+Unassigned,D0002,M,738
+Unassigned,D0003,F,812
+Unassigned,D0004,F,117
+Unassigned,D0005,M,1458
+Unassigned,D0006,M,460
+Unassigned,D0007,M,1300
+Unassigned,D0008,F,97
+Unassigned,D0009,M,942
+Unassigned,D0010,M,351
+Unassigned,D0011,F,22
+Unassigned,D0012,F,698
+Unassigned,D0013,F,817
+Unassigned,D0014,M,940
+Unassigned,D0015,F,503
+Unassigned,D0016,M,949
+Unassigned,D0017,F,247
+Unassigned,D0018,F,937
+Unassigned,D0019,F,1090
+Unassigned,D0020,M,301
+Unassigned,D0021,M,429
+Unassigned,D0022,M,699
+Unassigned,D0023,F,1095
+Unassigned,D0024,F,884
+Unassigned,D0025,F,353
+Unassigned,D0026,M,161
+Unassigned,D0027,F,887
+Unassigned,D0028,M,1094
+Unassigned,D0029,M,718
+Unassigned,D0030,F,1439
+Unassigned,D0031,M,133
+Unassigned,D0032,F,1108
+Unassigned,D0033,F,83
+Unassigned,D0034,M,750
+Unassigned,D0035,M,237
+Unassigned,D0036,F,1280
+Unassigned,D0037,F,229
+Unassigned,D0038,M,89
+Unassigned,D0039,M,1132
+Unassigned,D0040,F,520
+Unassigned,D0041,M,85
+Unassigned,D0042,M,321
+Unassigned,D0043,F,489
+Unassigned,D0044,F,189
+Unassigned,D0045,M,263
+Unassigned,D0046,M,1019
+Unassigned,D0047,M,733
+Unassigned,D0048,M,154
+Unassigned,D0049,F,27
+Unassigned,D0050,M,113
+Unassigned,D0051,F,158
+Unassigned,D0052,F,547
+Unassigned,D0053,M,484
+Unassigned,D0054,M,230
+Unassigned,D0055,F,80
+Unassigned,D0056,M,57
+Unassigned,D0057,F,664
+Unassigned,D0058,M,8
+Unassigned,D0059,M,56
+Unassigned,D0060,F,13
+Unassigned,D0061,F,3
+Neural Tube,D0001,F,3
+Neural Tube,D0002,M,197
+Neural Tube,D0003,F,2656
+Neural Tube,D0004,F,5
+Neural Tube,D0005,M,123
+Neural Tube,D0006,M,3660
+Neural Tube,D0007,M,346
+Neural Tube,D0008,F,1695
+Neural Tube,D0009,M,1023
+Neural Tube,D0010,M,8
+Neural Tube,D0011,F,1394
+Neural Tube,D0012,F,3304
+Neural Tube,D0013,F,345
+Neural Tube,D0014,M,720
+Neural Tube,D0015,F,35
+Neural Tube,D0016,M,935
+Neural Tube,D0017,F,3
+Neural Tube,D0018,F,571
+Neural Tube,D0019,F,334
+Neural Tube,D0020,M,3
+Neural Tube,D0021,M,42
+Neural Tube,D0022,M,2283
+Neural Tube,D0023,F,439
+Neural Tube,D0024,F,54
+Neural Tube,D0025,F,16
+Neural Tube,D0026,M,6
+Neural Tube,D0027,F,3343
+Neural Tube,D0028,M,71
+Neural Tube,D0029,M,34
+Neural Tube,D0030,F,288
+Neural Tube,D0031,M,6
+Neural Tube,D0032,F,412
+Neural Tube,D0033,F,1694
+Neural Tube,D0034,M,378
+Neural Tube,D0035,M,5
+Neural Tube,D0036,F,5583
+Neural Tube,D0037,F,2916
+Neural Tube,D0038,M,1329
+Neural Tube,D0039,M,2061
+Neural Tube,D0040,F,3267
+Neural Tube,D0041,M,1744
+Neural Tube,D0042,M,6
+Neural Tube,D0043,F,33
+Neural Tube,D0044,F,5
+Neural Tube,D0045,M,1016
+Neural Tube,D0046,M,278
+Neural Tube,D0047,M,2512
+Neural Tube,D0048,M,4
+Neural Tube,D0049,F,885
+Neural Tube,D0050,M,2043
+Neural Tube,D0051,F,3074
+Neural Tube,D0052,F,43
+Neural Tube,D0053,M,28
+Neural Tube,D0054,M,9
+Neural Tube,D0055,F,2432
+Neural Tube,D0056,M,1239
+Neural Tube,D0057,F,2851
+Neural Tube,D0058,M,939
+Neural Tube,D0059,M,1777
+Neural Tube,D0060,F,956
+Neural Tube,D0061,F,731
+Neural progenitor cells,D0001,F,475
+Neural progenitor cells,D0002,M,1883
+Neural progenitor cells,D0003,F,2022
+Neural progenitor cells,D0004,F,405
+Neural progenitor cells,D0005,M,3736
+Neural progenitor cells,D0006,M,1711
+Neural progenitor cells,D0007,M,2763
+Neural progenitor cells,D0008,F,258
+Neural progenitor cells,D0009,M,2762
+Neural progenitor cells,D0010,M,811
+Neural progenitor cells,D0011,F,91
+Neural progenitor cells,D0012,F,2015
+Neural progenitor cells,D0013,F,2706
+Neural progenitor cells,D0014,M,2919
+Neural progenitor cells,D0015,F,1566
+Neural progenitor cells,D0016,M,3202
+Neural progenitor cells,D0017,F,447
+Neural progenitor cells,D0018,F,2795
+Neural progenitor cells,D0019,F,2795
+Neural progenitor cells,D0020,M,668
+Neural progenitor cells,D0021,M,1290
+Neural progenitor cells,D0022,M,2331
+Neural progenitor cells,D0023,F,2989
+Neural progenitor cells,D0024,F,2225
+Neural progenitor cells,D0025,F,610
+Neural progenitor cells,D0026,M,566
+Neural progenitor cells,D0027,F,2492
+Neural progenitor cells,D0028,M,2478
+Neural progenitor cells,D0029,M,1543
+Neural progenitor cells,D0030,F,2991
+Neural progenitor cells,D0031,M,549
+Neural progenitor cells,D0032,F,3039
+Neural progenitor cells,D0033,F,315
+Neural progenitor cells,D0034,M,2517
+Neural progenitor cells,D0035,M,611
+Neural progenitor cells,D0036,F,3438
+Neural progenitor cells,D0037,F,649
+Neural progenitor cells,D0038,M,259
+Neural progenitor cells,D0039,M,2310
+Neural progenitor cells,D0040,F,1428
+Neural progenitor cells,D0041,M,314
+Neural progenitor cells,D0042,M,688
+Neural progenitor cells,D0043,F,1251
+Neural progenitor cells,D0044,F,601
+Neural progenitor cells,D0045,M,1103
+Neural progenitor cells,D0046,M,2781
+Neural progenitor cells,D0047,M,2483
+Neural progenitor cells,D0048,M,350
+Neural progenitor cells,D0049,F,114
+Neural progenitor cells,D0050,M,419
+Neural progenitor cells,D0051,F,549
+Neural progenitor cells,D0052,F,942
+Neural progenitor cells,D0053,M,1197
+Neural progenitor cells,D0054,M,455
+Neural progenitor cells,D0055,F,234
+Neural progenitor cells,D0056,M,140
+Neural progenitor cells,D0057,F,2533
+Neural progenitor cells,D0058,M,35
+Neural progenitor cells,D0059,M,206
+Neural progenitor cells,D0060,F,66
+Neural progenitor cells,D0061,F,29
+Neutrophils,D0001,F,33
+Neutrophils,D0002,M,9
+Neutrophils,D0003,F,8
+Neutrophils,D0004,F,31
+Neutrophils,D0005,M,58
+Neutrophils,D0006,M,2
+Neutrophils,D0007,M,11
+Neutrophils,D0008,F,7
+Neutrophils,D0009,M,6
+Neutrophils,D0010,M,47
+Neutrophils,D0011,F,1
+Neutrophils,D0012,F,2
+Neutrophils,D0013,F,8
+Neutrophils,D0014,M,9
+Neutrophils,D0015,F,10
+Neutrophils,D0016,M,10
+Neutrophils,D0017,F,36
+Neutrophils,D0018,F,10
+Neutrophils,D0019,F,16
+Neutrophils,D0020,M,41
+Neutrophils,D0021,M,31
+Neutrophils,D0022,M,2
+Neutrophils,D0023,F,14
+Neutrophils,D0024,F,22
+Neutrophils,D0025,F,17
+Neutrophils,D0026,M,36
+Neutrophils,D0027,F,5
+Neutrophils,D0028,M,72
+Neutrophils,D0029,M,9
+Neutrophils,D0030,F,57
+Neutrophils,D0031,M,33
+Neutrophils,D0032,F,10
+Neutrophils,D0034,M,19
+Neutrophils,D0035,M,34
+Neutrophils,D0036,F,5
+Neutrophils,D0037,F,2
+Neutrophils,D0039,M,5
+Neutrophils,D0040,F,1
+Neutrophils,D0041,M,1
+Neutrophils,D0042,M,32
+Neutrophils,D0043,F,29
+Neutrophils,D0044,F,61
+Neutrophils,D0045,M,3
+Neutrophils,D0046,M,19
+Neutrophils,D0047,M,4
+Neutrophils,D0048,M,27
+Neutrophils,D0049,F,1
+Neutrophils,D0050,M,1
+Neutrophils,D0051,F,1
+Neutrophils,D0052,F,26
+Neutrophils,D0053,M,24
+Neutrophils,D0054,M,33
+Neutrophils,D0055,F,1
+Neutrophils,D0056,M,1
+Neutrophils,D0057,F,4
+Neutrophils,D0058,M,1
+Neutrophils,D0059,M,1
+Neutrophils,D0060,F,1
+Notochord cells,D0001,F,109
+Notochord cells,D0002,M,354
+Notochord cells,D0003,F,628
+Notochord cells,D0004,F,74
+Notochord cells,D0005,M,547
+Notochord cells,D0006,M,568
+Notochord cells,D0007,M,506
+Notochord cells,D0008,F,226
+Notochord cells,D0009,M,580
+Notochord cells,D0010,M,149
+Notochord cells,D0011,F,178
+Notochord cells,D0012,F,647
+Notochord cells,D0013,F,503
+Notochord cells,D0014,M,597
+Notochord cells,D0015,F,243
+Notochord cells,D0016,M,650
+Notochord cells,D0017,F,116
+Notochord cells,D0018,F,547
+Notochord cells,D0019,F,522
+Notochord cells,D0020,M,142
+Notochord cells,D0021,M,174
+Notochord cells,D0022,M,603
+Notochord cells,D0023,F,572
+Notochord cells,D0024,F,360
+Notochord cells,D0025,F,76
+Notochord cells,D0026,M,94
+Notochord cells,D0027,F,799
+Notochord cells,D0028,M,313
+Notochord cells,D0029,M,227
+Notochord cells,D0030,F,504
+Notochord cells,D0031,M,67
+Notochord cells,D0032,F,559
+Notochord cells,D0033,F,231
+Notochord cells,D0034,M,465
+Notochord cells,D0035,M,102
+Notochord cells,D0036,F,1121
+Notochord cells,D0037,F,435
+Notochord cells,D0038,M,229
+Notochord cells,D0039,M,617
+Notochord cells,D0040,F,507
+Notochord cells,D0041,M,232
+Notochord cells,D0042,M,130
+Notochord cells,D0043,F,173
+Notochord cells,D0044,F,94
+Notochord cells,D0045,M,298
+Notochord cells,D0046,M,408
+Notochord cells,D0047,M,622
+Notochord cells,D0048,M,72
+Notochord cells,D0049,F,156
+Notochord cells,D0050,M,318
+Notochord cells,D0051,F,449
+Notochord cells,D0052,F,128
+Notochord cells,D0053,M,189
+Notochord cells,D0054,M,77
+Notochord cells,D0055,F,329
+Notochord cells,D0056,M,160
+Notochord cells,D0057,F,728
+Notochord cells,D0058,M,79
+Notochord cells,D0059,M,194
+Notochord cells,D0060,F,113
+Notochord cells,D0061,F,42
+Oligodendrocyte Progenitors,D0001,F,593
+Oligodendrocyte Progenitors,D0002,M,1598
+Oligodendrocyte Progenitors,D0003,F,1387
+Oligodendrocyte Progenitors,D0004,F,495
+Oligodendrocyte Progenitors,D0005,M,3252
+Oligodendrocyte Progenitors,D0006,M,1372
+Oligodendrocyte Progenitors,D0007,M,2193
+Oligodendrocyte Progenitors,D0008,F,586
+Oligodendrocyte Progenitors,D0009,M,2073
+Oligodendrocyte Progenitors,D0010,M,1011
+Oligodendrocyte Progenitors,D0011,F,423
+Oligodendrocyte Progenitors,D0012,F,1391
+Oligodendrocyte Progenitors,D0013,F,2216
+Oligodendrocyte Progenitors,D0014,M,2398
+Oligodendrocyte Progenitors,D0015,F,1307
+Oligodendrocyte Progenitors,D0016,M,2421
+Oligodendrocyte Progenitors,D0017,F,623
+Oligodendrocyte Progenitors,D0018,F,2185
+Oligodendrocyte Progenitors,D0019,F,2350
+Oligodendrocyte Progenitors,D0020,M,725
+Oligodendrocyte Progenitors,D0021,M,995
+Oligodendrocyte Progenitors,D0022,M,1580
+Oligodendrocyte Progenitors,D0023,F,2344
+Oligodendrocyte Progenitors,D0024,F,1867
+Oligodendrocyte Progenitors,D0025,F,594
+Oligodendrocyte Progenitors,D0026,M,728
+Oligodendrocyte Progenitors,D0027,F,1679
+Oligodendrocyte Progenitors,D0028,M,2190
+Oligodendrocyte Progenitors,D0029,M,1226
+Oligodendrocyte Progenitors,D0030,F,2284
+Oligodendrocyte Progenitors,D0031,M,676
+Oligodendrocyte Progenitors,D0032,F,2468
+Oligodendrocyte Progenitors,D0033,F,546
+Oligodendrocyte Progenitors,D0034,M,2139
+Oligodendrocyte Progenitors,D0035,M,607
+Oligodendrocyte Progenitors,D0036,F,2475
+Oligodendrocyte Progenitors,D0037,F,903
+Oligodendrocyte Progenitors,D0038,M,618
+Oligodendrocyte Progenitors,D0039,M,1362
+Oligodendrocyte Progenitors,D0040,F,1266
+Oligodendrocyte Progenitors,D0041,M,590
+Oligodendrocyte Progenitors,D0042,M,950
+Oligodendrocyte Progenitors,D0043,F,1120
+Oligodendrocyte Progenitors,D0044,F,797
+Oligodendrocyte Progenitors,D0045,M,695
+Oligodendrocyte Progenitors,D0046,M,2221
+Oligodendrocyte Progenitors,D0047,M,1715
+Oligodendrocyte Progenitors,D0048,M,533
+Oligodendrocyte Progenitors,D0049,F,281
+Oligodendrocyte Progenitors,D0050,M,752
+Oligodendrocyte Progenitors,D0051,F,903
+Oligodendrocyte Progenitors,D0052,F,822
+Oligodendrocyte Progenitors,D0053,M,950
+Oligodendrocyte Progenitors,D0054,M,589
+Oligodendrocyte Progenitors,D0055,F,775
+Oligodendrocyte Progenitors,D0056,M,388
+Oligodendrocyte Progenitors,D0057,F,1791
+Oligodendrocyte Progenitors,D0058,M,264
+Oligodendrocyte Progenitors,D0059,M,494
+Oligodendrocyte Progenitors,D0060,F,213
+Oligodendrocyte Progenitors,D0061,F,111
+Osteoblasts,D0001,F,1673
+Osteoblasts,D0002,M,1135
+Osteoblasts,D0003,F,479
+Osteoblasts,D0004,F,2250
+Osteoblasts,D0005,M,3846
+Osteoblasts,D0006,M,341
+Osteoblasts,D0007,M,1088
+Osteoblasts,D0008,F,84
+Osteoblasts,D0009,M,528
+Osteoblasts,D0010,M,831
+Osteoblasts,D0011,F,44
+Osteoblasts,D0012,F,175
+Osteoblasts,D0013,F,1212
+Osteoblasts,D0014,M,647
+Osteoblasts,D0015,F,1028
+Osteoblasts,D0016,M,1068
+Osteoblasts,D0017,F,946
+Osteoblasts,D0018,F,1031
+Osteoblasts,D0019,F,761
+Osteoblasts,D0020,M,2111
+Osteoblasts,D0021,M,2052
+Osteoblasts,D0022,M,567
+Osteoblasts,D0023,F,620
+Osteoblasts,D0024,F,1430
+Osteoblasts,D0025,F,1807
+Osteoblasts,D0026,M,2620
+Osteoblasts,D0027,F,367
+Osteoblasts,D0028,M,1585
+Osteoblasts,D0029,M,758
+Osteoblasts,D0030,F,1154
+Osteoblasts,D0031,M,1218
+Osteoblasts,D0032,F,900
+Osteoblasts,D0033,F,63
+Osteoblasts,D0034,M,1000
+Osteoblasts,D0035,M,1385
+Osteoblasts,D0036,F,844
+Osteoblasts,D0037,F,169
+Osteoblasts,D0038,M,188
+Osteoblasts,D0039,M,470
+Osteoblasts,D0040,F,259
+Osteoblasts,D0041,M,78
+Osteoblasts,D0042,M,629
+Osteoblasts,D0043,F,1640
+Osteoblasts,D0044,F,2158
+Osteoblasts,D0045,M,111
+Osteoblasts,D0046,M,1070
+Osteoblasts,D0047,M,350
+Osteoblasts,D0048,M,380
+Osteoblasts,D0049,F,56
+Osteoblasts,D0050,M,68
+Osteoblasts,D0051,F,115
+Osteoblasts,D0052,F,1232
+Osteoblasts,D0053,M,865
+Osteoblasts,D0054,M,1107
+Osteoblasts,D0055,F,133
+Osteoblasts,D0056,M,55
+Osteoblasts,D0057,F,367
+Osteoblasts,D0058,M,53
+Osteoblasts,D0059,M,60
+Osteoblasts,D0060,F,73
+Osteoblasts,D0061,F,73
+Postmitotic premature neurons,D0001,F,963
+Postmitotic premature neurons,D0002,M,2132
+Postmitotic premature neurons,D0003,F,605
+Postmitotic premature neurons,D0004,F,851
+Postmitotic premature neurons,D0005,M,5413
+Postmitotic premature neurons,D0006,M,331
+Postmitotic premature neurons,D0007,M,2757
+Postmitotic premature neurons,D0008,F,21
+Postmitotic premature neurons,D0009,M,1887
+Postmitotic premature neurons,D0010,M,1664
+Postmitotic premature neurons,D0011,F,2
+Postmitotic premature neurons,D0012,F,501
+Postmitotic premature neurons,D0013,F,2693
+Postmitotic premature neurons,D0014,M,2403
+Postmitotic premature neurons,D0015,F,2047
+Postmitotic premature neurons,D0016,M,2072
+Postmitotic premature neurons,D0017,F,1030
+Postmitotic premature neurons,D0018,F,2329
+Postmitotic premature neurons,D0019,F,2713
+Postmitotic premature neurons,D0020,M,1293
+Postmitotic premature neurons,D0021,M,1930
+Postmitotic premature neurons,D0022,M,1008
+Postmitotic premature neurons,D0023,F,2553
+Postmitotic premature neurons,D0024,F,3040
+Postmitotic premature neurons,D0025,F,1157
+Postmitotic premature neurons,D0026,M,1127
+Postmitotic premature neurons,D0027,F,811
+Postmitotic premature neurons,D0028,M,3723
+Postmitotic premature neurons,D0029,M,2044
+Postmitotic premature neurons,D0030,F,3246
+Postmitotic premature neurons,D0031,M,1095
+Postmitotic premature neurons,D0032,F,3075
+Postmitotic premature neurons,D0033,F,18
+Postmitotic premature neurons,D0034,M,2471
+Postmitotic premature neurons,D0035,M,1192
+Postmitotic premature neurons,D0036,F,1030
+Postmitotic premature neurons,D0037,F,61
+Postmitotic premature neurons,D0038,M,24
+Postmitotic premature neurons,D0039,M,1104
+Postmitotic premature neurons,D0040,F,296
+Postmitotic premature neurons,D0041,M,20
+Postmitotic premature neurons,D0042,M,1364
+Postmitotic premature neurons,D0043,F,1914
+Postmitotic premature neurons,D0044,F,1212
+Postmitotic premature neurons,D0045,M,437
+Postmitotic premature neurons,D0046,M,3073
+Postmitotic premature neurons,D0047,M,982
+Postmitotic premature neurons,D0048,M,756
+Postmitotic premature neurons,D0049,F,6
+Postmitotic premature neurons,D0050,M,27
+Postmitotic premature neurons,D0051,F,41
+Postmitotic premature neurons,D0052,F,1481
+Postmitotic premature neurons,D0053,M,1617
+Postmitotic premature neurons,D0054,M,942
+Postmitotic premature neurons,D0055,F,10
+Postmitotic premature neurons,D0056,M,11
+Postmitotic premature neurons,D0057,F,863
+Postmitotic premature neurons,D0059,M,12
+Postmitotic premature neurons,D0060,F,2
+Postmitotic premature neurons,D0061,F,1
+Premature oligodendrocyte,D0001,F,1055
+Premature oligodendrocyte,D0002,M,857
+Premature oligodendrocyte,D0003,F,370
+Premature oligodendrocyte,D0004,F,875
+Premature oligodendrocyte,D0005,M,3578
+Premature oligodendrocyte,D0006,M,240
+Premature oligodendrocyte,D0007,M,1025
+Premature oligodendrocyte,D0008,F,13
+Premature oligodendrocyte,D0009,M,779
+Premature oligodendrocyte,D0010,M,1431
+Premature oligodendrocyte,D0012,F,290
+Premature oligodendrocyte,D0013,F,1187
+Premature oligodendrocyte,D0014,M,818
+Premature oligodendrocyte,D0015,F,1235
+Premature oligodendrocyte,D0016,M,1021
+Premature oligodendrocyte,D0017,F,995
+Premature oligodendrocyte,D0018,F,858
+Premature oligodendrocyte,D0019,F,1150
+Premature oligodendrocyte,D0020,M,1194
+Premature oligodendrocyte,D0021,M,1045
+Premature oligodendrocyte,D0022,M,519
+Premature oligodendrocyte,D0023,F,1030
+Premature oligodendrocyte,D0024,F,1910
+Premature oligodendrocyte,D0025,F,742
+Premature oligodendrocyte,D0026,M,1166
+Premature oligodendrocyte,D0027,F,393
+Premature oligodendrocyte,D0028,M,2149
+Premature oligodendrocyte,D0029,M,1107
+Premature oligodendrocyte,D0030,F,1244
+Premature oligodendrocyte,D0031,M,1082
+Premature oligodendrocyte,D0032,F,1222
+Premature oligodendrocyte,D0033,F,15
+Premature oligodendrocyte,D0034,M,1117
+Premature oligodendrocyte,D0035,M,975
+Premature oligodendrocyte,D0036,F,473
+Premature oligodendrocyte,D0037,F,39
+Premature oligodendrocyte,D0038,M,35
+Premature oligodendrocyte,D0039,M,415
+Premature oligodendrocyte,D0040,F,170
+Premature oligodendrocyte,D0041,M,22
+Premature oligodendrocyte,D0042,M,1419
+Premature oligodendrocyte,D0043,F,1093
+Premature oligodendrocyte,D0044,F,1341
+Premature oligodendrocyte,D0045,M,200
+Premature oligodendrocyte,D0046,M,1239
+Premature oligodendrocyte,D0047,M,470
+Premature oligodendrocyte,D0048,M,810
+Premature oligodendrocyte,D0049,F,6
+Premature oligodendrocyte,D0050,M,19
+Premature oligodendrocyte,D0051,F,21
+Premature oligodendrocyte,D0052,F,840
+Premature oligodendrocyte,D0053,M,942
+Premature oligodendrocyte,D0054,M,1033
+Premature oligodendrocyte,D0055,F,7
+Premature oligodendrocyte,D0056,M,2
+Premature oligodendrocyte,D0057,F,456
+Premature oligodendrocyte,D0059,M,8
+Premature oligodendrocyte,D0061,F,1
+Primitive erythroid lineage,D0001,F,5
+Primitive erythroid lineage,D0002,M,663
+Primitive erythroid lineage,D0003,F,960
+Primitive erythroid lineage,D0005,M,162
+Primitive erythroid lineage,D0006,M,1145
+Primitive erythroid lineage,D0007,M,737
+Primitive erythroid lineage,D0008,F,149
+Primitive erythroid lineage,D0009,M,894
+Primitive erythroid lineage,D0010,M,116
+Primitive erythroid lineage,D0011,F,492
+Primitive erythroid lineage,D0012,F,714
+Primitive erythroid lineage,D0013,F,1209
+Primitive erythroid lineage,D0014,M,1046
+Primitive erythroid lineage,D0015,F,264
+Primitive erythroid lineage,D0016,M,1522
+Primitive erythroid lineage,D0017,F,28
+Primitive erythroid lineage,D0018,F,868
+Primitive erythroid lineage,D0019,F,1208
+Primitive erythroid lineage,D0020,M,9
+Primitive erythroid lineage,D0021,M,18
+Primitive erythroid lineage,D0022,M,1259
+Primitive erythroid lineage,D0023,F,1219
+Primitive erythroid lineage,D0024,F,208
+Primitive erythroid lineage,D0025,F,5
+Primitive erythroid lineage,D0026,M,4
+Primitive erythroid lineage,D0027,F,1077
+Primitive erythroid lineage,D0028,M,105
+Primitive erythroid lineage,D0029,M,234
+Primitive erythroid lineage,D0030,F,1089
+Primitive erythroid lineage,D0031,M,11
+Primitive erythroid lineage,D0032,F,1482
+Primitive erythroid lineage,D0033,F,298
+Primitive erythroid lineage,D0034,M,688
+Primitive erythroid lineage,D0035,M,22
+Primitive erythroid lineage,D0036,F,1453
+Primitive erythroid lineage,D0037,F,414
+Primitive erythroid lineage,D0038,M,115
+Primitive erythroid lineage,D0039,M,1023
+Primitive erythroid lineage,D0040,F,580
+Primitive erythroid lineage,D0041,M,305
+Primitive erythroid lineage,D0042,M,23
+Primitive erythroid lineage,D0043,F,52
+Primitive erythroid lineage,D0044,F,18
+Primitive erythroid lineage,D0045,M,963
+Primitive erythroid lineage,D0046,M,756
+Primitive erythroid lineage,D0047,M,1084
+Primitive erythroid lineage,D0048,M,30
+Primitive erythroid lineage,D0049,F,204
+Primitive erythroid lineage,D0050,M,449
+Primitive erythroid lineage,D0051,F,703
+Primitive erythroid lineage,D0052,F,21
+Primitive erythroid lineage,D0053,M,129
+Primitive erythroid lineage,D0054,M,11
+Primitive erythroid lineage,D0055,F,261
+Primitive erythroid lineage,D0056,M,185
+Primitive erythroid lineage,D0057,F,1128
+Primitive erythroid lineage,D0058,M,236
+Primitive erythroid lineage,D0059,M,317
+Primitive erythroid lineage,D0060,F,202
+Primitive erythroid lineage,D0061,F,67
+Radial glia,D0001,F,605
+Radial glia,D0002,M,2092
+Radial glia,D0003,F,1725
+Radial glia,D0004,F,479
+Radial glia,D0005,M,3547
+Radial glia,D0006,M,1475
+Radial glia,D0007,M,3004
+Radial glia,D0008,F,421
+Radial glia,D0009,M,2881
+Radial glia,D0010,M,950
+Radial glia,D0011,F,264
+Radial glia,D0012,F,1577
+Radial glia,D0013,F,2991
+Radial glia,D0014,M,3271
+Radial glia,D0015,F,1409
+Radial glia,D0016,M,3728
+Radial glia,D0017,F,587
+Radial glia,D0018,F,2936
+Radial glia,D0019,F,2905
+Radial glia,D0020,M,716
+Radial glia,D0021,M,1230
+Radial glia,D0022,M,2182
+Radial glia,D0023,F,3162
+Radial glia,D0024,F,2025
+Radial glia,D0025,F,648
+Radial glia,D0026,M,677
+Radial glia,D0027,F,1993
+Radial glia,D0028,M,2338
+Radial glia,D0029,M,1522
+Radial glia,D0030,F,3191
+Radial glia,D0031,M,552
+Radial glia,D0032,F,3582
+Radial glia,D0033,F,473
+Radial glia,D0034,M,2811
+Radial glia,D0035,M,647
+Radial glia,D0036,F,2592
+Radial glia,D0037,F,808
+Radial glia,D0038,M,283
+Radial glia,D0039,M,2179
+Radial glia,D0040,F,1090
+Radial glia,D0041,M,449
+Radial glia,D0042,M,745
+Radial glia,D0043,F,1148
+Radial glia,D0044,F,741
+Radial glia,D0045,M,908
+Radial glia,D0046,M,2791
+Radial glia,D0047,M,2292
+Radial glia,D0048,M,445
+Radial glia,D0049,F,203
+Radial glia,D0050,M,592
+Radial glia,D0051,F,831
+Radial glia,D0052,F,954
+Radial glia,D0053,M,1014
+Radial glia,D0054,M,561
+Radial glia,D0055,F,504
+Radial glia,D0056,M,264
+Radial glia,D0057,F,2168
+Radial glia,D0058,M,152
+Radial glia,D0059,M,401
+Radial glia,D0060,F,183
+Radial glia,D0061,F,93
+Schwann cell precursor,D0001,F,623
+Schwann cell precursor,D0002,M,583
+Schwann cell precursor,D0003,F,630
+Schwann cell precursor,D0004,F,464
+Schwann cell precursor,D0005,M,1804
+Schwann cell precursor,D0006,M,637
+Schwann cell precursor,D0007,M,867
+Schwann cell precursor,D0008,F,248
+Schwann cell precursor,D0009,M,807
+Schwann cell precursor,D0010,M,901
+Schwann cell precursor,D0011,F,219
+Schwann cell precursor,D0012,F,631
+Schwann cell precursor,D0013,F,798
+Schwann cell precursor,D0014,M,864
+Schwann cell precursor,D0015,F,551
+Schwann cell precursor,D0016,M,785
+Schwann cell precursor,D0017,F,580
+Schwann cell precursor,D0018,F,643
+Schwann cell precursor,D0019,F,875
+Schwann cell precursor,D0020,M,712
+Schwann cell precursor,D0021,M,685
+Schwann cell precursor,D0022,M,675
+Schwann cell precursor,D0023,F,906
+Schwann cell precursor,D0024,F,987
+Schwann cell precursor,D0025,F,401
+Schwann cell precursor,D0026,M,565
+Schwann cell precursor,D0027,F,710
+Schwann cell precursor,D0028,M,1178
+Schwann cell precursor,D0029,M,667
+Schwann cell precursor,D0030,F,1026
+Schwann cell precursor,D0031,M,593
+Schwann cell precursor,D0032,F,938
+Schwann cell precursor,D0033,F,254
+Schwann cell precursor,D0034,M,669
+Schwann cell precursor,D0035,M,628
+Schwann cell precursor,D0036,F,1046
+Schwann cell precursor,D0037,F,438
+Schwann cell precursor,D0038,M,234
+Schwann cell precursor,D0039,M,680
+Schwann cell precursor,D0040,F,501
+Schwann cell precursor,D0041,M,272
+Schwann cell precursor,D0042,M,740
+Schwann cell precursor,D0043,F,498
+Schwann cell precursor,D0044,F,722
+Schwann cell precursor,D0045,M,283
+Schwann cell precursor,D0046,M,958
+Schwann cell precursor,D0047,M,699
+Schwann cell precursor,D0048,M,383
+Schwann cell precursor,D0049,F,99
+Schwann cell precursor,D0050,M,323
+Schwann cell precursor,D0051,F,391
+Schwann cell precursor,D0052,F,463
+Schwann cell precursor,D0053,M,525
+Schwann cell precursor,D0054,M,537
+Schwann cell precursor,D0055,F,318
+Schwann cell precursor,D0056,M,153
+Schwann cell precursor,D0057,F,670
+Schwann cell precursor,D0058,M,120
+Schwann cell precursor,D0059,M,193
+Schwann cell precursor,D0060,F,115
+Schwann cell precursor,D0061,F,43
+Sensory neurons,D0001,F,520
+Sensory neurons,D0002,M,692
+Sensory neurons,D0003,F,624
+Sensory neurons,D0004,F,467
+Sensory neurons,D0005,M,2353
+Sensory neurons,D0006,M,464
+Sensory neurons,D0007,M,929
+Sensory neurons,D0008,F,108
+Sensory neurons,D0009,M,831
+Sensory neurons,D0010,M,686
+Sensory neurons,D0011,F,26
+Sensory neurons,D0012,F,518
+Sensory neurons,D0013,F,854
+Sensory neurons,D0014,M,849
+Sensory neurons,D0015,F,720
+Sensory neurons,D0016,M,757
+Sensory neurons,D0017,F,582
+Sensory neurons,D0018,F,814
+Sensory neurons,D0019,F,907
+Sensory neurons,D0020,M,677
+Sensory neurons,D0021,M,793
+Sensory neurons,D0022,M,614
+Sensory neurons,D0023,F,882
+Sensory neurons,D0024,F,1291
+Sensory neurons,D0025,F,604
+Sensory neurons,D0026,M,631
+Sensory neurons,D0027,F,720
+Sensory neurons,D0028,M,1519
+Sensory neurons,D0029,M,780
+Sensory neurons,D0030,F,1075
+Sensory neurons,D0031,M,547
+Sensory neurons,D0032,F,873
+Sensory neurons,D0033,F,129
+Sensory neurons,D0034,M,816
+Sensory neurons,D0035,M,620
+Sensory neurons,D0036,F,960
+Sensory neurons,D0037,F,230
+Sensory neurons,D0038,M,138
+Sensory neurons,D0039,M,724
+Sensory neurons,D0040,F,385
+Sensory neurons,D0041,M,98
+Sensory neurons,D0042,M,688
+Sensory neurons,D0043,F,674
+Sensory neurons,D0044,F,613
+Sensory neurons,D0045,M,301
+Sensory neurons,D0046,M,983
+Sensory neurons,D0047,M,672
+Sensory neurons,D0048,M,309
+Sensory neurons,D0049,F,47
+Sensory neurons,D0050,M,153
+Sensory neurons,D0051,F,166
+Sensory neurons,D0052,F,667
+Sensory neurons,D0053,M,617
+Sensory neurons,D0054,M,542
+Sensory neurons,D0055,F,107
+Sensory neurons,D0056,M,46
+Sensory neurons,D0057,F,734
+Sensory neurons,D0058,M,10
+Sensory neurons,D0059,M,81
+Sensory neurons,D0060,F,13
+Sensory neurons,D0061,F,1
+Stromal cells,D0001,F,390
+Stromal cells,D0002,M,800
+Stromal cells,D0003,F,1399
+Stromal cells,D0004,F,386
+Stromal cells,D0005,M,1868
+Stromal cells,D0006,M,2454
+Stromal cells,D0007,M,1053
+Stromal cells,D0008,F,665
+Stromal cells,D0009,M,1399
+Stromal cells,D0010,M,351
+Stromal cells,D0011,F,526
+Stromal cells,D0012,F,1648
+Stromal cells,D0013,F,1156
+Stromal cells,D0014,M,1413
+Stromal cells,D0015,F,463
+Stromal cells,D0016,M,1283
+Stromal cells,D0017,F,502
+Stromal cells,D0018,F,1115
+Stromal cells,D0019,F,1095
+Stromal cells,D0020,M,493
+Stromal cells,D0021,M,537
+Stromal cells,D0022,M,1933
+Stromal cells,D0023,F,1202
+Stromal cells,D0024,F,861
+Stromal cells,D0025,F,563
+Stromal cells,D0026,M,490
+Stromal cells,D0027,F,1722
+Stromal cells,D0028,M,1094
+Stromal cells,D0029,M,540
+Stromal cells,D0030,F,1395
+Stromal cells,D0031,M,270
+Stromal cells,D0032,F,1250
+Stromal cells,D0033,F,710
+Stromal cells,D0034,M,1074
+Stromal cells,D0035,M,508
+Stromal cells,D0036,F,4079
+Stromal cells,D0037,F,1469
+Stromal cells,D0038,M,688
+Stromal cells,D0039,M,1590
+Stromal cells,D0040,F,2458
+Stromal cells,D0041,M,1038
+Stromal cells,D0042,M,376
+Stromal cells,D0043,F,663
+Stromal cells,D0044,F,444
+Stromal cells,D0045,M,739
+Stromal cells,D0046,M,1683
+Stromal cells,D0047,M,1855
+Stromal cells,D0048,M,195
+Stromal cells,D0049,F,247
+Stromal cells,D0050,M,662
+Stromal cells,D0051,F,1038
+Stromal cells,D0052,F,648
+Stromal cells,D0053,M,487
+Stromal cells,D0054,M,387
+Stromal cells,D0055,F,920
+Stromal cells,D0056,M,473
+Stromal cells,D0057,F,2105
+Stromal cells,D0058,M,315
+Stromal cells,D0059,M,848
+Stromal cells,D0060,F,320
+Stromal cells,D0061,F,385
+White blood cells,D0001,F,585
+White blood cells,D0002,M,236
+White blood cells,D0003,F,142
+White blood cells,D0004,F,378
+White blood cells,D0005,M,861
+White blood cells,D0006,M,92
+White blood cells,D0007,M,262
+White blood cells,D0008,F,13
+White blood cells,D0009,M,193
+White blood cells,D0010,M,805
+White blood cells,D0011,F,2
+White blood cells,D0012,F,107
+White blood cells,D0013,F,273
+White blood cells,D0014,M,232
+White blood cells,D0015,F,331
+White blood cells,D0016,M,232
+White blood cells,D0017,F,475
+White blood cells,D0018,F,226
+White blood cells,D0019,F,305
+White blood cells,D0020,M,560
+White blood cells,D0021,M,422
+White blood cells,D0022,M,153
+White blood cells,D0023,F,342
+White blood cells,D0024,F,555
+White blood cells,D0025,F,245
+White blood cells,D0026,M,512
+White blood cells,D0027,F,203
+White blood cells,D0028,M,702
+White blood cells,D0029,M,292
+White blood cells,D0030,F,442
+White blood cells,D0031,M,643
+White blood cells,D0032,F,318
+White blood cells,D0033,F,21
+White blood cells,D0034,M,261
+White blood cells,D0035,M,424
+White blood cells,D0036,F,157
+White blood cells,D0037,F,30
+White blood cells,D0038,M,16
+White blood cells,D0039,M,170
+White blood cells,D0040,F,114
+White blood cells,D0041,M,8
+White blood cells,D0042,M,608
+White blood cells,D0043,F,304
+White blood cells,D0044,F,605
+White blood cells,D0045,M,57
+White blood cells,D0046,M,307
+White blood cells,D0047,M,107
+White blood cells,D0048,M,366
+White blood cells,D0049,F,6
+White blood cells,D0050,M,18
+White blood cells,D0051,F,20
+White blood cells,D0052,F,195
+White blood cells,D0053,M,367
+White blood cells,D0054,M,420
+White blood cells,D0055,F,3
+White blood cells,D0056,M,4
+White blood cells,D0057,F,135
+White blood cells,D0058,M,1
+White blood cells,D0059,M,6
+White blood cells,D0060,F,2
+White blood cells,D0061,F,1

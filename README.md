@@ -2,27 +2,25 @@
 
 [Open the donor map](https://dnncha.github.io/replicatemap/) · [Offline download](https://github.com/dnncha/replicatemap/releases/latest) · [Example CSV](docs/retina.csv) · [Why this tool](EVIDENCE.md)
 
-**How many donors still contribute to each single-cell comparison after filtering?** Import metadata, choose two conditions and inspect the donors behind each cell type. No expression matrix, sign-in or installation required. The browser and command line run the same code.
+ReplicateMap counts the donors left in each cell type after filtering. It shows which pairs dropped out and whether the model can still separate condition from batch. It runs locally on metadata. You can use the same calculation in a browser or from the command line.
 
-[Real-data head-to-head benchmarks](benchmark/README.md) compare ReplicateMap with limma, statsmodels and pbcheck. [Open a real example](https://dnncha.github.io/replicatemap/#benchmark) where four donors versus three still leaves the comparison dependent on one donor.
+## Read the map
 
-## Try it in a minute
+In the [retina example](https://dnncha.github.io/replicatemap/), select RGC. Three donors contributed 326 retinal ganglion cells. Their counts in the fovea and peripheral retina were 159/18, 103/1 and 42/3. Requiring 10 cells in each region leaves one pair. Select 1 in the cutoff chart and all three qualify.
 
-Open the [worked example](https://dnncha.github.io/replicatemap/). Look at retinal ganglion cells (RGC). There are 326 cells across two regions. The three donors contributed 159/18, 103/1 and 42/3 cells. At a minimum of 10 cells per region, only the first donor contributes a complete pair. Change the minimum to 1 to see all three return.
+The bars above the table count cell types that meet your target at each cutoff. The panel beside the table shows the selected type. **Lost at cutoff** lists types that met the target at one cell and fall short at your current minimum. The initial thresholds are examples. Choose yours from the study plan.
 
-Choose **Lost at cutoff** to see every label that met the target at one cell and falls below it now. Select a row to see which pairs dropped out and the highest minimum that retains the target. Export a figure, a methods note or a machine-readable table. Select a cutoff in the row detail to see how the study design changes. The sensitivity CSV compares every label across multiple cutoffs. The starting values illustrate the calculation. Set thresholds from your study plan before interpreting the results.
+For larger groups, open [blood from 981 donors](https://dnncha.github.io/replicatemap/#blood). Select **Show donors** for individual counts. To compare cutoffs outside the browser, choose **Export** and download the sensitivity CSV.
 
-## Can you separate condition from batch?
+## Check the design
 
-Open the [batch example](https://dnncha.github.io/replicatemap/#batch). Three cell types meet the same donor target. In one, batch completely explains the condition label. In another, removing just one donor makes condition impossible to separate from batch. Select a row to see the retained profiles and the donor responsible.
+The [human islet example](https://dnncha.github.io/replicatemap/#benchmark) has four donors in one group and three in the other for Proliferating_Alpha. Only one donor, P35, connects the two groups across sequencing chemistries. Removing P35 makes it impossible to distinguish the condition effect from the chemistry effect. The donor decisions CSV records which profiles contribute and why others were excluded.
 
-Try [48 human islet donors](https://dnncha.github.io/replicatemap/#islets) with a real chemistry column. Use **Show donors** to switch from a compact overview to individual counts. For a reproducible record, export the donor decisions CSV. It explains which observed profiles were retained, below the cutoff or excluded because the partner failed. Keep this file private.
-
-The [algorithm and model limits](METHODS.md) and [independent NumPy comparison](EVIDENCE.md#version-11-design-checks) are public. The analysis uses sorted donor counts and a graph calculation for paired batch effects. It checks all single-donor deletions without fitting thousands of models.
+[Model assumptions](METHODS.md) · [Ten-dataset benchmark](benchmark/atlas/README.md) · [Checks against limma, statsmodels and pbcheck](benchmark/README.md)
 
 ## Bring your own data
 
-Use de-identified UTF-8 CSV or TSV with a header. Choose **Import table** or **Paste data**, confirm what a row represents, then map your columns. Labels are trimmed and case-sensitive. Use the same ID for the same biological donor across libraries, with distinct IDs for different donors.
+Use de-identified UTF-8 CSV or TSV with a header. Choose **Open CSV / TSV** or **Paste table**, confirm what a row represents, then map your columns. Labels are trimmed and case-sensitive. Use the same ID for the same biological donor across libraries, with distinct IDs for different donors.
 
 - **One row per cell** needs donor and condition. Include cell type for separate maps. A globally unique cell ID enables duplicate detection. Otherwise repeated rows count separately.
 - **One row per count** adds a nonnegative integer cell count. We sum repeated donor / condition / type combinations. Avoid overlapping subtotals. Do not supply gene counts.
@@ -68,9 +66,9 @@ JSON includes the mapping, settings and results. For each type, `left` and `righ
 
 This is a descriptive check. It cannot verify independence, estimate power, rule out unmeasured confounding or test expression. A well-covered comparison may still be biased. A poorly covered cluster may be region-specific by definition. Inspect the sampling design and annotation before drawing conclusions.
 
-The browser reads files into memory. No analytics, local database or data submission. The host sees ordinary page requests. The offline archive works by opening `docs/index.html` directly. Summary files and figures retain group and type labels. Detailed JSON and donor decisions CSV also include IDs. Use only approved environments and follow your data agreement.
+The browser processes the table locally. Reloading clears the data. The host sees ordinary page requests. The offline archive works by opening `docs/index.html` directly. Summary files and figures retain group and type labels. Detailed JSON and donor decisions CSV also include IDs. Use only approved environments and follow your data agreement.
 
-Use compact counts for large tables. The browser accepts files up to 64 MiB. The engine allows up to 3,000 types, 500 condition labels, 10,000 donors and one million donor-by-type combinations. The map pages through up to 30 donors and 40 types at a time. Filters and pagination do not restrict exports.
+The browser reads files in 1 MiB chunks. The CLI streams files and standard input. Pasted text is limited to 64 MiB. Large files still need memory for donor counts and any unique cell IDs. Use aggregated counts to reduce memory use. The engine allows up to 3,000 types, 500 condition labels, 10,000 donors and one million donor-by-type combinations. The map pages through up to 30 donors and 40 types at a time. Filters and pagination do not restrict exports.
 
 ## Development
 
