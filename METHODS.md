@@ -26,9 +26,19 @@ A profile is one retained donor × condition within one cell type. Each profile 
 
 These are unweighted fixed-effect designs. The tool does not check arbitrary formulas, continuous covariates, interactions, random effects, unobserved confounders or residual precision. Near-confounding may still lead to unstable estimates. A pooled sample ID, barcode or recycled donor label can invalidate the interpretation. Do not select thresholds merely to reach the target.
 
-## Implementation and proof sketch
+## Checking several cutoffs
 
-Independent observations connect a common reference vertex to a batch vertex with edge weight 0 or 1 for the condition. Without a batch column all observations share one batch. In the paired case subtract the A row from the B row within each pair, eliminating one independent donor intercept per pair. The resulting observation connects the A batch to the B batch with weight 1. This includes self-loops when batches match.
+Version 1.2 sorts the donor counts for each side and the complete-pair minima once per comparison. Each change of cutoff uses binary search to count surviving profiles. The browser reuses this index and displays the model result alongside each cutoff. The sensitivity CSV applies the six benchmark thresholds plus the active minimum to every cell type, using the same two conditions and donor target.
+
+For independent donors the rank without condition equals the number of retained batch levels, including a single implicit level if no batch was selected. Condition adds one exactly when at least one batch contains both groups. If there is exactly one such batch, deleting a donor removes estimability precisely when the donor is alone on their side of that batch. The index keeps the identity of the largest count for each batch and condition. When only one donor passes a cutoff, that donor must have the largest count. Ties cannot leave a sole survivor.
+
+For independent groups with at least two batches and both conditions present, the table also reports uncorrected donor-level Cramér’s V. Let L and R denote the total retained donors on each side and x and y their counts in a batch. We compute V² as the sum of (xR − yL)² / (x + y) over nonempty batches, divided by LR(L + R). This equals Pearson’s chi-squared divided by the number of donors for a two-column table. A value near one can indicate heavy imbalance even if the condition remains estimable. The exact separation check uses counts and never rounds V. The statistic is omitted for pairs or a constant variable.
+
+For paired comparisons without batch, n complete pairs give rank n + 1 when n is positive and zero otherwise. The only possible essential donor is the sole remaining pair. For paired comparisons with batch, we use the graph calculation below at each cutoff.
+
+## Graph implementation and proof sketch
+
+In the general graph representation, independent observations connect a common reference vertex to a batch vertex with edge weight 0 or 1 for the condition. Without a batch column all observations share one batch. In the paired case subtract the A row from the B row within each pair, eliminating one independent donor intercept per pair. The resulting observation connects the A batch to the B batch with weight 1. This includes self-loops when batches match.
 
 The condition is in the nuisance span exactly when batch potentials can reproduce every edge weight as a difference. A spanning forest determines potentials within each component up to a constant. Each forest edge contributes one nuisance rank, in addition to the eliminated donor intercepts. Any nonzero residual on a remaining edge proves condition adds rank.
 

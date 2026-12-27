@@ -1,0 +1,13 @@
+[
+  ["retina","docs/retina.csv","fovea","peripheral","paired",false],
+  ["islets","docs/islets.csv","ND","T2D","independent",true],
+  ["islets","docs/islets.csv","ND","PD","independent",true],
+  ["islets","docs/islets.csv","PD","T2D","independent",true],
+  ["skin","benchmark/aging-human-skin.csv","YOUNG","OLD","independent",false],
+  ["mouse","benchmark/aging-brain.csv","young","old","independent",true],
+  ["mouse","benchmark/aging-brain.csv","young","oldex","independent",true],
+  ["mouse","benchmark/aging-brain.csv","old","oldex","independent",true],
+  ["cortex","benchmark/ad-multi-region.csv","PFC","HC","paired",false],
+  ["microglia","benchmark/microglia-states.csv","nonAD","AD","independent",false],
+  ["microglia_single_batch","benchmark/microglia-states.csv","nonAD","AD","independent",true]
+]

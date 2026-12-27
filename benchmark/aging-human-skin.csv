@@ -1,0 +1,66 @@
+cell_type,donor,condition,batch,cells
+Diff. Keratinocytes,D001,YOUNG,B01,73
+Diff. Keratinocytes,D002,YOUNG,B01,57
+Diff. Keratinocytes,D003,OLD,B01,351
+Diff. Keratinocytes,D004,OLD,B01,580
+Diff. Keratinocytes,D005,OLD,B01,338
+EpSC and undiff. progenitors,D001,YOUNG,B01,137
+EpSC and undiff. progenitors,D002,YOUNG,B01,45
+EpSC and undiff. progenitors,D003,OLD,B01,333
+EpSC and undiff. progenitors,D004,OLD,B01,404
+EpSC and undiff. progenitors,D005,OLD,B01,268
+Erythrocytes,D001,YOUNG,B01,1
+Erythrocytes,D002,YOUNG,B01,271
+Erythrocytes,D003,OLD,B01,14
+Erythrocytes,D004,OLD,B01,16
+Erythrocytes,D005,OLD,B01,8
+Lymphatic EC,D001,YOUNG,B01,39
+Lymphatic EC,D002,YOUNG,B01,26
+Lymphatic EC,D003,OLD,B01,101
+Lymphatic EC,D004,OLD,B01,48
+Lymphatic EC,D005,OLD,B01,80
+Macrophages+DC,D001,YOUNG,B01,495
+Macrophages+DC,D002,YOUNG,B01,185
+Macrophages+DC,D003,OLD,B01,483
+Macrophages+DC,D004,OLD,B01,194
+Macrophages+DC,D005,OLD,B01,871
+Melanocytes,D001,YOUNG,B01,16
+Melanocytes,D002,YOUNG,B01,18
+Melanocytes,D003,OLD,B01,46
+Melanocytes,D004,OLD,B01,17
+Melanocytes,D005,OLD,B01,26
+Mesenchymal,D001,YOUNG,B01,168
+Mesenchymal,D002,YOUNG,B01,179
+Mesenchymal,D003,OLD,B01,39
+Mesenchymal,D004,OLD,B01,29
+Mesenchymal,D005,OLD,B01,179
+Pericytes,D001,YOUNG,B01,374
+Pericytes,D002,YOUNG,B01,434
+Pericytes,D003,OLD,B01,221
+Pericytes,D004,OLD,B01,75
+Pericytes,D005,OLD,B01,116
+Pro-inflammatory,D001,YOUNG,B01,303
+Pro-inflammatory,D002,YOUNG,B01,289
+Pro-inflammatory,D003,OLD,B01,434
+Pro-inflammatory,D004,OLD,B01,156
+Pro-inflammatory,D005,OLD,B01,611
+Secretory-papilliary,D001,YOUNG,B01,177
+Secretory-papilliary,D002,YOUNG,B01,277
+Secretory-papilliary,D003,OLD,B01,410
+Secretory-papilliary,D004,OLD,B01,151
+Secretory-papilliary,D005,OLD,B01,660
+Secretory-reticular,D001,YOUNG,B01,255
+Secretory-reticular,D002,YOUNG,B01,144
+Secretory-reticular,D003,OLD,B01,302
+Secretory-reticular,D004,OLD,B01,255
+Secretory-reticular,D005,OLD,B01,930
+T cells,D001,YOUNG,B01,602
+T cells,D002,YOUNG,B01,452
+T cells,D003,OLD,B01,80
+T cells,D004,OLD,B01,21
+T cells,D005,OLD,B01,126
+Vascular EC,D001,YOUNG,B01,144
+Vascular EC,D002,YOUNG,B01,293
+Vascular EC,D003,OLD,B01,510
+Vascular EC,D004,OLD,B01,198
+Vascular EC,D005,OLD,B01,322

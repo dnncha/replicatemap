@@ -1,0 +1,22 @@
+{
+  "audits": 646,
+  "eligible": 462,
+  "examples": [
+    {
+      "study": "islets",
+      "a": "ND",
+      "b": "PD",
+      "label": "Proliferating_Alpha",
+      "minimum": 20,
+      "donor": "P35",
+      "donors": {
+        "ND": 4,
+        "PD": 3
+      },
+      "cells": 389,
+      "cramers_v": 0.75,
+      "flags": [],
+      "after_separated": true
+    }
+  ]
+}

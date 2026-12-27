@@ -4,11 +4,13 @@
 
 **How many donors still contribute to each single-cell comparison after filtering?** Import metadata, choose two conditions and inspect the donors behind each cell type. No expression matrix, sign-in or installation required. The browser and command line run the same code.
 
+[Real-data head-to-head benchmarks](benchmark/README.md) compare ReplicateMap with limma, statsmodels and pbcheck. [Open a real example](https://dnncha.github.io/replicatemap/#benchmark) where four donors versus three still leaves the comparison dependent on one donor.
+
 ## Try it in a minute
 
 Open the [worked example](https://dnncha.github.io/replicatemap/). Look at retinal ganglion cells (RGC). There are 326 cells across two regions. The three donors contributed 159/18, 103/1 and 42/3 cells. At a minimum of 10 cells per region, only the first donor contributes a complete pair. Change the minimum to 1 to see all three return.
 
-Choose **Lost at cutoff** to see every label that met the target at one cell and falls below it now. Select a row to see which pairs dropped out and the highest minimum that retains the target. Export a figure, a methods note or a machine-readable table. The starting values illustrate the calculation. Set thresholds from your study plan before interpreting the results.
+Choose **Lost at cutoff** to see every label that met the target at one cell and falls below it now. Select a row to see which pairs dropped out and the highest minimum that retains the target. Export a figure, a methods note or a machine-readable table. Select a cutoff in the row detail to see how the study design changes. The sensitivity CSV compares every label across multiple cutoffs. The starting values illustrate the calculation. Set thresholds from your study plan before interpreting the results.
 
 ## Can you separate condition from batch?
 
@@ -16,7 +18,7 @@ Open the [batch example](https://dnncha.github.io/replicatemap/#batch). Three ce
 
 Try [48 human islet donors](https://dnncha.github.io/replicatemap/#islets) with a real chemistry column. Use **Show donors** to switch from a compact overview to individual counts. For a reproducible record, export the donor decisions CSV. It explains which observed profiles were retained, below the cutoff or excluded because the partner failed. Keep this file private.
 
-The [algorithm and model limits](METHODS.md) and [independent NumPy comparison](EVIDENCE.md#version-11-design-checks) are public. The analysis uses a graph calculation to check all single-donor deletions without refitting a model thousands of times.
+The [algorithm and model limits](METHODS.md) and [independent NumPy comparison](EVIDENCE.md#version-11-design-checks) are public. The analysis uses sorted donor counts and a graph calculation for paired batch effects. It checks all single-donor deletions without fitting thousands of models.
 
 ## Bring your own data
 

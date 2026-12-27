@@ -1,0 +1,1327 @@
+study,condition_a,condition_b,design,adjusted,cell_type,minimum,profiles,rank,residual_df,estimable,essential_ids,cramers_v,status
+retina,fovea,peripheral,paired,False,Amacrine,1,2,2,0,True,D1,,saturated
+retina,fovea,peripheral,paired,False,Bipolar-1,1,6,4,2,True,,,supported
+retina,fovea,peripheral,paired,False,Bipolar-2,1,6,4,2,True,,,supported
+retina,fovea,peripheral,paired,False,Cones-Fov,1,6,4,2,True,,,supported
+retina,fovea,peripheral,paired,False,Cones-Periph,1,0,0,0,False,,,missing
+retina,fovea,peripheral,paired,False,Endothelial,1,6,4,2,True,,,supported
+retina,fovea,peripheral,paired,False,Glial-F1,1,0,0,0,False,,,missing
+retina,fovea,peripheral,paired,False,Glial-F2,1,4,3,1,True,,,supported
+retina,fovea,peripheral,paired,False,Glial-P1,1,0,0,0,False,,,missing
+retina,fovea,peripheral,paired,False,Glial-P2,1,6,4,2,True,,,supported
+retina,fovea,peripheral,paired,False,Glial-P3,1,6,4,2,True,,,supported
+retina,fovea,peripheral,paired,False,Horizontal,1,6,4,2,True,,,supported
+retina,fovea,peripheral,paired,False,Microglia,1,6,4,2,True,,,supported
+retina,fovea,peripheral,paired,False,Pericytes,1,6,4,2,True,,,supported
+retina,fovea,peripheral,paired,False,RGC,1,6,4,2,True,,,supported
+retina,fovea,peripheral,paired,False,Rods-1,1,6,4,2,True,,,supported
+retina,fovea,peripheral,paired,False,Rods-2,1,6,4,2,True,,,supported
+retina,fovea,peripheral,paired,False,Unknown,1,6,4,2,True,,,supported
+retina,fovea,peripheral,paired,False,Amacrine,5,0,0,0,False,,,missing
+retina,fovea,peripheral,paired,False,Bipolar-1,5,6,4,2,True,,,supported
+retina,fovea,peripheral,paired,False,Bipolar-2,5,6,4,2,True,,,supported
+retina,fovea,peripheral,paired,False,Cones-Fov,5,2,2,0,True,D1,,saturated
+retina,fovea,peripheral,paired,False,Cones-Periph,5,0,0,0,False,,,missing
+retina,fovea,peripheral,paired,False,Endothelial,5,6,4,2,True,,,supported
+retina,fovea,peripheral,paired,False,Glial-F1,5,0,0,0,False,,,missing
+retina,fovea,peripheral,paired,False,Glial-F2,5,0,0,0,False,,,missing
+retina,fovea,peripheral,paired,False,Glial-P1,5,0,0,0,False,,,missing
+retina,fovea,peripheral,paired,False,Glial-P2,5,2,2,0,True,D2,,saturated
+retina,fovea,peripheral,paired,False,Glial-P3,5,2,2,0,True,D2,,saturated
+retina,fovea,peripheral,paired,False,Horizontal,5,6,4,2,True,,,supported
+retina,fovea,peripheral,paired,False,Microglia,5,6,4,2,True,,,supported
+retina,fovea,peripheral,paired,False,Pericytes,5,6,4,2,True,,,supported
+retina,fovea,peripheral,paired,False,RGC,5,2,2,0,True,D1,,saturated
+retina,fovea,peripheral,paired,False,Rods-1,5,6,4,2,True,,,supported
+retina,fovea,peripheral,paired,False,Rods-2,5,6,4,2,True,,,supported
+retina,fovea,peripheral,paired,False,Unknown,5,2,2,0,True,D1,,saturated
+retina,fovea,peripheral,paired,False,Amacrine,10,0,0,0,False,,,missing
+retina,fovea,peripheral,paired,False,Bipolar-1,10,6,4,2,True,,,supported
+retina,fovea,peripheral,paired,False,Bipolar-2,10,6,4,2,True,,,supported
+retina,fovea,peripheral,paired,False,Cones-Fov,10,0,0,0,False,,,missing
+retina,fovea,peripheral,paired,False,Cones-Periph,10,0,0,0,False,,,missing
+retina,fovea,peripheral,paired,False,Endothelial,10,6,4,2,True,,,supported
+retina,fovea,peripheral,paired,False,Glial-F1,10,0,0,0,False,,,missing
+retina,fovea,peripheral,paired,False,Glial-F2,10,0,0,0,False,,,missing
+retina,fovea,peripheral,paired,False,Glial-P1,10,0,0,0,False,,,missing
+retina,fovea,peripheral,paired,False,Glial-P2,10,0,0,0,False,,,missing
+retina,fovea,peripheral,paired,False,Glial-P3,10,2,2,0,True,D2,,saturated
+retina,fovea,peripheral,paired,False,Horizontal,10,2,2,0,True,D1,,saturated
+retina,fovea,peripheral,paired,False,Microglia,10,4,3,1,True,,,supported
+retina,fovea,peripheral,paired,False,Pericytes,10,6,4,2,True,,,supported
+retina,fovea,peripheral,paired,False,RGC,10,2,2,0,True,D1,,saturated
+retina,fovea,peripheral,paired,False,Rods-1,10,6,4,2,True,,,supported
+retina,fovea,peripheral,paired,False,Rods-2,10,6,4,2,True,,,supported
+retina,fovea,peripheral,paired,False,Unknown,10,0,0,0,False,,,missing
+retina,fovea,peripheral,paired,False,Amacrine,20,0,0,0,False,,,missing
+retina,fovea,peripheral,paired,False,Bipolar-1,20,6,4,2,True,,,supported
+retina,fovea,peripheral,paired,False,Bipolar-2,20,6,4,2,True,,,supported
+retina,fovea,peripheral,paired,False,Cones-Fov,20,0,0,0,False,,,missing
+retina,fovea,peripheral,paired,False,Cones-Periph,20,0,0,0,False,,,missing
+retina,fovea,peripheral,paired,False,Endothelial,20,6,4,2,True,,,supported
+retina,fovea,peripheral,paired,False,Glial-F1,20,0,0,0,False,,,missing
+retina,fovea,peripheral,paired,False,Glial-F2,20,0,0,0,False,,,missing
+retina,fovea,peripheral,paired,False,Glial-P1,20,0,0,0,False,,,missing
+retina,fovea,peripheral,paired,False,Glial-P2,20,0,0,0,False,,,missing
+retina,fovea,peripheral,paired,False,Glial-P3,20,0,0,0,False,,,missing
+retina,fovea,peripheral,paired,False,Horizontal,20,2,2,0,True,D1,,saturated
+retina,fovea,peripheral,paired,False,Microglia,20,0,0,0,False,,,missing
+retina,fovea,peripheral,paired,False,Pericytes,20,0,0,0,False,,,missing
+retina,fovea,peripheral,paired,False,RGC,20,0,0,0,False,,,missing
+retina,fovea,peripheral,paired,False,Rods-1,20,4,3,1,True,,,supported
+retina,fovea,peripheral,paired,False,Rods-2,20,4,3,1,True,,,supported
+retina,fovea,peripheral,paired,False,Unknown,20,0,0,0,False,,,missing
+retina,fovea,peripheral,paired,False,Amacrine,50,0,0,0,False,,,missing
+retina,fovea,peripheral,paired,False,Bipolar-1,50,6,4,2,True,,,supported
+retina,fovea,peripheral,paired,False,Bipolar-2,50,6,4,2,True,,,supported
+retina,fovea,peripheral,paired,False,Cones-Fov,50,0,0,0,False,,,missing
+retina,fovea,peripheral,paired,False,Cones-Periph,50,0,0,0,False,,,missing
+retina,fovea,peripheral,paired,False,Endothelial,50,0,0,0,False,,,missing
+retina,fovea,peripheral,paired,False,Glial-F1,50,0,0,0,False,,,missing
+retina,fovea,peripheral,paired,False,Glial-F2,50,0,0,0,False,,,missing
+retina,fovea,peripheral,paired,False,Glial-P1,50,0,0,0,False,,,missing
+retina,fovea,peripheral,paired,False,Glial-P2,50,0,0,0,False,,,missing
+retina,fovea,peripheral,paired,False,Glial-P3,50,0,0,0,False,,,missing
+retina,fovea,peripheral,paired,False,Horizontal,50,0,0,0,False,,,missing
+retina,fovea,peripheral,paired,False,Microglia,50,0,0,0,False,,,missing
+retina,fovea,peripheral,paired,False,Pericytes,50,0,0,0,False,,,missing
+retina,fovea,peripheral,paired,False,RGC,50,0,0,0,False,,,missing
+retina,fovea,peripheral,paired,False,Rods-1,50,2,2,0,True,D2,,saturated
+retina,fovea,peripheral,paired,False,Rods-2,50,4,3,1,True,,,supported
+retina,fovea,peripheral,paired,False,Unknown,50,0,0,0,False,,,missing
+retina,fovea,peripheral,paired,False,Amacrine,100,0,0,0,False,,,missing
+retina,fovea,peripheral,paired,False,Bipolar-1,100,4,3,1,True,,,supported
+retina,fovea,peripheral,paired,False,Bipolar-2,100,6,4,2,True,,,supported
+retina,fovea,peripheral,paired,False,Cones-Fov,100,0,0,0,False,,,missing
+retina,fovea,peripheral,paired,False,Cones-Periph,100,0,0,0,False,,,missing
+retina,fovea,peripheral,paired,False,Endothelial,100,0,0,0,False,,,missing
+retina,fovea,peripheral,paired,False,Glial-F1,100,0,0,0,False,,,missing
+retina,fovea,peripheral,paired,False,Glial-F2,100,0,0,0,False,,,missing
+retina,fovea,peripheral,paired,False,Glial-P1,100,0,0,0,False,,,missing
+retina,fovea,peripheral,paired,False,Glial-P2,100,0,0,0,False,,,missing
+retina,fovea,peripheral,paired,False,Glial-P3,100,0,0,0,False,,,missing
+retina,fovea,peripheral,paired,False,Horizontal,100,0,0,0,False,,,missing
+retina,fovea,peripheral,paired,False,Microglia,100,0,0,0,False,,,missing
+retina,fovea,peripheral,paired,False,Pericytes,100,0,0,0,False,,,missing
+retina,fovea,peripheral,paired,False,RGC,100,0,0,0,False,,,missing
+retina,fovea,peripheral,paired,False,Rods-1,100,0,0,0,False,,,missing
+retina,fovea,peripheral,paired,False,Rods-2,100,0,0,0,False,,,missing
+retina,fovea,peripheral,paired,False,Unknown,100,0,0,0,False,,,missing
+islets,ND,T2D,independent,True,Acinar,1,34,3,31,True,,0.188608384,supported
+islets,ND,T2D,independent,True,Activated_Stellate,1,34,3,31,True,,0.188608384,supported
+islets,ND,T2D,independent,True,Alpha,1,34,3,31,True,,0.188608384,supported
+islets,ND,T2D,independent,True,Beta,1,34,3,31,True,,0.188608384,supported
+islets,ND,T2D,independent,True,Delta,1,34,3,31,True,,0.188608384,supported
+islets,ND,T2D,independent,True,Ductal,1,34,3,31,True,,0.188608384,supported
+islets,ND,T2D,independent,True,Endothelial,1,34,3,31,True,,0.188608384,supported
+islets,ND,T2D,independent,True,Epsilon,1,29,3,26,True,,0.1756910554,supported
+islets,ND,T2D,independent,True,Gamma,1,34,3,31,True,,0.188608384,supported
+islets,ND,T2D,independent,True,Immune,1,34,3,31,True,,0.188608384,supported
+islets,ND,T2D,independent,True,Mast,1,28,3,25,True,,0.158113883,supported
+islets,ND,T2D,independent,True,Proliferating_Alpha,1,31,3,28,True,,0.1784295974,supported
+islets,ND,T2D,independent,True,Schwann,1,29,3,26,True,,0.1756910554,supported
+islets,ND,T2D,independent,True,Stellate,1,34,3,31,True,,0.188608384,supported
+islets,ND,T2D,independent,True,Acinar,5,34,3,31,True,,0.188608384,supported
+islets,ND,T2D,independent,True,Activated_Stellate,5,30,3,27,True,,0.2364331219,supported
+islets,ND,T2D,independent,True,Alpha,5,34,3,31,True,,0.188608384,supported
+islets,ND,T2D,independent,True,Beta,5,34,3,31,True,,0.188608384,supported
+islets,ND,T2D,independent,True,Delta,5,34,3,31,True,,0.188608384,supported
+islets,ND,T2D,independent,True,Ductal,5,34,3,31,True,,0.188608384,supported
+islets,ND,T2D,independent,True,Endothelial,5,34,3,31,True,,0.188608384,supported
+islets,ND,T2D,independent,True,Epsilon,5,5,1,4,False,,,missing
+islets,ND,T2D,independent,True,Gamma,5,29,3,26,True,,0.260926788,supported
+islets,ND,T2D,independent,True,Immune,5,34,3,31,True,,0.188608384,supported
+islets,ND,T2D,independent,True,Mast,5,13,3,10,True,,0.394771017,supported
+islets,ND,T2D,independent,True,Proliferating_Alpha,5,21,3,18,True,,0.0674199862,supported
+islets,ND,T2D,independent,True,Schwann,5,17,3,14,True,,0.2451451689,supported
+islets,ND,T2D,independent,True,Stellate,5,34,3,31,True,,0.188608384,supported
+islets,ND,T2D,independent,True,Acinar,10,34,3,31,True,,0.188608384,supported
+islets,ND,T2D,independent,True,Activated_Stellate,10,21,3,18,True,,0.3042903097,supported
+islets,ND,T2D,independent,True,Alpha,10,34,3,31,True,,0.188608384,supported
+islets,ND,T2D,independent,True,Beta,10,34,3,31,True,,0.188608384,supported
+islets,ND,T2D,independent,True,Delta,10,34,3,31,True,,0.188608384,supported
+islets,ND,T2D,independent,True,Ductal,10,34,3,31,True,,0.188608384,supported
+islets,ND,T2D,independent,True,Endothelial,10,34,3,31,True,,0.188608384,supported
+islets,ND,T2D,independent,True,Epsilon,10,2,1,1,False,,,missing
+islets,ND,T2D,independent,True,Gamma,10,28,3,25,True,,0.2869820107,supported
+islets,ND,T2D,independent,True,Immune,10,33,3,30,True,,0.1714985851,supported
+islets,ND,T2D,independent,True,Mast,10,7,3,4,True,,0.3535533906,supported
+islets,ND,T2D,independent,True,Proliferating_Alpha,10,16,3,13,True,,0.0,supported
+islets,ND,T2D,independent,True,Schwann,10,9,3,6,True,,0.25,supported
+islets,ND,T2D,independent,True,Stellate,10,34,3,31,True,,0.188608384,supported
+islets,ND,T2D,independent,True,Acinar,20,34,3,31,True,,0.188608384,supported
+islets,ND,T2D,independent,True,Activated_Stellate,20,13,3,10,True,,0.2282177323,supported
+islets,ND,T2D,independent,True,Alpha,20,34,3,31,True,,0.188608384,supported
+islets,ND,T2D,independent,True,Beta,20,34,3,31,True,,0.188608384,supported
+islets,ND,T2D,independent,True,Delta,20,34,3,31,True,,0.188608384,supported
+islets,ND,T2D,independent,True,Ductal,20,34,3,31,True,,0.188608384,supported
+islets,ND,T2D,independent,True,Endothelial,20,31,3,28,True,,0.2263009527,supported
+islets,ND,T2D,independent,True,Epsilon,20,1,1,0,False,,,missing
+islets,ND,T2D,independent,True,Gamma,20,22,3,19,True,,0.2445997952,supported
+islets,ND,T2D,independent,True,Immune,20,24,3,21,True,,0.1690308509,supported
+islets,ND,T2D,independent,True,Mast,20,5,3,2,True,P17,0.6123724357,fragile
+islets,ND,T2D,independent,True,Proliferating_Alpha,20,6,3,3,True,,0.25,supported
+islets,ND,T2D,independent,True,Schwann,20,1,1,0,False,,,missing
+islets,ND,T2D,independent,True,Stellate,20,34,3,31,True,,0.188608384,supported
+islets,ND,T2D,independent,True,Acinar,50,31,3,28,True,,0.1311056584,supported
+islets,ND,T2D,independent,True,Activated_Stellate,50,1,1,0,False,,,missing
+islets,ND,T2D,independent,True,Alpha,50,34,3,31,True,,0.188608384,supported
+islets,ND,T2D,independent,True,Beta,50,34,3,31,True,,0.188608384,supported
+islets,ND,T2D,independent,True,Delta,50,32,3,29,True,,0.1348399725,supported
+islets,ND,T2D,independent,True,Ductal,50,33,3,30,True,,0.1714985851,supported
+islets,ND,T2D,independent,True,Endothelial,50,19,3,16,True,,0.2625754538,supported
+islets,ND,T2D,independent,True,Epsilon,50,0,0,0,False,,,missing
+islets,ND,T2D,independent,True,Gamma,50,18,3,15,True,,0.3952847075,supported
+islets,ND,T2D,independent,True,Immune,50,2,2,0,False,,1.0,confounded
+islets,ND,T2D,independent,True,Mast,50,0,0,0,False,,,missing
+islets,ND,T2D,independent,True,Proliferating_Alpha,50,2,2,0,False,,,missing
+islets,ND,T2D,independent,True,Schwann,50,0,0,0,False,,,missing
+islets,ND,T2D,independent,True,Stellate,50,33,3,30,True,,0.1714985851,supported
+islets,ND,T2D,independent,True,Acinar,100,27,3,24,True,,0.0,supported
+islets,ND,T2D,independent,True,Activated_Stellate,100,0,0,0,False,,,missing
+islets,ND,T2D,independent,True,Alpha,100,34,3,31,True,,0.188608384,supported
+islets,ND,T2D,independent,True,Beta,100,34,3,31,True,,0.188608384,supported
+islets,ND,T2D,independent,True,Delta,100,28,3,25,True,,0.1240347346,supported
+islets,ND,T2D,independent,True,Ductal,100,31,3,28,True,,0.1158132048,supported
+islets,ND,T2D,independent,True,Endothelial,100,14,3,11,True,,0.1217161239,supported
+islets,ND,T2D,independent,True,Epsilon,100,0,0,0,False,,,missing
+islets,ND,T2D,independent,True,Gamma,100,14,3,11,True,,0.316227766,supported
+islets,ND,T2D,independent,True,Immune,100,0,0,0,False,,,missing
+islets,ND,T2D,independent,True,Mast,100,0,0,0,False,,,missing
+islets,ND,T2D,independent,True,Proliferating_Alpha,100,1,1,0,False,,,missing
+islets,ND,T2D,independent,True,Schwann,100,0,0,0,False,,,missing
+islets,ND,T2D,independent,True,Stellate,100,27,3,24,True,,0.2229481607,supported
+islets,ND,PD,independent,True,Acinar,1,31,3,28,True,,0.2217197868,supported
+islets,ND,PD,independent,True,Activated_Stellate,1,31,3,28,True,,0.2217197868,supported
+islets,ND,PD,independent,True,Alpha,1,31,3,28,True,,0.2217197868,supported
+islets,ND,PD,independent,True,Beta,1,31,3,28,True,,0.2217197868,supported
+islets,ND,PD,independent,True,Delta,1,31,3,28,True,,0.2217197868,supported
+islets,ND,PD,independent,True,Ductal,1,31,3,28,True,,0.2217197868,supported
+islets,ND,PD,independent,True,Endothelial,1,31,3,28,True,,0.2217197868,supported
+islets,ND,PD,independent,True,Epsilon,1,27,3,24,True,,0.1631883414,supported
+islets,ND,PD,independent,True,Gamma,1,31,3,28,True,,0.2217197868,supported
+islets,ND,PD,independent,True,Immune,1,31,3,28,True,,0.2217197868,supported
+islets,ND,PD,independent,True,Mast,1,24,3,21,True,,0.1511857892,supported
+islets,ND,PD,independent,True,Proliferating_Alpha,1,29,3,26,True,,0.2582757232,supported
+islets,ND,PD,independent,True,Schwann,1,28,3,25,True,,0.1754116039,supported
+islets,ND,PD,independent,True,Stellate,1,31,3,28,True,,0.2217197868,supported
+islets,ND,PD,independent,True,Acinar,5,31,3,28,True,,0.2217197868,supported
+islets,ND,PD,independent,True,Activated_Stellate,5,28,3,25,True,,0.0909588054,supported
+islets,ND,PD,independent,True,Alpha,5,31,3,28,True,,0.2217197868,supported
+islets,ND,PD,independent,True,Beta,5,31,3,28,True,,0.2217197868,supported
+islets,ND,PD,independent,True,Delta,5,31,3,28,True,,0.2217197868,supported
+islets,ND,PD,independent,True,Ductal,5,31,3,28,True,,0.2217197868,supported
+islets,ND,PD,independent,True,Endothelial,5,31,3,28,True,,0.2217197868,supported
+islets,ND,PD,independent,True,Epsilon,5,8,2,6,True,,,supported
+islets,ND,PD,independent,True,Gamma,5,25,3,22,True,,0.1379728924,supported
+islets,ND,PD,independent,True,Immune,5,30,3,27,True,,0.2105798932,supported
+islets,ND,PD,independent,True,Mast,5,13,3,10,True,,0.2672612419,supported
+islets,ND,PD,independent,True,Proliferating_Alpha,5,24,3,21,True,,0.3517661417,supported
+islets,ND,PD,independent,True,Schwann,5,16,3,13,True,,0.0,supported
+islets,ND,PD,independent,True,Stellate,5,31,3,28,True,,0.2217197868,supported
+islets,ND,PD,independent,True,Acinar,10,31,3,28,True,,0.2217197868,supported
+islets,ND,PD,independent,True,Activated_Stellate,10,21,3,18,True,,0.0785674201,supported
+islets,ND,PD,independent,True,Alpha,10,31,3,28,True,,0.2217197868,supported
+islets,ND,PD,independent,True,Beta,10,31,3,28,True,,0.2217197868,supported
+islets,ND,PD,independent,True,Delta,10,31,3,28,True,,0.2217197868,supported
+islets,ND,PD,independent,True,Ductal,10,31,3,28,True,,0.2217197868,supported
+islets,ND,PD,independent,True,Endothelial,10,31,3,28,True,,0.2217197868,supported
+islets,ND,PD,independent,True,Epsilon,10,3,2,1,True,P30,,fragile
+islets,ND,PD,independent,True,Gamma,10,25,3,22,True,,0.1379728924,supported
+islets,ND,PD,independent,True,Immune,10,28,3,25,True,,0.2153527608,supported
+islets,ND,PD,independent,True,Mast,10,6,2,4,True,,,supported
+islets,ND,PD,independent,True,Proliferating_Alpha,10,16,3,13,True,,0.4803844614,supported
+islets,ND,PD,independent,True,Schwann,10,10,3,7,True,,0.272165527,supported
+islets,ND,PD,independent,True,Stellate,10,31,3,28,True,,0.2217197868,supported
+islets,ND,PD,independent,True,Acinar,20,31,3,28,True,,0.2217197868,supported
+islets,ND,PD,independent,True,Activated_Stellate,20,15,3,12,True,,0.0262071209,supported
+islets,ND,PD,independent,True,Alpha,20,31,3,28,True,,0.2217197868,supported
+islets,ND,PD,independent,True,Beta,20,31,3,28,True,,0.2217197868,supported
+islets,ND,PD,independent,True,Delta,20,31,3,28,True,,0.2217197868,supported
+islets,ND,PD,independent,True,Ductal,20,31,3,28,True,,0.2217197868,supported
+islets,ND,PD,independent,True,Endothelial,20,29,3,26,True,,0.2278663576,supported
+islets,ND,PD,independent,True,Epsilon,20,1,1,0,False,,,missing
+islets,ND,PD,independent,True,Gamma,20,19,3,16,True,,0.1673596703,supported
+islets,ND,PD,independent,True,Immune,20,21,3,18,True,,0.2581988897,supported
+islets,ND,PD,independent,True,Mast,20,4,2,2,True,P18,,fragile
+islets,ND,PD,independent,True,Proliferating_Alpha,20,7,3,4,True,P35,0.75,fragile
+islets,ND,PD,independent,True,Schwann,20,2,2,0,True,P18 P28,,saturated
+islets,ND,PD,independent,True,Stellate,20,31,3,28,True,,0.2217197868,supported
+islets,ND,PD,independent,True,Acinar,50,28,3,25,True,,0.2797514425,supported
+islets,ND,PD,independent,True,Activated_Stellate,50,2,1,1,False,,,missing
+islets,ND,PD,independent,True,Alpha,50,31,3,28,True,,0.2217197868,supported
+islets,ND,PD,independent,True,Beta,50,31,3,28,True,,0.2217197868,supported
+islets,ND,PD,independent,True,Delta,50,30,3,27,True,,0.2390457219,supported
+islets,ND,PD,independent,True,Ductal,50,30,3,27,True,,0.2390457219,supported
+islets,ND,PD,independent,True,Endothelial,50,20,3,17,True,,0.1400280084,supported
+islets,ND,PD,independent,True,Epsilon,50,0,0,0,False,,,missing
+islets,ND,PD,independent,True,Gamma,50,15,3,12,True,,0.0262071209,supported
+islets,ND,PD,independent,True,Immune,50,6,2,4,True,P26,,fragile
+islets,ND,PD,independent,True,Mast,50,0,0,0,False,,,missing
+islets,ND,PD,independent,True,Proliferating_Alpha,50,3,3,0,True,P25 P35,0.5,saturated
+islets,ND,PD,independent,True,Schwann,50,0,0,0,False,,,missing
+islets,ND,PD,independent,True,Stellate,50,29,3,26,True,,0.2278663576,supported
+islets,ND,PD,independent,True,Acinar,100,24,3,21,True,,0.3077935056,supported
+islets,ND,PD,independent,True,Activated_Stellate,100,0,0,0,False,,,missing
+islets,ND,PD,independent,True,Alpha,100,31,3,28,True,,0.2217197868,supported
+islets,ND,PD,independent,True,Beta,100,31,3,28,True,,0.2217197868,supported
+islets,ND,PD,independent,True,Delta,100,25,3,22,True,,0.133630621,supported
+islets,ND,PD,independent,True,Ductal,100,27,3,24,True,,0.234520788,supported
+islets,ND,PD,independent,True,Endothelial,100,15,3,12,True,,0.0800640769,supported
+islets,ND,PD,independent,True,Epsilon,100,0,0,0,False,,,missing
+islets,ND,PD,independent,True,Gamma,100,12,3,9,True,,0.2548235957,supported
+islets,ND,PD,independent,True,Immune,100,1,1,0,False,,,missing
+islets,ND,PD,independent,True,Mast,100,0,0,0,False,,,missing
+islets,ND,PD,independent,True,Proliferating_Alpha,100,1,1,0,False,,,missing
+islets,ND,PD,independent,True,Schwann,100,0,0,0,False,,,missing
+islets,ND,PD,independent,True,Stellate,100,24,3,21,True,,0.2236067977,supported
+islets,PD,T2D,independent,True,Acinar,1,31,3,28,True,,0.3870683212,supported
+islets,PD,T2D,independent,True,Activated_Stellate,1,31,3,28,True,,0.3870683212,supported
+islets,PD,T2D,independent,True,Alpha,1,31,3,28,True,,0.3870683212,supported
+islets,PD,T2D,independent,True,Beta,1,31,3,28,True,,0.3870683212,supported
+islets,PD,T2D,independent,True,Delta,1,31,3,28,True,,0.3870683212,supported
+islets,PD,T2D,independent,True,Ductal,1,31,3,28,True,,0.3870683212,supported
+islets,PD,T2D,independent,True,Endothelial,1,31,3,28,True,,0.3870683212,supported
+islets,PD,T2D,independent,True,Epsilon,1,26,3,23,True,,0.3239757976,supported
+islets,PD,T2D,independent,True,Gamma,1,31,3,28,True,,0.3870683212,supported
+islets,PD,T2D,independent,True,Immune,1,31,3,28,True,,0.3870683212,supported
+islets,PD,T2D,independent,True,Mast,1,24,3,21,True,,0.2927700219,supported
+islets,PD,T2D,independent,True,Proliferating_Alpha,1,30,3,27,True,,0.4129842691,supported
+islets,PD,T2D,independent,True,Schwann,1,27,3,24,True,,0.336782262,supported
+islets,PD,T2D,independent,True,Stellate,1,31,3,28,True,,0.3870683212,supported
+islets,PD,T2D,independent,True,Acinar,5,31,3,28,True,,0.3870683212,supported
+islets,PD,T2D,independent,True,Activated_Stellate,5,28,3,25,True,,0.3116489967,supported
+islets,PD,T2D,independent,True,Alpha,5,31,3,28,True,,0.3870683212,supported
+islets,PD,T2D,independent,True,Beta,5,31,3,28,True,,0.3870683212,supported
+islets,PD,T2D,independent,True,Delta,5,31,3,28,True,,0.3870683212,supported
+islets,PD,T2D,independent,True,Ductal,5,31,3,28,True,,0.3870683212,supported
+islets,PD,T2D,independent,True,Endothelial,5,31,3,28,True,,0.3870683212,supported
+islets,PD,T2D,independent,True,Epsilon,5,3,1,2,False,,,missing
+islets,PD,T2D,independent,True,Gamma,5,30,3,27,True,,0.3752141854,supported
+islets,PD,T2D,independent,True,Immune,5,30,3,27,True,,0.3752141854,supported
+islets,PD,T2D,independent,True,Mast,5,14,3,11,True,,0.174077656,supported
+islets,PD,T2D,independent,True,Proliferating_Alpha,5,23,3,20,True,,0.2917558183,supported
+islets,PD,T2D,independent,True,Schwann,5,17,3,14,True,,0.2451451689,supported
+islets,PD,T2D,independent,True,Stellate,5,31,3,28,True,,0.3870683212,supported
+islets,PD,T2D,independent,True,Acinar,10,31,3,28,True,,0.3870683212,supported
+islets,PD,T2D,independent,True,Activated_Stellate,10,18,3,15,True,,0.3721042038,supported
+islets,PD,T2D,independent,True,Alpha,10,31,3,28,True,,0.3870683212,supported
+islets,PD,T2D,independent,True,Beta,10,31,3,28,True,,0.3870683212,supported
+islets,PD,T2D,independent,True,Delta,10,31,3,28,True,,0.3870683212,supported
+islets,PD,T2D,independent,True,Ductal,10,31,3,28,True,,0.3870683212,supported
+islets,PD,T2D,independent,True,Endothelial,10,31,3,28,True,,0.3870683212,supported
+islets,PD,T2D,independent,True,Epsilon,10,1,1,0,False,,,missing
+islets,PD,T2D,independent,True,Gamma,10,29,3,26,True,,0.4012129617,supported
+islets,PD,T2D,independent,True,Immune,10,29,3,26,True,,0.3619137456,supported
+islets,PD,T2D,independent,True,Mast,10,7,3,4,True,,0.3535533906,supported
+islets,PD,T2D,independent,True,Proliferating_Alpha,10,16,3,13,True,,0.4803844614,supported
+islets,PD,T2D,independent,True,Schwann,10,7,2,5,True,,,supported
+islets,PD,T2D,independent,True,Stellate,10,31,3,28,True,,0.3870683212,supported
+islets,PD,T2D,independent,True,Acinar,20,31,3,28,True,,0.3870683212,supported
+islets,PD,T2D,independent,True,Activated_Stellate,20,12,3,9,True,,0.2548235957,supported
+islets,PD,T2D,independent,True,Alpha,20,31,3,28,True,,0.3870683212,supported
+islets,PD,T2D,independent,True,Beta,20,31,3,28,True,,0.3870683212,supported
+islets,PD,T2D,independent,True,Delta,20,31,3,28,True,,0.3870683212,supported
+islets,PD,T2D,independent,True,Ductal,20,31,3,28,True,,0.3870683212,supported
+islets,PD,T2D,independent,True,Endothelial,20,28,3,25,True,,0.430265273,supported
+islets,PD,T2D,independent,True,Epsilon,20,0,0,0,False,,,missing
+islets,PD,T2D,independent,True,Gamma,20,23,3,20,True,,0.3895087072,supported
+islets,PD,T2D,independent,True,Immune,20,21,3,18,True,,0.4082482905,supported
+islets,PD,T2D,independent,True,Mast,20,3,3,0,True,P17 P18,0.5,saturated
+islets,PD,T2D,independent,True,Proliferating_Alpha,20,5,3,2,True,P19,0.6123724357,fragile
+islets,PD,T2D,independent,True,Schwann,20,1,1,0,False,,,missing
+islets,PD,T2D,independent,True,Stellate,20,31,3,28,True,,0.3870683212,supported
+islets,PD,T2D,independent,True,Acinar,50,31,3,28,True,,0.3870683212,supported
+islets,PD,T2D,independent,True,Activated_Stellate,50,3,2,1,True,P46,,fragile
+islets,PD,T2D,independent,True,Alpha,50,31,3,28,True,,0.3870683212,supported
+islets,PD,T2D,independent,True,Beta,50,31,3,28,True,,0.3870683212,supported
+islets,PD,T2D,independent,True,Delta,50,30,3,27,True,,0.3580733221,supported
+islets,PD,T2D,independent,True,Ductal,50,31,3,28,True,,0.3870683212,supported
+islets,PD,T2D,independent,True,Endothelial,50,19,3,16,True,,0.3905632888,supported
+islets,PD,T2D,independent,True,Epsilon,50,0,0,0,False,,,missing
+islets,PD,T2D,independent,True,Gamma,50,17,3,14,True,,0.367806179,supported
+islets,PD,T2D,independent,True,Immune,50,6,2,4,False,,1.0,confounded
+islets,PD,T2D,independent,True,Mast,50,0,0,0,False,,,missing
+islets,PD,T2D,independent,True,Proliferating_Alpha,50,1,1,0,False,,,missing
+islets,PD,T2D,independent,True,Schwann,50,0,0,0,False,,,missing
+islets,PD,T2D,independent,True,Stellate,50,30,3,27,True,,0.3752141854,supported
+islets,PD,T2D,independent,True,Acinar,100,27,3,24,True,,0.2988071523,supported
+islets,PD,T2D,independent,True,Activated_Stellate,100,0,0,0,False,,,missing
+islets,PD,T2D,independent,True,Alpha,100,31,3,28,True,,0.3870683212,supported
+islets,PD,T2D,independent,True,Beta,100,31,3,28,True,,0.3870683212,supported
+islets,PD,T2D,independent,True,Delta,100,23,3,20,True,,0.2496150883,supported
+islets,PD,T2D,independent,True,Ductal,100,28,3,25,True,,0.3333333333,supported
+islets,PD,T2D,independent,True,Endothelial,100,11,3,8,True,,0.0430331483,supported
+islets,PD,T2D,independent,True,Epsilon,100,0,0,0,False,,,missing
+islets,PD,T2D,independent,True,Gamma,100,12,3,9,True,,0.4879500365,supported
+islets,PD,T2D,independent,True,Immune,100,1,1,0,False,,,missing
+islets,PD,T2D,independent,True,Mast,100,0,0,0,False,,,missing
+islets,PD,T2D,independent,True,Proliferating_Alpha,100,0,0,0,False,,,missing
+islets,PD,T2D,independent,True,Schwann,100,0,0,0,False,,,missing
+islets,PD,T2D,independent,True,Stellate,100,27,3,24,True,,0.4171488438,supported
+skin,YOUNG,OLD,independent,False,Diff. Keratinocytes,1,5,2,3,True,,,supported
+skin,YOUNG,OLD,independent,False,EpSC and undiff. progenitors,1,5,2,3,True,,,supported
+skin,YOUNG,OLD,independent,False,Erythrocytes,1,5,2,3,True,,,supported
+skin,YOUNG,OLD,independent,False,Lymphatic EC,1,5,2,3,True,,,supported
+skin,YOUNG,OLD,independent,False,Macrophages+DC,1,5,2,3,True,,,supported
+skin,YOUNG,OLD,independent,False,Melanocytes,1,5,2,3,True,,,supported
+skin,YOUNG,OLD,independent,False,Mesenchymal,1,5,2,3,True,,,supported
+skin,YOUNG,OLD,independent,False,Pericytes,1,5,2,3,True,,,supported
+skin,YOUNG,OLD,independent,False,Pro-inflammatory,1,5,2,3,True,,,supported
+skin,YOUNG,OLD,independent,False,Secretory-papilliary,1,5,2,3,True,,,supported
+skin,YOUNG,OLD,independent,False,Secretory-reticular,1,5,2,3,True,,,supported
+skin,YOUNG,OLD,independent,False,T cells,1,5,2,3,True,,,supported
+skin,YOUNG,OLD,independent,False,Vascular EC,1,5,2,3,True,,,supported
+skin,YOUNG,OLD,independent,False,Diff. Keratinocytes,5,5,2,3,True,,,supported
+skin,YOUNG,OLD,independent,False,EpSC and undiff. progenitors,5,5,2,3,True,,,supported
+skin,YOUNG,OLD,independent,False,Erythrocytes,5,4,2,2,True,D002,,fragile
+skin,YOUNG,OLD,independent,False,Lymphatic EC,5,5,2,3,True,,,supported
+skin,YOUNG,OLD,independent,False,Macrophages+DC,5,5,2,3,True,,,supported
+skin,YOUNG,OLD,independent,False,Melanocytes,5,5,2,3,True,,,supported
+skin,YOUNG,OLD,independent,False,Mesenchymal,5,5,2,3,True,,,supported
+skin,YOUNG,OLD,independent,False,Pericytes,5,5,2,3,True,,,supported
+skin,YOUNG,OLD,independent,False,Pro-inflammatory,5,5,2,3,True,,,supported
+skin,YOUNG,OLD,independent,False,Secretory-papilliary,5,5,2,3,True,,,supported
+skin,YOUNG,OLD,independent,False,Secretory-reticular,5,5,2,3,True,,,supported
+skin,YOUNG,OLD,independent,False,T cells,5,5,2,3,True,,,supported
+skin,YOUNG,OLD,independent,False,Vascular EC,5,5,2,3,True,,,supported
+skin,YOUNG,OLD,independent,False,Diff. Keratinocytes,10,5,2,3,True,,,supported
+skin,YOUNG,OLD,independent,False,EpSC and undiff. progenitors,10,5,2,3,True,,,supported
+skin,YOUNG,OLD,independent,False,Erythrocytes,10,3,2,1,True,D002,,fragile
+skin,YOUNG,OLD,independent,False,Lymphatic EC,10,5,2,3,True,,,supported
+skin,YOUNG,OLD,independent,False,Macrophages+DC,10,5,2,3,True,,,supported
+skin,YOUNG,OLD,independent,False,Melanocytes,10,5,2,3,True,,,supported
+skin,YOUNG,OLD,independent,False,Mesenchymal,10,5,2,3,True,,,supported
+skin,YOUNG,OLD,independent,False,Pericytes,10,5,2,3,True,,,supported
+skin,YOUNG,OLD,independent,False,Pro-inflammatory,10,5,2,3,True,,,supported
+skin,YOUNG,OLD,independent,False,Secretory-papilliary,10,5,2,3,True,,,supported
+skin,YOUNG,OLD,independent,False,Secretory-reticular,10,5,2,3,True,,,supported
+skin,YOUNG,OLD,independent,False,T cells,10,5,2,3,True,,,supported
+skin,YOUNG,OLD,independent,False,Vascular EC,10,5,2,3,True,,,supported
+skin,YOUNG,OLD,independent,False,Diff. Keratinocytes,20,5,2,3,True,,,supported
+skin,YOUNG,OLD,independent,False,EpSC and undiff. progenitors,20,5,2,3,True,,,supported
+skin,YOUNG,OLD,independent,False,Erythrocytes,20,1,1,0,False,,,missing
+skin,YOUNG,OLD,independent,False,Lymphatic EC,20,5,2,3,True,,,supported
+skin,YOUNG,OLD,independent,False,Macrophages+DC,20,5,2,3,True,,,supported
+skin,YOUNG,OLD,independent,False,Melanocytes,20,2,1,1,False,,,missing
+skin,YOUNG,OLD,independent,False,Mesenchymal,20,5,2,3,True,,,supported
+skin,YOUNG,OLD,independent,False,Pericytes,20,5,2,3,True,,,supported
+skin,YOUNG,OLD,independent,False,Pro-inflammatory,20,5,2,3,True,,,supported
+skin,YOUNG,OLD,independent,False,Secretory-papilliary,20,5,2,3,True,,,supported
+skin,YOUNG,OLD,independent,False,Secretory-reticular,20,5,2,3,True,,,supported
+skin,YOUNG,OLD,independent,False,T cells,20,5,2,3,True,,,supported
+skin,YOUNG,OLD,independent,False,Vascular EC,20,5,2,3,True,,,supported
+skin,YOUNG,OLD,independent,False,Diff. Keratinocytes,50,5,2,3,True,,,supported
+skin,YOUNG,OLD,independent,False,EpSC and undiff. progenitors,50,4,2,2,True,D001,,fragile
+skin,YOUNG,OLD,independent,False,Erythrocytes,50,1,1,0,False,,,missing
+skin,YOUNG,OLD,independent,False,Lymphatic EC,50,2,1,1,False,,,missing
+skin,YOUNG,OLD,independent,False,Macrophages+DC,50,5,2,3,True,,,supported
+skin,YOUNG,OLD,independent,False,Melanocytes,50,0,0,0,False,,,missing
+skin,YOUNG,OLD,independent,False,Mesenchymal,50,3,2,1,True,D005,,fragile
+skin,YOUNG,OLD,independent,False,Pericytes,50,5,2,3,True,,,supported
+skin,YOUNG,OLD,independent,False,Pro-inflammatory,50,5,2,3,True,,,supported
+skin,YOUNG,OLD,independent,False,Secretory-papilliary,50,5,2,3,True,,,supported
+skin,YOUNG,OLD,independent,False,Secretory-reticular,50,5,2,3,True,,,supported
+skin,YOUNG,OLD,independent,False,T cells,50,4,2,2,True,,,supported
+skin,YOUNG,OLD,independent,False,Vascular EC,50,5,2,3,True,,,supported
+skin,YOUNG,OLD,independent,False,Diff. Keratinocytes,100,3,1,2,False,,,missing
+skin,YOUNG,OLD,independent,False,EpSC and undiff. progenitors,100,4,2,2,True,D001,,fragile
+skin,YOUNG,OLD,independent,False,Erythrocytes,100,1,1,0,False,,,missing
+skin,YOUNG,OLD,independent,False,Lymphatic EC,100,1,1,0,False,,,missing
+skin,YOUNG,OLD,independent,False,Macrophages+DC,100,5,2,3,True,,,supported
+skin,YOUNG,OLD,independent,False,Melanocytes,100,0,0,0,False,,,missing
+skin,YOUNG,OLD,independent,False,Mesenchymal,100,3,2,1,True,D005,,fragile
+skin,YOUNG,OLD,independent,False,Pericytes,100,4,2,2,True,,,supported
+skin,YOUNG,OLD,independent,False,Pro-inflammatory,100,5,2,3,True,,,supported
+skin,YOUNG,OLD,independent,False,Secretory-papilliary,100,5,2,3,True,,,supported
+skin,YOUNG,OLD,independent,False,Secretory-reticular,100,5,2,3,True,,,supported
+skin,YOUNG,OLD,independent,False,T cells,100,3,2,1,True,D005,,fragile
+skin,YOUNG,OLD,independent,False,Vascular EC,100,5,2,3,True,,,supported
+mouse,young,old,independent,True,AC,1,6,4,2,True,,0.0,supported
+mouse,young,old,independent,True,CPC,1,6,4,2,True,,0.0,supported
+mouse,young,old,independent,True,EC,1,6,4,2,True,,0.0,supported
+mouse,young,old,independent,True,EPC,1,6,4,2,True,,0.0,supported
+mouse,young,old,independent,True,Hb_EC,1,6,4,2,True,,0.0,supported
+mouse,young,old,independent,True,MAC,1,6,4,2,True,,0.0,supported
+mouse,young,old,independent,True,MG,1,6,4,2,True,,0.0,supported
+mouse,young,old,independent,True,MNC,1,6,4,2,True,,0.0,supported
+mouse,young,old,independent,True,NRP,1,6,4,2,True,,0.0,supported
+mouse,young,old,independent,True,OLG,1,6,4,2,True,,0.0,supported
+mouse,young,old,independent,True,OPC,1,6,4,2,True,,0.0,supported
+mouse,young,old,independent,True,PC,1,6,4,2,True,,0.0,supported
+mouse,young,old,independent,True,SMC,1,6,4,2,True,,0.0,supported
+mouse,young,old,independent,True,TNC,1,5,4,1,True,,0.4082482905,supported
+mouse,young,old,independent,True,imNeur,1,6,4,2,True,,0.0,supported
+mouse,young,old,independent,True,mNeur,1,6,4,2,True,,0.0,supported
+mouse,young,old,independent,True,AC,5,6,4,2,True,,0.0,supported
+mouse,young,old,independent,True,CPC,5,6,4,2,True,,0.0,supported
+mouse,young,old,independent,True,EC,5,6,4,2,True,,0.0,supported
+mouse,young,old,independent,True,EPC,5,5,4,1,True,,0.4082482905,supported
+mouse,young,old,independent,True,Hb_EC,5,5,4,1,True,,0.4082482905,supported
+mouse,young,old,independent,True,MAC,5,6,4,2,True,,0.0,supported
+mouse,young,old,independent,True,MG,5,6,4,2,True,,0.0,supported
+mouse,young,old,independent,True,MNC,5,5,4,1,True,,0.4082482905,supported
+mouse,young,old,independent,True,NRP,5,5,4,1,True,,0.4082482905,supported
+mouse,young,old,independent,True,OLG,5,5,4,1,True,,0.4082482905,supported
+mouse,young,old,independent,True,OPC,5,6,4,2,True,,0.0,supported
+mouse,young,old,independent,True,PC,5,6,4,2,True,,0.0,supported
+mouse,young,old,independent,True,SMC,5,6,4,2,True,,0.0,supported
+mouse,young,old,independent,True,TNC,5,5,4,1,True,,0.4082482905,supported
+mouse,young,old,independent,True,imNeur,5,6,4,2,True,,0.0,supported
+mouse,young,old,independent,True,mNeur,5,5,4,1,True,,0.4082482905,supported
+mouse,young,old,independent,True,AC,10,6,4,2,True,,0.0,supported
+mouse,young,old,independent,True,CPC,10,6,4,2,True,,0.0,supported
+mouse,young,old,independent,True,EC,10,6,4,2,True,,0.0,supported
+mouse,young,old,independent,True,EPC,10,5,4,1,True,,0.4082482905,supported
+mouse,young,old,independent,True,Hb_EC,10,3,3,0,True,D004 D006,0.5,saturated
+mouse,young,old,independent,True,MAC,10,6,4,2,True,,0.0,supported
+mouse,young,old,independent,True,MG,10,6,4,2,True,,0.0,supported
+mouse,young,old,independent,True,MNC,10,5,4,1,True,,0.4082482905,supported
+mouse,young,old,independent,True,NRP,10,5,4,1,True,,0.4082482905,supported
+mouse,young,old,independent,True,OLG,10,4,3,1,True,,0.0,supported
+mouse,young,old,independent,True,OPC,10,6,4,2,True,,0.0,supported
+mouse,young,old,independent,True,PC,10,6,4,2,True,,0.0,supported
+mouse,young,old,independent,True,SMC,10,6,4,2,True,,0.0,supported
+mouse,young,old,independent,True,TNC,10,5,4,1,True,,0.4082482905,supported
+mouse,young,old,independent,True,imNeur,10,5,4,1,True,,0.4082482905,supported
+mouse,young,old,independent,True,mNeur,10,5,4,1,True,,0.4082482905,supported
+mouse,young,old,independent,True,AC,20,6,4,2,True,,0.0,supported
+mouse,young,old,independent,True,CPC,20,6,4,2,True,,0.0,supported
+mouse,young,old,independent,True,EC,20,6,4,2,True,,0.0,supported
+mouse,young,old,independent,True,EPC,20,5,4,1,True,,0.4082482905,supported
+mouse,young,old,independent,True,Hb_EC,20,2,2,0,False,,1.0,confounded
+mouse,young,old,independent,True,MAC,20,5,4,1,True,,0.4082482905,supported
+mouse,young,old,independent,True,MG,20,6,4,2,True,,0.0,supported
+mouse,young,old,independent,True,MNC,20,4,3,1,True,,0.0,supported
+mouse,young,old,independent,True,NRP,20,3,3,0,False,,,missing
+mouse,young,old,independent,True,OLG,20,4,3,1,True,,0.0,supported
+mouse,young,old,independent,True,OPC,20,5,4,1,True,,0.4082482905,supported
+mouse,young,old,independent,True,PC,20,6,4,2,True,,0.0,supported
+mouse,young,old,independent,True,SMC,20,6,4,2,True,,0.0,supported
+mouse,young,old,independent,True,TNC,20,4,3,1,True,,0.0,supported
+mouse,young,old,independent,True,imNeur,20,5,4,1,True,,0.4082482905,supported
+mouse,young,old,independent,True,mNeur,20,4,3,1,True,,0.0,supported
+mouse,young,old,independent,True,AC,50,6,4,2,True,,0.0,supported
+mouse,young,old,independent,True,CPC,50,6,4,2,True,,0.0,supported
+mouse,young,old,independent,True,EC,50,6,4,2,True,,0.0,supported
+mouse,young,old,independent,True,EPC,50,3,3,0,True,D007 D009,0.5,saturated
+mouse,young,old,independent,True,Hb_EC,50,2,2,0,False,,1.0,confounded
+mouse,young,old,independent,True,MAC,50,5,4,1,True,,0.4082482905,supported
+mouse,young,old,independent,True,MG,50,6,4,2,True,,0.0,supported
+mouse,young,old,independent,True,MNC,50,1,1,0,False,,,missing
+mouse,young,old,independent,True,NRP,50,2,2,0,False,,,missing
+mouse,young,old,independent,True,OLG,50,2,2,0,False,,,missing
+mouse,young,old,independent,True,OPC,50,5,4,1,True,,0.4082482905,supported
+mouse,young,old,independent,True,PC,50,5,4,1,True,,0.4082482905,supported
+mouse,young,old,independent,True,SMC,50,5,4,1,True,,0.4082482905,supported
+mouse,young,old,independent,True,TNC,50,2,2,0,False,,,missing
+mouse,young,old,independent,True,imNeur,50,3,3,0,True,D007 D009,0.5,saturated
+mouse,young,old,independent,True,mNeur,50,2,2,0,False,,,missing
+mouse,young,old,independent,True,AC,100,6,4,2,True,,0.0,supported
+mouse,young,old,independent,True,CPC,100,5,4,1,True,,0.4082482905,supported
+mouse,young,old,independent,True,EC,100,6,4,2,True,,0.0,supported
+mouse,young,old,independent,True,EPC,100,2,2,0,False,,,missing
+mouse,young,old,independent,True,Hb_EC,100,0,0,0,False,,,missing
+mouse,young,old,independent,True,MAC,100,3,3,0,False,,,missing
+mouse,young,old,independent,True,MG,100,6,4,2,True,,0.0,supported
+mouse,young,old,independent,True,MNC,100,0,0,0,False,,,missing
+mouse,young,old,independent,True,NRP,100,1,1,0,False,,,missing
+mouse,young,old,independent,True,OLG,100,0,0,0,False,,,missing
+mouse,young,old,independent,True,OPC,100,5,4,1,True,,0.4082482905,supported
+mouse,young,old,independent,True,PC,100,2,2,0,False,,,missing
+mouse,young,old,independent,True,SMC,100,4,4,0,True,D004 D006,0.5773502692,saturated
+mouse,young,old,independent,True,TNC,100,0,0,0,False,,,missing
+mouse,young,old,independent,True,imNeur,100,2,2,0,False,,,missing
+mouse,young,old,independent,True,mNeur,100,1,1,0,False,,,missing
+mouse,young,oldex,independent,True,AC,1,6,4,2,True,,0.0,supported
+mouse,young,oldex,independent,True,CPC,1,6,4,2,True,,0.0,supported
+mouse,young,oldex,independent,True,EC,1,6,4,2,True,,0.0,supported
+mouse,young,oldex,independent,True,EPC,1,6,4,2,True,,0.0,supported
+mouse,young,oldex,independent,True,Hb_EC,1,6,4,2,True,,0.0,supported
+mouse,young,oldex,independent,True,MAC,1,6,4,2,True,,0.0,supported
+mouse,young,oldex,independent,True,MG,1,6,4,2,True,,0.0,supported
+mouse,young,oldex,independent,True,MNC,1,6,4,2,True,,0.0,supported
+mouse,young,oldex,independent,True,NRP,1,6,4,2,True,,0.0,supported
+mouse,young,oldex,independent,True,OLG,1,6,4,2,True,,0.0,supported
+mouse,young,oldex,independent,True,OPC,1,6,4,2,True,,0.0,supported
+mouse,young,oldex,independent,True,PC,1,6,4,2,True,,0.0,supported
+mouse,young,oldex,independent,True,SMC,1,6,4,2,True,,0.0,supported
+mouse,young,oldex,independent,True,TNC,1,6,4,2,True,,0.0,supported
+mouse,young,oldex,independent,True,imNeur,1,6,4,2,True,,0.0,supported
+mouse,young,oldex,independent,True,mNeur,1,6,4,2,True,,0.0,supported
+mouse,young,oldex,independent,True,AC,5,6,4,2,True,,0.0,supported
+mouse,young,oldex,independent,True,CPC,5,6,4,2,True,,0.0,supported
+mouse,young,oldex,independent,True,EC,5,6,4,2,True,,0.0,supported
+mouse,young,oldex,independent,True,EPC,5,6,4,2,True,,0.0,supported
+mouse,young,oldex,independent,True,Hb_EC,5,6,4,2,True,,0.0,supported
+mouse,young,oldex,independent,True,MAC,5,6,4,2,True,,0.0,supported
+mouse,young,oldex,independent,True,MG,5,6,4,2,True,,0.0,supported
+mouse,young,oldex,independent,True,MNC,5,6,4,2,True,,0.0,supported
+mouse,young,oldex,independent,True,NRP,5,6,4,2,True,,0.0,supported
+mouse,young,oldex,independent,True,OLG,5,6,4,2,True,,0.0,supported
+mouse,young,oldex,independent,True,OPC,5,6,4,2,True,,0.0,supported
+mouse,young,oldex,independent,True,PC,5,6,4,2,True,,0.0,supported
+mouse,young,oldex,independent,True,SMC,5,6,4,2,True,,0.0,supported
+mouse,young,oldex,independent,True,TNC,5,6,4,2,True,,0.0,supported
+mouse,young,oldex,independent,True,imNeur,5,6,4,2,True,,0.0,supported
+mouse,young,oldex,independent,True,mNeur,5,6,4,2,True,,0.0,supported
+mouse,young,oldex,independent,True,AC,10,6,4,2,True,,0.0,supported
+mouse,young,oldex,independent,True,CPC,10,6,4,2,True,,0.0,supported
+mouse,young,oldex,independent,True,EC,10,6,4,2,True,,0.0,supported
+mouse,young,oldex,independent,True,EPC,10,6,4,2,True,,0.0,supported
+mouse,young,oldex,independent,True,Hb_EC,10,5,4,1,True,,0.4082482905,supported
+mouse,young,oldex,independent,True,MAC,10,6,4,2,True,,0.0,supported
+mouse,young,oldex,independent,True,MG,10,6,4,2,True,,0.0,supported
+mouse,young,oldex,independent,True,MNC,10,6,4,2,True,,0.0,supported
+mouse,young,oldex,independent,True,NRP,10,6,4,2,True,,0.0,supported
+mouse,young,oldex,independent,True,OLG,10,5,4,1,True,,0.4082482905,supported
+mouse,young,oldex,independent,True,OPC,10,6,4,2,True,,0.0,supported
+mouse,young,oldex,independent,True,PC,10,6,4,2,True,,0.0,supported
+mouse,young,oldex,independent,True,SMC,10,6,4,2,True,,0.0,supported
+mouse,young,oldex,independent,True,TNC,10,6,4,2,True,,0.0,supported
+mouse,young,oldex,independent,True,imNeur,10,6,4,2,True,,0.0,supported
+mouse,young,oldex,independent,True,mNeur,10,6,4,2,True,,0.0,supported
+mouse,young,oldex,independent,True,AC,20,6,4,2,True,,0.0,supported
+mouse,young,oldex,independent,True,CPC,20,6,4,2,True,,0.0,supported
+mouse,young,oldex,independent,True,EC,20,6,4,2,True,,0.0,supported
+mouse,young,oldex,independent,True,EPC,20,6,4,2,True,,0.0,supported
+mouse,young,oldex,independent,True,Hb_EC,20,3,3,0,False,,1.0,confounded
+mouse,young,oldex,independent,True,MAC,20,6,4,2,True,,0.0,supported
+mouse,young,oldex,independent,True,MG,20,6,4,2,True,,0.0,supported
+mouse,young,oldex,independent,True,MNC,20,5,4,1,True,,0.4082482905,supported
+mouse,young,oldex,independent,True,NRP,20,5,4,1,True,,0.4082482905,supported
+mouse,young,oldex,independent,True,OLG,20,4,3,1,True,,0.0,supported
+mouse,young,oldex,independent,True,OPC,20,6,4,2,True,,0.0,supported
+mouse,young,oldex,independent,True,PC,20,6,4,2,True,,0.0,supported
+mouse,young,oldex,independent,True,SMC,20,6,4,2,True,,0.0,supported
+mouse,young,oldex,independent,True,TNC,20,5,4,1,True,,0.4082482905,supported
+mouse,young,oldex,independent,True,imNeur,20,6,4,2,True,,0.0,supported
+mouse,young,oldex,independent,True,mNeur,20,4,3,1,True,,0.0,supported
+mouse,young,oldex,independent,True,AC,50,6,4,2,True,,0.0,supported
+mouse,young,oldex,independent,True,CPC,50,6,4,2,True,,0.0,supported
+mouse,young,oldex,independent,True,EC,50,6,4,2,True,,0.0,supported
+mouse,young,oldex,independent,True,EPC,50,4,3,1,True,,0.0,supported
+mouse,young,oldex,independent,True,Hb_EC,50,1,1,0,False,,,missing
+mouse,young,oldex,independent,True,MAC,50,6,4,2,True,,0.0,supported
+mouse,young,oldex,independent,True,MG,50,6,4,2,True,,0.0,supported
+mouse,young,oldex,independent,True,MNC,50,2,2,0,True,D008 D009,,saturated
+mouse,young,oldex,independent,True,NRP,50,3,3,0,True,D008 D009,0.5,saturated
+mouse,young,oldex,independent,True,OLG,50,3,3,0,True,D008 D009,0.5,saturated
+mouse,young,oldex,independent,True,OPC,50,6,4,2,True,,0.0,supported
+mouse,young,oldex,independent,True,PC,50,6,4,2,True,,0.0,supported
+mouse,young,oldex,independent,True,SMC,50,6,4,2,True,,0.0,supported
+mouse,young,oldex,independent,True,TNC,50,3,3,0,True,D008 D009,0.5,saturated
+mouse,young,oldex,independent,True,imNeur,50,3,3,0,True,D008 D009,0.5,saturated
+mouse,young,oldex,independent,True,mNeur,50,3,3,0,True,D008 D009,0.5,saturated
+mouse,young,oldex,independent,True,AC,100,6,4,2,True,,0.0,supported
+mouse,young,oldex,independent,True,CPC,100,6,4,2,True,,0.0,supported
+mouse,young,oldex,independent,True,EC,100,6,4,2,True,,0.0,supported
+mouse,young,oldex,independent,True,EPC,100,3,3,0,True,D008 D009,0.5,saturated
+mouse,young,oldex,independent,True,Hb_EC,100,0,0,0,False,,,missing
+mouse,young,oldex,independent,True,MAC,100,4,4,0,True,D008 D009,0.5773502692,saturated
+mouse,young,oldex,independent,True,MG,100,6,4,2,True,,0.0,supported
+mouse,young,oldex,independent,True,MNC,100,1,1,0,False,,,missing
+mouse,young,oldex,independent,True,NRP,100,1,1,0,False,,,missing
+mouse,young,oldex,independent,True,OLG,100,0,0,0,False,,,missing
+mouse,young,oldex,independent,True,OPC,100,6,4,2,True,,0.0,supported
+mouse,young,oldex,independent,True,PC,100,4,3,1,True,,0.0,supported
+mouse,young,oldex,independent,True,SMC,100,6,4,2,True,,0.0,supported
+mouse,young,oldex,independent,True,TNC,100,0,0,0,False,,,missing
+mouse,young,oldex,independent,True,imNeur,100,3,3,0,True,D008 D009,0.5,saturated
+mouse,young,oldex,independent,True,mNeur,100,1,1,0,False,,,missing
+mouse,old,oldex,independent,True,AC,1,6,4,2,True,,0.0,supported
+mouse,old,oldex,independent,True,CPC,1,6,4,2,True,,0.0,supported
+mouse,old,oldex,independent,True,EC,1,6,4,2,True,,0.0,supported
+mouse,old,oldex,independent,True,EPC,1,6,4,2,True,,0.0,supported
+mouse,old,oldex,independent,True,Hb_EC,1,6,4,2,True,,0.0,supported
+mouse,old,oldex,independent,True,MAC,1,6,4,2,True,,0.0,supported
+mouse,old,oldex,independent,True,MG,1,6,4,2,True,,0.0,supported
+mouse,old,oldex,independent,True,MNC,1,6,4,2,True,,0.0,supported
+mouse,old,oldex,independent,True,NRP,1,6,4,2,True,,0.0,supported
+mouse,old,oldex,independent,True,OLG,1,6,4,2,True,,0.0,supported
+mouse,old,oldex,independent,True,OPC,1,6,4,2,True,,0.0,supported
+mouse,old,oldex,independent,True,PC,1,6,4,2,True,,0.0,supported
+mouse,old,oldex,independent,True,SMC,1,6,4,2,True,,0.0,supported
+mouse,old,oldex,independent,True,TNC,1,5,4,1,True,,0.4082482905,supported
+mouse,old,oldex,independent,True,imNeur,1,6,4,2,True,,0.0,supported
+mouse,old,oldex,independent,True,mNeur,1,6,4,2,True,,0.0,supported
+mouse,old,oldex,independent,True,AC,5,6,4,2,True,,0.0,supported
+mouse,old,oldex,independent,True,CPC,5,6,4,2,True,,0.0,supported
+mouse,old,oldex,independent,True,EC,5,6,4,2,True,,0.0,supported
+mouse,old,oldex,independent,True,EPC,5,5,4,1,True,,0.4082482905,supported
+mouse,old,oldex,independent,True,Hb_EC,5,5,4,1,True,,0.4082482905,supported
+mouse,old,oldex,independent,True,MAC,5,6,4,2,True,,0.0,supported
+mouse,old,oldex,independent,True,MG,5,6,4,2,True,,0.0,supported
+mouse,old,oldex,independent,True,MNC,5,5,4,1,True,,0.4082482905,supported
+mouse,old,oldex,independent,True,NRP,5,5,4,1,True,,0.4082482905,supported
+mouse,old,oldex,independent,True,OLG,5,5,4,1,True,,0.4082482905,supported
+mouse,old,oldex,independent,True,OPC,5,6,4,2,True,,0.0,supported
+mouse,old,oldex,independent,True,PC,5,6,4,2,True,,0.0,supported
+mouse,old,oldex,independent,True,SMC,5,6,4,2,True,,0.0,supported
+mouse,old,oldex,independent,True,TNC,5,5,4,1,True,,0.4082482905,supported
+mouse,old,oldex,independent,True,imNeur,5,6,4,2,True,,0.0,supported
+mouse,old,oldex,independent,True,mNeur,5,5,4,1,True,,0.4082482905,supported
+mouse,old,oldex,independent,True,AC,10,6,4,2,True,,0.0,supported
+mouse,old,oldex,independent,True,CPC,10,6,4,2,True,,0.0,supported
+mouse,old,oldex,independent,True,EC,10,6,4,2,True,,0.0,supported
+mouse,old,oldex,independent,True,EPC,10,5,4,1,True,,0.4082482905,supported
+mouse,old,oldex,independent,True,Hb_EC,10,4,4,0,True,D004 D005,0.5773502692,saturated
+mouse,old,oldex,independent,True,MAC,10,6,4,2,True,,0.0,supported
+mouse,old,oldex,independent,True,MG,10,6,4,2,True,,0.0,supported
+mouse,old,oldex,independent,True,MNC,10,5,4,1,True,,0.4082482905,supported
+mouse,old,oldex,independent,True,NRP,10,5,4,1,True,,0.4082482905,supported
+mouse,old,oldex,independent,True,OLG,10,5,4,1,True,,0.4082482905,supported
+mouse,old,oldex,independent,True,OPC,10,6,4,2,True,,0.0,supported
+mouse,old,oldex,independent,True,PC,10,6,4,2,True,,0.0,supported
+mouse,old,oldex,independent,True,SMC,10,6,4,2,True,,0.0,supported
+mouse,old,oldex,independent,True,TNC,10,5,4,1,True,,0.4082482905,supported
+mouse,old,oldex,independent,True,imNeur,10,5,4,1,True,,0.4082482905,supported
+mouse,old,oldex,independent,True,mNeur,10,5,4,1,True,,0.4082482905,supported
+mouse,old,oldex,independent,True,AC,20,6,4,2,True,,0.0,supported
+mouse,old,oldex,independent,True,CPC,20,6,4,2,True,,0.0,supported
+mouse,old,oldex,independent,True,EC,20,6,4,2,True,,0.0,supported
+mouse,old,oldex,independent,True,EPC,20,5,4,1,True,,0.4082482905,supported
+mouse,old,oldex,independent,True,Hb_EC,20,3,3,0,True,D004 D005,0.5,saturated
+mouse,old,oldex,independent,True,MAC,20,5,4,1,True,,0.4082482905,supported
+mouse,old,oldex,independent,True,MG,20,6,4,2,True,,0.0,supported
+mouse,old,oldex,independent,True,MNC,20,5,4,1,True,,0.4082482905,supported
+mouse,old,oldex,independent,True,NRP,20,2,2,0,False,,,missing
+mouse,old,oldex,independent,True,OLG,20,4,3,1,True,,0.0,supported
+mouse,old,oldex,independent,True,OPC,20,5,4,1,True,,0.4082482905,supported
+mouse,old,oldex,independent,True,PC,20,6,4,2,True,,0.0,supported
+mouse,old,oldex,independent,True,SMC,20,6,4,2,True,,0.0,supported
+mouse,old,oldex,independent,True,TNC,20,5,4,1,True,,0.4082482905,supported
+mouse,old,oldex,independent,True,imNeur,20,5,4,1,True,,0.4082482905,supported
+mouse,old,oldex,independent,True,mNeur,20,4,3,1,True,,0.0,supported
+mouse,old,oldex,independent,True,AC,50,6,4,2,True,,0.0,supported
+mouse,old,oldex,independent,True,CPC,50,6,4,2,True,,0.0,supported
+mouse,old,oldex,independent,True,EC,50,6,4,2,True,,0.0,supported
+mouse,old,oldex,independent,True,EPC,50,3,3,0,True,D007 D008,0.5,saturated
+mouse,old,oldex,independent,True,Hb_EC,50,1,1,0,False,,,missing
+mouse,old,oldex,independent,True,MAC,50,5,4,1,True,,0.4082482905,supported
+mouse,old,oldex,independent,True,MG,50,6,4,2,True,,0.0,supported
+mouse,old,oldex,independent,True,MNC,50,1,1,0,False,,,missing
+mouse,old,oldex,independent,True,NRP,50,1,1,0,False,,,missing
+mouse,old,oldex,independent,True,OLG,50,1,1,0,False,,,missing
+mouse,old,oldex,independent,True,OPC,50,5,4,1,True,,0.4082482905,supported
+mouse,old,oldex,independent,True,PC,50,5,4,1,True,,0.4082482905,supported
+mouse,old,oldex,independent,True,SMC,50,5,4,1,True,,0.4082482905,supported
+mouse,old,oldex,independent,True,TNC,50,1,1,0,False,,,missing
+mouse,old,oldex,independent,True,imNeur,50,2,2,0,True,D007 D008,,saturated
+mouse,old,oldex,independent,True,mNeur,50,1,1,0,False,,,missing
+mouse,old,oldex,independent,True,AC,100,6,4,2,True,,0.0,supported
+mouse,old,oldex,independent,True,CPC,100,5,4,1,True,,0.4082482905,supported
+mouse,old,oldex,independent,True,EC,100,6,4,2,True,,0.0,supported
+mouse,old,oldex,independent,True,EPC,100,1,1,0,False,,,missing
+mouse,old,oldex,independent,True,Hb_EC,100,0,0,0,False,,,missing
+mouse,old,oldex,independent,True,MAC,100,1,1,0,False,,,missing
+mouse,old,oldex,independent,True,MG,100,6,4,2,True,,0.0,supported
+mouse,old,oldex,independent,True,MNC,100,1,1,0,False,,,missing
+mouse,old,oldex,independent,True,NRP,100,0,0,0,False,,,missing
+mouse,old,oldex,independent,True,OLG,100,0,0,0,False,,,missing
+mouse,old,oldex,independent,True,OPC,100,5,4,1,True,,0.4082482905,supported
+mouse,old,oldex,independent,True,PC,100,2,2,0,False,,,missing
+mouse,old,oldex,independent,True,SMC,100,4,4,0,True,D004 D005,0.5773502692,saturated
+mouse,old,oldex,independent,True,TNC,100,0,0,0,False,,,missing
+mouse,old,oldex,independent,True,imNeur,100,1,1,0,False,,,missing
+mouse,old,oldex,independent,True,mNeur,100,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Ast DCLK1,1,80,41,39,True,,,supported
+cortex,PFC,HC,paired,False,Ast DPP10,1,94,48,46,True,,,supported
+cortex,PFC,HC,paired,False,Ast GRM3,1,96,49,47,True,,,supported
+cortex,PFC,HC,paired,False,Ast LUZP2,1,52,27,25,True,,,supported
+cortex,PFC,HC,paired,False,CA1 pyramidal cells,1,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,"CA2, CA3 pyramidal cells",1,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,CAMs,1,92,47,45,True,,,supported
+cortex,PFC,HC,paired,False,CPEC,1,2,2,0,True,D011,,saturated
+cortex,PFC,HC,paired,False,DG granule cells,1,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,End,1,92,47,45,True,,,supported
+cortex,PFC,HC,paired,False,Epd,1,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc AGBL1 GPC5,1,2,2,0,True,D033,,saturated
+cortex,PFC,HC,paired,False,Exc COBLL1 UST,1,4,3,1,True,,,supported
+cortex,PFC,HC,paired,False,Exc COL25A1 SEMA3D,1,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc DLC1 SNTG2,1,10,6,4,True,,,supported
+cortex,PFC,HC,paired,False,Exc GRIK1 CTXND1 (Subiculum),1,2,2,0,True,D024,,saturated
+cortex,PFC,HC,paired,False,Exc L2-3 CBLN2 LINC02306,1,74,38,36,True,,,supported
+cortex,PFC,HC,paired,False,Exc L3-4 RORB CUX2,1,64,33,31,True,,,supported
+cortex,PFC,HC,paired,False,Exc L3-5 RORB PLCH1,1,40,21,19,True,,,supported
+cortex,PFC,HC,paired,False,Exc L4-5 RORB GABRG1,1,66,34,32,True,,,supported
+cortex,PFC,HC,paired,False,Exc L4-5 RORB IL1RAPL2,1,74,38,36,True,,,supported
+cortex,PFC,HC,paired,False,Exc L5 ET,1,50,26,24,True,,,supported
+cortex,PFC,HC,paired,False,Exc L5-6 RORB LINC02196,1,48,25,23,True,,,supported
+cortex,PFC,HC,paired,False,Exc L5/6 IT Car3,1,58,30,28,True,,,supported
+cortex,PFC,HC,paired,False,Exc L5/6 NP,1,54,28,26,True,,,supported
+cortex,PFC,HC,paired,False,Exc L6 CT,1,70,36,34,True,,,supported
+cortex,PFC,HC,paired,False,Exc L6 THEMIS NFIA,1,68,35,33,True,,,supported
+cortex,PFC,HC,paired,False,Exc L6b,1,88,45,43,True,,,supported
+cortex,PFC,HC,paired,False,Exc NRGN,1,94,48,46,True,,,supported
+cortex,PFC,HC,paired,False,Exc NXPH1 RNF220,1,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc RELN COL5A2,1,2,2,0,True,D005,,saturated
+cortex,PFC,HC,paired,False,Exc RELN GPC5,1,2,2,0,True,D021,,saturated
+cortex,PFC,HC,paired,False,Exc SOX11 NCKAP5,1,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc SV2C LINC02137,1,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc TOX3 INO80D,1,2,2,0,True,D008,,saturated
+cortex,PFC,HC,paired,False,Exc TOX3 POSTN,1,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc TOX3 TTC6,1,18,10,8,True,,,supported
+cortex,PFC,HC,paired,False,Exc TRPC6 ANO2,1,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc VAT1L ERBB4,1,2,2,0,True,D033,,saturated
+cortex,PFC,HC,paired,False,Exc ZNF385D COL24A1,1,2,2,0,True,D019,,saturated
+cortex,PFC,HC,paired,False,Fib,1,92,47,45,True,,,supported
+cortex,PFC,HC,paired,False,Inh ALCAM TRPM3,1,92,47,45,True,,,supported
+cortex,PFC,HC,paired,False,Inh CUX2 MSR1,1,78,40,38,True,,,supported
+cortex,PFC,HC,paired,False,Inh ENOX2 SPHKAP,1,84,43,41,True,,,supported
+cortex,PFC,HC,paired,False,Inh FBN2 EPB41L4A,1,92,47,45,True,,,supported
+cortex,PFC,HC,paired,False,Inh GPC5 RIT2,1,92,47,45,True,,,supported
+cortex,PFC,HC,paired,False,Inh L1-6 LAMP5 CA13,1,96,49,47,True,,,supported
+cortex,PFC,HC,paired,False,Inh L3-5 SST MAFB,1,80,41,39,True,,,supported
+cortex,PFC,HC,paired,False,Inh L6 SST NPY,1,84,43,41,True,,,supported
+cortex,PFC,HC,paired,False,Inh LAMP5 NRG1 (Rosehip),1,96,49,47,True,,,supported
+cortex,PFC,HC,paired,False,Inh LAMP5 RELN,1,88,45,43,True,,,supported
+cortex,PFC,HC,paired,False,Inh MEIS2 FOXP2,1,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Inh PAX6 RELN,1,92,47,45,True,,,supported
+cortex,PFC,HC,paired,False,Inh PTPRK FAM19A1,1,88,45,43,True,,,supported
+cortex,PFC,HC,paired,False,Inh PVALB CA8 (Chandelier),1,92,47,45,True,,,supported
+cortex,PFC,HC,paired,False,Inh PVALB HTR4,1,84,43,41,True,,,supported
+cortex,PFC,HC,paired,False,Inh PVALB SULF1,1,86,44,42,True,,,supported
+cortex,PFC,HC,paired,False,Inh RYR3 TSHZ2,1,94,48,46,True,,,supported
+cortex,PFC,HC,paired,False,Inh SGCD PDE3A,1,94,48,46,True,,,supported
+cortex,PFC,HC,paired,False,Inh SORCS1 TTN,1,92,47,45,True,,,supported
+cortex,PFC,HC,paired,False,Inh VIP ABI3BP,1,94,48,46,True,,,supported
+cortex,PFC,HC,paired,False,Inh VIP CLSTN2,1,96,49,47,True,,,supported
+cortex,PFC,HC,paired,False,Inh VIP THSD7B,1,92,47,45,True,,,supported
+cortex,PFC,HC,paired,False,Inh VIP TSHZ2,1,96,49,47,True,,,supported
+cortex,PFC,HC,paired,False,Mic DUSP1,1,74,38,36,True,,,supported
+cortex,PFC,HC,paired,False,Mic MKI67,1,22,12,10,True,,,supported
+cortex,PFC,HC,paired,False,Mic P2RY12,1,96,49,47,True,,,supported
+cortex,PFC,HC,paired,False,Mic TPT1,1,92,47,45,True,,,supported
+cortex,PFC,HC,paired,False,OPC CEP112,1,48,25,23,True,,,supported
+cortex,PFC,HC,paired,False,OPC DOCK5,1,96,49,47,True,,,supported
+cortex,PFC,HC,paired,False,OPC GPC5,1,92,47,45,True,,,supported
+cortex,PFC,HC,paired,False,Oli OPALIN,1,96,49,47,True,,,supported
+cortex,PFC,HC,paired,False,Oli RASGRF1,1,88,45,43,True,,,supported
+cortex,PFC,HC,paired,False,Per,1,90,46,44,True,,,supported
+cortex,PFC,HC,paired,False,SMC,1,54,28,26,True,,,supported
+cortex,PFC,HC,paired,False,T cells,1,92,47,45,True,,,supported
+cortex,PFC,HC,paired,False,Ast DCLK1,5,34,18,16,True,,,supported
+cortex,PFC,HC,paired,False,Ast DPP10,5,92,47,45,True,,,supported
+cortex,PFC,HC,paired,False,Ast GRM3,5,96,49,47,True,,,supported
+cortex,PFC,HC,paired,False,Ast LUZP2,5,10,6,4,True,,,supported
+cortex,PFC,HC,paired,False,CA1 pyramidal cells,5,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,"CA2, CA3 pyramidal cells",5,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,CAMs,5,58,30,28,True,,,supported
+cortex,PFC,HC,paired,False,CPEC,5,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,DG granule cells,5,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,End,5,78,40,38,True,,,supported
+cortex,PFC,HC,paired,False,Epd,5,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc AGBL1 GPC5,5,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc COBLL1 UST,5,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc COL25A1 SEMA3D,5,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc DLC1 SNTG2,5,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc GRIK1 CTXND1 (Subiculum),5,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc L2-3 CBLN2 LINC02306,5,44,23,21,True,,,supported
+cortex,PFC,HC,paired,False,Exc L3-4 RORB CUX2,5,32,17,15,True,,,supported
+cortex,PFC,HC,paired,False,Exc L3-5 RORB PLCH1,5,22,12,10,True,,,supported
+cortex,PFC,HC,paired,False,Exc L4-5 RORB GABRG1,5,34,18,16,True,,,supported
+cortex,PFC,HC,paired,False,Exc L4-5 RORB IL1RAPL2,5,46,24,22,True,,,supported
+cortex,PFC,HC,paired,False,Exc L5 ET,5,12,7,5,True,,,supported
+cortex,PFC,HC,paired,False,Exc L5-6 RORB LINC02196,5,14,8,6,True,,,supported
+cortex,PFC,HC,paired,False,Exc L5/6 IT Car3,5,32,17,15,True,,,supported
+cortex,PFC,HC,paired,False,Exc L5/6 NP,5,18,10,8,True,,,supported
+cortex,PFC,HC,paired,False,Exc L6 CT,5,48,25,23,True,,,supported
+cortex,PFC,HC,paired,False,Exc L6 THEMIS NFIA,5,46,24,22,True,,,supported
+cortex,PFC,HC,paired,False,Exc L6b,5,58,30,28,True,,,supported
+cortex,PFC,HC,paired,False,Exc NRGN,5,82,42,40,True,,,supported
+cortex,PFC,HC,paired,False,Exc NXPH1 RNF220,5,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc RELN COL5A2,5,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc RELN GPC5,5,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc SOX11 NCKAP5,5,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc SV2C LINC02137,5,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc TOX3 INO80D,5,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc TOX3 POSTN,5,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc TOX3 TTC6,5,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc TRPC6 ANO2,5,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc VAT1L ERBB4,5,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc ZNF385D COL24A1,5,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Fib,5,60,31,29,True,,,supported
+cortex,PFC,HC,paired,False,Inh ALCAM TRPM3,5,80,41,39,True,,,supported
+cortex,PFC,HC,paired,False,Inh CUX2 MSR1,5,54,28,26,True,,,supported
+cortex,PFC,HC,paired,False,Inh ENOX2 SPHKAP,5,22,12,10,True,,,supported
+cortex,PFC,HC,paired,False,Inh FBN2 EPB41L4A,5,60,31,29,True,,,supported
+cortex,PFC,HC,paired,False,Inh GPC5 RIT2,5,60,31,29,True,,,supported
+cortex,PFC,HC,paired,False,Inh L1-6 LAMP5 CA13,5,90,46,44,True,,,supported
+cortex,PFC,HC,paired,False,Inh L3-5 SST MAFB,5,38,20,18,True,,,supported
+cortex,PFC,HC,paired,False,Inh L6 SST NPY,5,14,8,6,True,,,supported
+cortex,PFC,HC,paired,False,Inh LAMP5 NRG1 (Rosehip),5,88,45,43,True,,,supported
+cortex,PFC,HC,paired,False,Inh LAMP5 RELN,5,70,36,34,True,,,supported
+cortex,PFC,HC,paired,False,Inh MEIS2 FOXP2,5,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Inh PAX6 RELN,5,48,25,23,True,,,supported
+cortex,PFC,HC,paired,False,Inh PTPRK FAM19A1,5,40,21,19,True,,,supported
+cortex,PFC,HC,paired,False,Inh PVALB CA8 (Chandelier),5,46,24,22,True,,,supported
+cortex,PFC,HC,paired,False,Inh PVALB HTR4,5,46,24,22,True,,,supported
+cortex,PFC,HC,paired,False,Inh PVALB SULF1,5,60,31,29,True,,,supported
+cortex,PFC,HC,paired,False,Inh RYR3 TSHZ2,5,80,41,39,True,,,supported
+cortex,PFC,HC,paired,False,Inh SGCD PDE3A,5,72,37,35,True,,,supported
+cortex,PFC,HC,paired,False,Inh SORCS1 TTN,5,64,33,31,True,,,supported
+cortex,PFC,HC,paired,False,Inh VIP ABI3BP,5,90,46,44,True,,,supported
+cortex,PFC,HC,paired,False,Inh VIP CLSTN2,5,74,38,36,True,,,supported
+cortex,PFC,HC,paired,False,Inh VIP THSD7B,5,76,39,37,True,,,supported
+cortex,PFC,HC,paired,False,Inh VIP TSHZ2,5,72,37,35,True,,,supported
+cortex,PFC,HC,paired,False,Mic DUSP1,5,38,20,18,True,,,supported
+cortex,PFC,HC,paired,False,Mic MKI67,5,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Mic P2RY12,5,94,48,46,True,,,supported
+cortex,PFC,HC,paired,False,Mic TPT1,5,54,28,26,True,,,supported
+cortex,PFC,HC,paired,False,OPC CEP112,5,8,5,3,True,,,supported
+cortex,PFC,HC,paired,False,OPC DOCK5,5,96,49,47,True,,,supported
+cortex,PFC,HC,paired,False,OPC GPC5,5,78,40,38,True,,,supported
+cortex,PFC,HC,paired,False,Oli OPALIN,5,96,49,47,True,,,supported
+cortex,PFC,HC,paired,False,Oli RASGRF1,5,60,31,29,True,,,supported
+cortex,PFC,HC,paired,False,Per,5,66,34,32,True,,,supported
+cortex,PFC,HC,paired,False,SMC,5,6,4,2,True,,,supported
+cortex,PFC,HC,paired,False,T cells,5,40,21,19,True,,,supported
+cortex,PFC,HC,paired,False,Ast DCLK1,10,12,7,5,True,,,supported
+cortex,PFC,HC,paired,False,Ast DPP10,10,88,45,43,True,,,supported
+cortex,PFC,HC,paired,False,Ast GRM3,10,94,48,46,True,,,supported
+cortex,PFC,HC,paired,False,Ast LUZP2,10,8,5,3,True,,,supported
+cortex,PFC,HC,paired,False,CA1 pyramidal cells,10,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,"CA2, CA3 pyramidal cells",10,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,CAMs,10,32,17,15,True,,,supported
+cortex,PFC,HC,paired,False,CPEC,10,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,DG granule cells,10,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,End,10,48,25,23,True,,,supported
+cortex,PFC,HC,paired,False,Epd,10,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc AGBL1 GPC5,10,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc COBLL1 UST,10,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc COL25A1 SEMA3D,10,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc DLC1 SNTG2,10,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc GRIK1 CTXND1 (Subiculum),10,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc L2-3 CBLN2 LINC02306,10,34,18,16,True,,,supported
+cortex,PFC,HC,paired,False,Exc L3-4 RORB CUX2,10,20,11,9,True,,,supported
+cortex,PFC,HC,paired,False,Exc L3-5 RORB PLCH1,10,18,10,8,True,,,supported
+cortex,PFC,HC,paired,False,Exc L4-5 RORB GABRG1,10,26,14,12,True,,,supported
+cortex,PFC,HC,paired,False,Exc L4-5 RORB IL1RAPL2,10,30,16,14,True,,,supported
+cortex,PFC,HC,paired,False,Exc L5 ET,10,2,2,0,True,D041,,saturated
+cortex,PFC,HC,paired,False,Exc L5-6 RORB LINC02196,10,10,6,4,True,,,supported
+cortex,PFC,HC,paired,False,Exc L5/6 IT Car3,10,22,12,10,True,,,supported
+cortex,PFC,HC,paired,False,Exc L5/6 NP,10,12,7,5,True,,,supported
+cortex,PFC,HC,paired,False,Exc L6 CT,10,32,17,15,True,,,supported
+cortex,PFC,HC,paired,False,Exc L6 THEMIS NFIA,10,36,19,17,True,,,supported
+cortex,PFC,HC,paired,False,Exc L6b,10,44,23,21,True,,,supported
+cortex,PFC,HC,paired,False,Exc NRGN,10,66,34,32,True,,,supported
+cortex,PFC,HC,paired,False,Exc NXPH1 RNF220,10,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc RELN COL5A2,10,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc RELN GPC5,10,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc SOX11 NCKAP5,10,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc SV2C LINC02137,10,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc TOX3 INO80D,10,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc TOX3 POSTN,10,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc TOX3 TTC6,10,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc TRPC6 ANO2,10,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc VAT1L ERBB4,10,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc ZNF385D COL24A1,10,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Fib,10,32,17,15,True,,,supported
+cortex,PFC,HC,paired,False,Inh ALCAM TRPM3,10,54,28,26,True,,,supported
+cortex,PFC,HC,paired,False,Inh CUX2 MSR1,10,20,11,9,True,,,supported
+cortex,PFC,HC,paired,False,Inh ENOX2 SPHKAP,10,8,5,3,True,,,supported
+cortex,PFC,HC,paired,False,Inh FBN2 EPB41L4A,10,42,22,20,True,,,supported
+cortex,PFC,HC,paired,False,Inh GPC5 RIT2,10,30,16,14,True,,,supported
+cortex,PFC,HC,paired,False,Inh L1-6 LAMP5 CA13,10,78,40,38,True,,,supported
+cortex,PFC,HC,paired,False,Inh L3-5 SST MAFB,10,20,11,9,True,,,supported
+cortex,PFC,HC,paired,False,Inh L6 SST NPY,10,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Inh LAMP5 NRG1 (Rosehip),10,80,41,39,True,,,supported
+cortex,PFC,HC,paired,False,Inh LAMP5 RELN,10,52,27,25,True,,,supported
+cortex,PFC,HC,paired,False,Inh MEIS2 FOXP2,10,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Inh PAX6 RELN,10,14,8,6,True,,,supported
+cortex,PFC,HC,paired,False,Inh PTPRK FAM19A1,10,18,10,8,True,,,supported
+cortex,PFC,HC,paired,False,Inh PVALB CA8 (Chandelier),10,22,12,10,True,,,supported
+cortex,PFC,HC,paired,False,Inh PVALB HTR4,10,20,11,9,True,,,supported
+cortex,PFC,HC,paired,False,Inh PVALB SULF1,10,42,22,20,True,,,supported
+cortex,PFC,HC,paired,False,Inh RYR3 TSHZ2,10,40,21,19,True,,,supported
+cortex,PFC,HC,paired,False,Inh SGCD PDE3A,10,36,19,17,True,,,supported
+cortex,PFC,HC,paired,False,Inh SORCS1 TTN,10,28,15,13,True,,,supported
+cortex,PFC,HC,paired,False,Inh VIP ABI3BP,10,84,43,41,True,,,supported
+cortex,PFC,HC,paired,False,Inh VIP CLSTN2,10,46,24,22,True,,,supported
+cortex,PFC,HC,paired,False,Inh VIP THSD7B,10,38,20,18,True,,,supported
+cortex,PFC,HC,paired,False,Inh VIP TSHZ2,10,50,26,24,True,,,supported
+cortex,PFC,HC,paired,False,Mic DUSP1,10,10,6,4,True,,,supported
+cortex,PFC,HC,paired,False,Mic MKI67,10,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Mic P2RY12,10,94,48,46,True,,,supported
+cortex,PFC,HC,paired,False,Mic TPT1,10,34,18,16,True,,,supported
+cortex,PFC,HC,paired,False,OPC CEP112,10,4,3,1,True,,,supported
+cortex,PFC,HC,paired,False,OPC DOCK5,10,96,49,47,True,,,supported
+cortex,PFC,HC,paired,False,OPC GPC5,10,60,31,29,True,,,supported
+cortex,PFC,HC,paired,False,Oli OPALIN,10,96,49,47,True,,,supported
+cortex,PFC,HC,paired,False,Oli RASGRF1,10,52,27,25,True,,,supported
+cortex,PFC,HC,paired,False,Per,10,32,17,15,True,,,supported
+cortex,PFC,HC,paired,False,SMC,10,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,T cells,10,12,7,5,True,,,supported
+cortex,PFC,HC,paired,False,Ast DCLK1,20,6,4,2,True,,,supported
+cortex,PFC,HC,paired,False,Ast DPP10,20,80,41,39,True,,,supported
+cortex,PFC,HC,paired,False,Ast GRM3,20,90,46,44,True,,,supported
+cortex,PFC,HC,paired,False,Ast LUZP2,20,6,4,2,True,,,supported
+cortex,PFC,HC,paired,False,CA1 pyramidal cells,20,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,"CA2, CA3 pyramidal cells",20,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,CAMs,20,4,3,1,True,,,supported
+cortex,PFC,HC,paired,False,CPEC,20,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,DG granule cells,20,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,End,20,10,6,4,True,,,supported
+cortex,PFC,HC,paired,False,Epd,20,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc AGBL1 GPC5,20,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc COBLL1 UST,20,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc COL25A1 SEMA3D,20,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc DLC1 SNTG2,20,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc GRIK1 CTXND1 (Subiculum),20,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc L2-3 CBLN2 LINC02306,20,24,13,11,True,,,supported
+cortex,PFC,HC,paired,False,Exc L3-4 RORB CUX2,20,14,8,6,True,,,supported
+cortex,PFC,HC,paired,False,Exc L3-5 RORB PLCH1,20,10,6,4,True,,,supported
+cortex,PFC,HC,paired,False,Exc L4-5 RORB GABRG1,20,12,7,5,True,,,supported
+cortex,PFC,HC,paired,False,Exc L4-5 RORB IL1RAPL2,20,22,12,10,True,,,supported
+cortex,PFC,HC,paired,False,Exc L5 ET,20,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc L5-6 RORB LINC02196,20,8,5,3,True,,,supported
+cortex,PFC,HC,paired,False,Exc L5/6 IT Car3,20,8,5,3,True,,,supported
+cortex,PFC,HC,paired,False,Exc L5/6 NP,20,8,5,3,True,,,supported
+cortex,PFC,HC,paired,False,Exc L6 CT,20,18,10,8,True,,,supported
+cortex,PFC,HC,paired,False,Exc L6 THEMIS NFIA,20,30,16,14,True,,,supported
+cortex,PFC,HC,paired,False,Exc L6b,20,24,13,11,True,,,supported
+cortex,PFC,HC,paired,False,Exc NRGN,20,50,26,24,True,,,supported
+cortex,PFC,HC,paired,False,Exc NXPH1 RNF220,20,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc RELN COL5A2,20,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc RELN GPC5,20,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc SOX11 NCKAP5,20,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc SV2C LINC02137,20,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc TOX3 INO80D,20,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc TOX3 POSTN,20,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc TOX3 TTC6,20,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc TRPC6 ANO2,20,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc VAT1L ERBB4,20,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc ZNF385D COL24A1,20,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Fib,20,8,5,3,True,,,supported
+cortex,PFC,HC,paired,False,Inh ALCAM TRPM3,20,12,7,5,True,,,supported
+cortex,PFC,HC,paired,False,Inh CUX2 MSR1,20,6,4,2,True,,,supported
+cortex,PFC,HC,paired,False,Inh ENOX2 SPHKAP,20,4,3,1,True,,,supported
+cortex,PFC,HC,paired,False,Inh FBN2 EPB41L4A,20,8,5,3,True,,,supported
+cortex,PFC,HC,paired,False,Inh GPC5 RIT2,20,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Inh L1-6 LAMP5 CA13,20,62,32,30,True,,,supported
+cortex,PFC,HC,paired,False,Inh L3-5 SST MAFB,20,4,3,1,True,,,supported
+cortex,PFC,HC,paired,False,Inh L6 SST NPY,20,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Inh LAMP5 NRG1 (Rosehip),20,54,28,26,True,,,supported
+cortex,PFC,HC,paired,False,Inh LAMP5 RELN,20,24,13,11,True,,,supported
+cortex,PFC,HC,paired,False,Inh MEIS2 FOXP2,20,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Inh PAX6 RELN,20,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Inh PTPRK FAM19A1,20,2,2,0,True,D030,,saturated
+cortex,PFC,HC,paired,False,Inh PVALB CA8 (Chandelier),20,12,7,5,True,,,supported
+cortex,PFC,HC,paired,False,Inh PVALB HTR4,20,8,5,3,True,,,supported
+cortex,PFC,HC,paired,False,Inh PVALB SULF1,20,24,13,11,True,,,supported
+cortex,PFC,HC,paired,False,Inh RYR3 TSHZ2,20,14,8,6,True,,,supported
+cortex,PFC,HC,paired,False,Inh SGCD PDE3A,20,6,4,2,True,,,supported
+cortex,PFC,HC,paired,False,Inh SORCS1 TTN,20,8,5,3,True,,,supported
+cortex,PFC,HC,paired,False,Inh VIP ABI3BP,20,60,31,29,True,,,supported
+cortex,PFC,HC,paired,False,Inh VIP CLSTN2,20,10,6,4,True,,,supported
+cortex,PFC,HC,paired,False,Inh VIP THSD7B,20,12,7,5,True,,,supported
+cortex,PFC,HC,paired,False,Inh VIP TSHZ2,20,20,11,9,True,,,supported
+cortex,PFC,HC,paired,False,Mic DUSP1,20,4,3,1,True,,,supported
+cortex,PFC,HC,paired,False,Mic MKI67,20,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Mic P2RY12,20,94,48,46,True,,,supported
+cortex,PFC,HC,paired,False,Mic TPT1,20,10,6,4,True,,,supported
+cortex,PFC,HC,paired,False,OPC CEP112,20,4,3,1,True,,,supported
+cortex,PFC,HC,paired,False,OPC DOCK5,20,94,48,46,True,,,supported
+cortex,PFC,HC,paired,False,OPC GPC5,20,32,17,15,True,,,supported
+cortex,PFC,HC,paired,False,Oli OPALIN,20,94,48,46,True,,,supported
+cortex,PFC,HC,paired,False,Oli RASGRF1,20,34,18,16,True,,,supported
+cortex,PFC,HC,paired,False,Per,20,2,2,0,True,D039,,saturated
+cortex,PFC,HC,paired,False,SMC,20,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,T cells,20,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Ast DCLK1,50,2,2,0,True,D044,,saturated
+cortex,PFC,HC,paired,False,Ast DPP10,50,52,27,25,True,,,supported
+cortex,PFC,HC,paired,False,Ast GRM3,50,82,42,40,True,,,supported
+cortex,PFC,HC,paired,False,Ast LUZP2,50,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,CA1 pyramidal cells,50,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,"CA2, CA3 pyramidal cells",50,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,CAMs,50,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,CPEC,50,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,DG granule cells,50,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,End,50,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Epd,50,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc AGBL1 GPC5,50,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc COBLL1 UST,50,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc COL25A1 SEMA3D,50,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc DLC1 SNTG2,50,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc GRIK1 CTXND1 (Subiculum),50,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc L2-3 CBLN2 LINC02306,50,16,9,7,True,,,supported
+cortex,PFC,HC,paired,False,Exc L3-4 RORB CUX2,50,8,5,3,True,,,supported
+cortex,PFC,HC,paired,False,Exc L3-5 RORB PLCH1,50,6,4,2,True,,,supported
+cortex,PFC,HC,paired,False,Exc L4-5 RORB GABRG1,50,10,6,4,True,,,supported
+cortex,PFC,HC,paired,False,Exc L4-5 RORB IL1RAPL2,50,10,6,4,True,,,supported
+cortex,PFC,HC,paired,False,Exc L5 ET,50,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc L5-6 RORB LINC02196,50,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc L5/6 IT Car3,50,2,2,0,True,D044,,saturated
+cortex,PFC,HC,paired,False,Exc L5/6 NP,50,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc L6 CT,50,4,3,1,True,,,supported
+cortex,PFC,HC,paired,False,Exc L6 THEMIS NFIA,50,18,10,8,True,,,supported
+cortex,PFC,HC,paired,False,Exc L6b,50,2,2,0,True,D031,,saturated
+cortex,PFC,HC,paired,False,Exc NRGN,50,28,15,13,True,,,supported
+cortex,PFC,HC,paired,False,Exc NXPH1 RNF220,50,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc RELN COL5A2,50,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc RELN GPC5,50,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc SOX11 NCKAP5,50,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc SV2C LINC02137,50,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc TOX3 INO80D,50,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc TOX3 POSTN,50,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc TOX3 TTC6,50,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc TRPC6 ANO2,50,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc VAT1L ERBB4,50,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc ZNF385D COL24A1,50,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Fib,50,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Inh ALCAM TRPM3,50,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Inh CUX2 MSR1,50,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Inh ENOX2 SPHKAP,50,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Inh FBN2 EPB41L4A,50,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Inh GPC5 RIT2,50,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Inh L1-6 LAMP5 CA13,50,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Inh L3-5 SST MAFB,50,2,2,0,True,D041,,saturated
+cortex,PFC,HC,paired,False,Inh L6 SST NPY,50,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Inh LAMP5 NRG1 (Rosehip),50,6,4,2,True,,,supported
+cortex,PFC,HC,paired,False,Inh LAMP5 RELN,50,2,2,0,True,D013,,saturated
+cortex,PFC,HC,paired,False,Inh MEIS2 FOXP2,50,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Inh PAX6 RELN,50,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Inh PTPRK FAM19A1,50,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Inh PVALB CA8 (Chandelier),50,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Inh PVALB HTR4,50,2,2,0,True,D030,,saturated
+cortex,PFC,HC,paired,False,Inh PVALB SULF1,50,8,5,3,True,,,supported
+cortex,PFC,HC,paired,False,Inh RYR3 TSHZ2,50,2,2,0,True,D030,,saturated
+cortex,PFC,HC,paired,False,Inh SGCD PDE3A,50,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Inh SORCS1 TTN,50,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Inh VIP ABI3BP,50,10,6,4,True,,,supported
+cortex,PFC,HC,paired,False,Inh VIP CLSTN2,50,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Inh VIP THSD7B,50,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Inh VIP TSHZ2,50,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Mic DUSP1,50,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Mic MKI67,50,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Mic P2RY12,50,86,44,42,True,,,supported
+cortex,PFC,HC,paired,False,Mic TPT1,50,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,OPC CEP112,50,2,2,0,True,D048,,saturated
+cortex,PFC,HC,paired,False,OPC DOCK5,50,90,46,44,True,,,supported
+cortex,PFC,HC,paired,False,OPC GPC5,50,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Oli OPALIN,50,94,48,46,True,,,supported
+cortex,PFC,HC,paired,False,Oli RASGRF1,50,10,6,4,True,,,supported
+cortex,PFC,HC,paired,False,Per,50,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,SMC,50,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,T cells,50,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Ast DCLK1,100,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Ast DPP10,100,14,8,6,True,,,supported
+cortex,PFC,HC,paired,False,Ast GRM3,100,58,30,28,True,,,supported
+cortex,PFC,HC,paired,False,Ast LUZP2,100,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,CA1 pyramidal cells,100,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,"CA2, CA3 pyramidal cells",100,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,CAMs,100,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,CPEC,100,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,DG granule cells,100,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,End,100,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Epd,100,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc AGBL1 GPC5,100,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc COBLL1 UST,100,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc COL25A1 SEMA3D,100,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc DLC1 SNTG2,100,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc GRIK1 CTXND1 (Subiculum),100,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc L2-3 CBLN2 LINC02306,100,8,5,3,True,,,supported
+cortex,PFC,HC,paired,False,Exc L3-4 RORB CUX2,100,6,4,2,True,,,supported
+cortex,PFC,HC,paired,False,Exc L3-5 RORB PLCH1,100,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc L4-5 RORB GABRG1,100,8,5,3,True,,,supported
+cortex,PFC,HC,paired,False,Exc L4-5 RORB IL1RAPL2,100,6,4,2,True,,,supported
+cortex,PFC,HC,paired,False,Exc L5 ET,100,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc L5-6 RORB LINC02196,100,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc L5/6 IT Car3,100,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc L5/6 NP,100,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc L6 CT,100,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc L6 THEMIS NFIA,100,8,5,3,True,,,supported
+cortex,PFC,HC,paired,False,Exc L6b,100,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc NRGN,100,4,3,1,True,,,supported
+cortex,PFC,HC,paired,False,Exc NXPH1 RNF220,100,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc RELN COL5A2,100,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc RELN GPC5,100,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc SOX11 NCKAP5,100,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc SV2C LINC02137,100,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc TOX3 INO80D,100,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc TOX3 POSTN,100,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc TOX3 TTC6,100,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc TRPC6 ANO2,100,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc VAT1L ERBB4,100,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Exc ZNF385D COL24A1,100,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Fib,100,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Inh ALCAM TRPM3,100,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Inh CUX2 MSR1,100,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Inh ENOX2 SPHKAP,100,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Inh FBN2 EPB41L4A,100,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Inh GPC5 RIT2,100,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Inh L1-6 LAMP5 CA13,100,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Inh L3-5 SST MAFB,100,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Inh L6 SST NPY,100,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Inh LAMP5 NRG1 (Rosehip),100,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Inh LAMP5 RELN,100,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Inh MEIS2 FOXP2,100,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Inh PAX6 RELN,100,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Inh PTPRK FAM19A1,100,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Inh PVALB CA8 (Chandelier),100,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Inh PVALB HTR4,100,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Inh PVALB SULF1,100,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Inh RYR3 TSHZ2,100,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Inh SGCD PDE3A,100,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Inh SORCS1 TTN,100,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Inh VIP ABI3BP,100,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Inh VIP CLSTN2,100,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Inh VIP THSD7B,100,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Inh VIP TSHZ2,100,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Mic DUSP1,100,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Mic MKI67,100,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Mic P2RY12,100,74,38,36,True,,,supported
+cortex,PFC,HC,paired,False,Mic TPT1,100,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,OPC CEP112,100,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,OPC DOCK5,100,74,38,36,True,,,supported
+cortex,PFC,HC,paired,False,OPC GPC5,100,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,Oli OPALIN,100,94,48,46,True,,,supported
+cortex,PFC,HC,paired,False,Oli RASGRF1,100,4,3,1,True,,,supported
+cortex,PFC,HC,paired,False,Per,100,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,SMC,100,0,0,0,False,,,missing
+cortex,PFC,HC,paired,False,T cells,100,0,0,0,False,,,missing
+microglia,nonAD,AD,independent,False,MG0,1,383,2,381,True,,,supported
+microglia,nonAD,AD,independent,False,MG1,1,416,2,414,True,,,supported
+microglia,nonAD,AD,independent,False,MG10,1,334,2,332,True,,,supported
+microglia,nonAD,AD,independent,False,MG11,1,292,2,290,True,,,supported
+microglia,nonAD,AD,independent,False,MG12,1,245,2,243,True,,,supported
+microglia,nonAD,AD,independent,False,MG2,1,347,2,345,True,,,supported
+microglia,nonAD,AD,independent,False,MG3,1,412,2,410,True,,,supported
+microglia,nonAD,AD,independent,False,MG4,1,363,2,361,True,,,supported
+microglia,nonAD,AD,independent,False,MG5,1,358,2,356,True,,,supported
+microglia,nonAD,AD,independent,False,MG6,1,212,2,210,True,,,supported
+microglia,nonAD,AD,independent,False,MG7,1,281,2,279,True,,,supported
+microglia,nonAD,AD,independent,False,MG8,1,291,2,289,True,,,supported
+microglia,nonAD,AD,independent,False,MG0,5,338,2,336,True,,,supported
+microglia,nonAD,AD,independent,False,MG1,5,378,2,376,True,,,supported
+microglia,nonAD,AD,independent,False,MG10,5,103,2,101,True,,,supported
+microglia,nonAD,AD,independent,False,MG11,5,56,2,54,True,,,supported
+microglia,nonAD,AD,independent,False,MG12,5,53,2,51,True,,,supported
+microglia,nonAD,AD,independent,False,MG2,5,277,2,275,True,,,supported
+microglia,nonAD,AD,independent,False,MG3,5,336,2,334,True,,,supported
+microglia,nonAD,AD,independent,False,MG4,5,285,2,283,True,,,supported
+microglia,nonAD,AD,independent,False,MG5,5,256,2,254,True,,,supported
+microglia,nonAD,AD,independent,False,MG6,5,75,2,73,True,,,supported
+microglia,nonAD,AD,independent,False,MG7,5,148,2,146,True,,,supported
+microglia,nonAD,AD,independent,False,MG8,5,149,2,147,True,,,supported
+microglia,nonAD,AD,independent,False,MG0,10,303,2,301,True,,,supported
+microglia,nonAD,AD,independent,False,MG1,10,343,2,341,True,,,supported
+microglia,nonAD,AD,independent,False,MG10,10,27,2,25,True,,,supported
+microglia,nonAD,AD,independent,False,MG11,10,19,2,17,True,,,supported
+microglia,nonAD,AD,independent,False,MG12,10,19,2,17,True,,,supported
+microglia,nonAD,AD,independent,False,MG2,10,233,2,231,True,,,supported
+microglia,nonAD,AD,independent,False,MG3,10,244,2,242,True,,,supported
+microglia,nonAD,AD,independent,False,MG4,10,202,2,200,True,,,supported
+microglia,nonAD,AD,independent,False,MG5,10,152,2,150,True,,,supported
+microglia,nonAD,AD,independent,False,MG6,10,34,2,32,True,,,supported
+microglia,nonAD,AD,independent,False,MG7,10,86,2,84,True,,,supported
+microglia,nonAD,AD,independent,False,MG8,10,66,2,64,True,,,supported
+microglia,nonAD,AD,independent,False,MG0,20,251,2,249,True,,,supported
+microglia,nonAD,AD,independent,False,MG1,20,261,2,259,True,,,supported
+microglia,nonAD,AD,independent,False,MG10,20,6,2,4,True,,,supported
+microglia,nonAD,AD,independent,False,MG11,20,5,2,3,True,,,supported
+microglia,nonAD,AD,independent,False,MG12,20,3,2,1,True,D165,,fragile
+microglia,nonAD,AD,independent,False,MG2,20,174,2,172,True,,,supported
+microglia,nonAD,AD,independent,False,MG3,20,136,2,134,True,,,supported
+microglia,nonAD,AD,independent,False,MG4,20,74,2,72,True,,,supported
+microglia,nonAD,AD,independent,False,MG5,20,40,2,38,True,,,supported
+microglia,nonAD,AD,independent,False,MG6,20,8,2,6,True,,,supported
+microglia,nonAD,AD,independent,False,MG7,20,43,2,41,True,,,supported
+microglia,nonAD,AD,independent,False,MG8,20,16,2,14,True,,,supported
+microglia,nonAD,AD,independent,False,MG0,50,136,2,134,True,,,supported
+microglia,nonAD,AD,independent,False,MG1,50,84,2,82,True,,,supported
+microglia,nonAD,AD,independent,False,MG10,50,0,0,0,False,,,missing
+microglia,nonAD,AD,independent,False,MG11,50,3,2,1,True,D318,,fragile
+microglia,nonAD,AD,independent,False,MG12,50,0,0,0,False,,,missing
+microglia,nonAD,AD,independent,False,MG2,50,68,2,66,True,,,supported
+microglia,nonAD,AD,independent,False,MG3,50,28,2,26,True,,,supported
+microglia,nonAD,AD,independent,False,MG4,50,5,2,3,True,D059,,fragile
+microglia,nonAD,AD,independent,False,MG5,50,3,1,2,False,,,missing
+microglia,nonAD,AD,independent,False,MG6,50,0,0,0,False,,,missing
+microglia,nonAD,AD,independent,False,MG7,50,9,2,7,True,,,supported
+microglia,nonAD,AD,independent,False,MG8,50,0,0,0,False,,,missing
+microglia,nonAD,AD,independent,False,MG0,100,37,2,35,True,,,supported
+microglia,nonAD,AD,independent,False,MG1,100,18,2,16,True,,,supported
+microglia,nonAD,AD,independent,False,MG10,100,0,0,0,False,,,missing
+microglia,nonAD,AD,independent,False,MG11,100,0,0,0,False,,,missing
+microglia,nonAD,AD,independent,False,MG12,100,0,0,0,False,,,missing
+microglia,nonAD,AD,independent,False,MG2,100,9,2,7,True,,,supported
+microglia,nonAD,AD,independent,False,MG3,100,3,2,1,True,D299,,fragile
+microglia,nonAD,AD,independent,False,MG4,100,0,0,0,False,,,missing
+microglia,nonAD,AD,independent,False,MG5,100,0,0,0,False,,,missing
+microglia,nonAD,AD,independent,False,MG6,100,0,0,0,False,,,missing
+microglia,nonAD,AD,independent,False,MG7,100,1,1,0,False,,,missing
+microglia,nonAD,AD,independent,False,MG8,100,0,0,0,False,,,missing
+microglia_single_batch,nonAD,AD,independent,True,MG0,1,340,16,324,True,,0.2966424991,supported
+microglia_single_batch,nonAD,AD,independent,True,MG1,1,371,16,355,True,,0.2827485945,supported
+microglia_single_batch,nonAD,AD,independent,True,MG10,1,295,16,279,True,,0.3195103541,supported
+microglia_single_batch,nonAD,AD,independent,True,MG11,1,252,15,237,True,,0.351050632,supported
+microglia_single_batch,nonAD,AD,independent,True,MG12,1,210,16,194,True,,0.3950073181,supported
+microglia_single_batch,nonAD,AD,independent,True,MG2,1,304,16,288,True,,0.3278790473,supported
+microglia_single_batch,nonAD,AD,independent,True,MG3,1,367,16,351,True,,0.286052499,supported
+microglia_single_batch,nonAD,AD,independent,True,MG4,1,320,16,304,True,,0.3052445646,supported
+microglia_single_batch,nonAD,AD,independent,True,MG5,1,316,16,300,True,,0.3001095301,supported
+microglia_single_batch,nonAD,AD,independent,True,MG6,1,179,15,164,True,,0.4099634119,supported
+microglia_single_batch,nonAD,AD,independent,True,MG7,1,244,16,228,True,,0.3459251847,supported
+microglia_single_batch,nonAD,AD,independent,True,MG8,1,261,15,246,True,,0.3144282764,supported
+microglia_single_batch,nonAD,AD,independent,True,MG0,5,295,15,280,True,,0.3096822831,supported
+microglia_single_batch,nonAD,AD,independent,True,MG1,5,333,16,317,True,,0.298574907,supported
+microglia_single_batch,nonAD,AD,independent,True,MG10,5,87,15,72,True,,0.4936491117,supported
+microglia_single_batch,nonAD,AD,independent,True,MG11,5,49,15,34,True,,0.6688713545,supported
+microglia_single_batch,nonAD,AD,independent,True,MG12,5,45,14,31,True,,0.4034955291,supported
+microglia_single_batch,nonAD,AD,independent,True,MG2,5,234,16,218,True,,0.3736064359,supported
+microglia_single_batch,nonAD,AD,independent,True,MG3,5,292,16,276,True,,0.3248500775,supported
+microglia_single_batch,nonAD,AD,independent,True,MG4,5,248,15,233,True,,0.3623973345,supported
+microglia_single_batch,nonAD,AD,independent,True,MG5,5,223,14,209,True,,0.3626839663,supported
+microglia_single_batch,nonAD,AD,independent,True,MG6,5,58,14,44,True,,0.6380989143,supported
+microglia_single_batch,nonAD,AD,independent,True,MG7,5,127,15,112,True,,0.3195768424,supported
+microglia_single_batch,nonAD,AD,independent,True,MG8,5,135,13,122,True,,0.4080989304,supported
+microglia_single_batch,nonAD,AD,independent,True,MG0,10,260,15,245,True,,0.3540382729,supported
+microglia_single_batch,nonAD,AD,independent,True,MG1,10,298,16,282,True,,0.3178179373,supported
+microglia_single_batch,nonAD,AD,independent,True,MG10,10,22,11,11,True,,0.7462871059,supported
+microglia_single_batch,nonAD,AD,independent,True,MG11,10,16,11,5,True,,0.8299933065,supported
+microglia_single_batch,nonAD,AD,independent,True,MG12,10,14,9,5,True,,0.5651941653,supported
+microglia_single_batch,nonAD,AD,independent,True,MG2,10,193,14,179,True,,0.364663415,supported
+microglia_single_batch,nonAD,AD,independent,True,MG3,10,210,16,194,True,,0.3389917823,supported
+microglia_single_batch,nonAD,AD,independent,True,MG4,10,178,14,164,True,,0.4198822037,supported
+microglia_single_batch,nonAD,AD,independent,True,MG5,10,131,14,117,True,,0.38828416,supported
+microglia_single_batch,nonAD,AD,independent,True,MG6,10,24,12,12,True,,0.7337993857,supported
+microglia_single_batch,nonAD,AD,independent,True,MG7,10,71,14,57,True,,0.3776926903,supported
+microglia_single_batch,nonAD,AD,independent,True,MG8,10,61,13,48,True,,0.5676950011,supported
+microglia_single_batch,nonAD,AD,independent,True,MG0,20,212,14,198,True,,0.3630165023,supported
+microglia_single_batch,nonAD,AD,independent,True,MG1,20,217,16,201,True,,0.3742508877,supported
+microglia_single_batch,nonAD,AD,independent,True,MG10,20,5,5,0,True,D087 D088,0.7637626158,saturated
+microglia_single_batch,nonAD,AD,independent,True,MG11,20,5,3,2,False,,1.0,confounded
+microglia_single_batch,nonAD,AD,independent,True,MG12,20,3,3,0,False,,1.0,confounded
+microglia_single_batch,nonAD,AD,independent,True,MG2,20,147,14,133,True,,0.4039903871,supported
+microglia_single_batch,nonAD,AD,independent,True,MG3,20,112,15,97,True,,0.4090899246,supported
+microglia_single_batch,nonAD,AD,independent,True,MG4,20,67,14,53,True,,0.4892615862,supported
+microglia_single_batch,nonAD,AD,independent,True,MG5,20,31,11,20,True,,0.6005206075,supported
+microglia_single_batch,nonAD,AD,independent,True,MG6,20,7,7,0,True,D330 D339,0.8062257748,saturated
+microglia_single_batch,nonAD,AD,independent,True,MG7,20,35,12,23,True,,0.6214222215,supported
+microglia_single_batch,nonAD,AD,independent,True,MG8,20,14,9,5,True,,0.5708992257,supported
+microglia_single_batch,nonAD,AD,independent,True,MG0,50,114,14,100,True,,0.4014210905,supported
+microglia_single_batch,nonAD,AD,independent,True,MG1,50,64,14,50,True,,0.4903510413,supported
+microglia_single_batch,nonAD,AD,independent,True,MG10,50,0,0,0,False,,,missing
+microglia_single_batch,nonAD,AD,independent,True,MG11,50,3,2,1,False,,1.0,confounded
+microglia_single_batch,nonAD,AD,independent,True,MG12,50,0,0,0,False,,,missing
+microglia_single_batch,nonAD,AD,independent,True,MG2,50,55,13,42,True,,0.4631048364,supported
+microglia_single_batch,nonAD,AD,independent,True,MG3,50,22,11,11,True,,0.6396021491,supported
+microglia_single_batch,nonAD,AD,independent,True,MG4,50,3,3,0,False,,1.0,confounded
+microglia_single_batch,nonAD,AD,independent,True,MG5,50,1,1,0,False,,,missing
+microglia_single_batch,nonAD,AD,independent,True,MG6,50,0,0,0,False,,,missing
+microglia_single_batch,nonAD,AD,independent,True,MG7,50,7,5,2,True,,0.5651941653,supported
+microglia_single_batch,nonAD,AD,independent,True,MG8,50,0,0,0,False,,,missing
+microglia_single_batch,nonAD,AD,independent,True,MG0,100,25,12,13,True,,0.7912448269,supported
+microglia_single_batch,nonAD,AD,independent,True,MG1,100,12,5,7,True,D228,0.5222329679,fragile
+microglia_single_batch,nonAD,AD,independent,True,MG10,100,0,0,0,False,,,missing
+microglia_single_batch,nonAD,AD,independent,True,MG11,100,0,0,0,False,,,missing
+microglia_single_batch,nonAD,AD,independent,True,MG12,100,0,0,0,False,,,missing
+microglia_single_batch,nonAD,AD,independent,True,MG2,100,7,4,3,False,,1.0,confounded
+microglia_single_batch,nonAD,AD,independent,True,MG3,100,1,1,0,False,,,missing
+microglia_single_batch,nonAD,AD,independent,True,MG4,100,0,0,0,False,,,missing
+microglia_single_batch,nonAD,AD,independent,True,MG5,100,0,0,0,False,,,missing
+microglia_single_batch,nonAD,AD,independent,True,MG6,100,0,0,0,False,,,missing
+microglia_single_batch,nonAD,AD,independent,True,MG7,100,1,1,0,False,,,missing
+microglia_single_batch,nonAD,AD,independent,True,MG8,100,0,0,0,False,,,missing

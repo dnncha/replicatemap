@@ -885,3 +885,33 @@ textarea {
     margin-top: 8px;
   }
 }
+button.strip {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 46px minmax(30px, 1fr) 25px 100px;
+  gap: 4px;
+  padding: 7px 5px;
+  text-align: left;
+  border-color: transparent;
+  margin: 3px 0;
+  font-weight: 400;
+}
+button.strip span:last-child {
+  text-align: right;
+  font-size: 12px;
+}
+button.strip.current {
+  border-color: var(--green);
+  background: #f3f9f4;
+  font-weight: 600;
+}
+button.strip b {
+  min-width: 0;
+}
+button.strip:hover {
+  border-color: var(--green);
+}
+button.strip span {
+  overflow-wrap: anywhere;
+  min-width: 0;
+}

@@ -26,12 +26,8 @@ const valid = () =>
       /^\d+$/.test($(id).value) &&
       Number.isSafeInteger(+$(id).value),
   );
-function calculate(data, config) {
-  return core.compare(data, {
-    ...config,
-    minimum: $("minimum").value,
-    target: $("target").value,
-  });
+function calculate(evaluate) {
+  return evaluate({ minimum: $("minimum").value, target: $("target").value });
 }
 const statuses = {
   missing: "Missing group",
@@ -93,6 +89,21 @@ function auditPanel(r) {
       }
     }
   }
+  if (adjusted && !paired() && status === "fragile") {
+    const shared = [...rows].find(([, v]) => v[0] && v[1]);
+    if (shared) {
+      const [batch, [x, y]] = shared;
+      const group =
+        x === 1 && y === 1
+          ? "each condition"
+          : esc(x === 1 ? report.a : report.b);
+      descriptions.fragile =
+        esc(batch) +
+        " is the only batch containing both conditions. Just one donor represents " +
+        group +
+        " in that batch.";
+    }
+  }
   const distribution = rows.size
     ? '<details open><summary>Retained profiles by batch</summary><div class="batchlist">' +
       [...rows]
@@ -122,6 +133,11 @@ function auditPanel(r) {
     risk +
     warning +
     distribution +
+    (r.audit.cramersV != null
+      ? "<p>Batch association · Cramér’s V = " +
+        r.audit.cramersV.toFixed(3) +
+        "</p><small>0 means equal group proportions across batches. 1 means complete separation. Values are rounded.</small>"
+      : "") +
     "<details><summary>Model details</summary><p>" +
     profiles +
     " profiles · rank " +
@@ -137,7 +153,7 @@ function auditPanel(r) {
     "</p></details></div>"
   );
 }
-function demo(kind) {
+function demo(kind, benchmark = false) {
   if (kind === "retina") return example();
   const islet = kind === "islets";
   const text = islet ? islets : simulation;
@@ -148,21 +164,22 @@ function demo(kind) {
     count: "cells",
     batch: "batch",
   };
-  $("minimum").value = 10;
+  $("minimum").value = benchmark ? 20 : 10;
   $("target").value = 3;
   load(
     {
       example: kind,
+      pin: benchmark ? "Proliferating_Alpha" : null,
       name: islet ? "islets.csv" : "simulation.csv",
       text,
       input: core.read(text, mapping),
     },
     {
       a: islet ? "ND" : "Control",
-      b: islet ? "T2D" : "Case",
+      b: benchmark ? "PD" : islet ? "T2D" : "Case",
       design: "independent",
     },
-    islet ? "Mast" : "Bridge",
+    benchmark ? "Proliferating_Alpha" : islet ? "Mast" : "Bridge",
   );
 }
 
@@ -171,7 +188,9 @@ function load(data, config, preferred) {
     throw Error(
       "Close this dialog and enter valid cell and donor thresholds first.",
     );
-  const next = calculate(data.input, config);
+  const evaluate = core.prepare(data.input, config);
+  const next = calculate(evaluate);
+  data.evaluate = evaluate;
   overview = next.ids.length > 5;
   current = data;
   report = next;
@@ -293,9 +312,9 @@ function tile(n, side) {
 function table() {
   const query = $("search").value.trim().toLowerCase(),
     filter = $("filter").value;
-  const pin = { retina: "RGC", simulation: "Bridge", islets: "Mast" }[
-    current.example
-  ];
+  const pin =
+    current.pin ||
+    { retina: "RGC", simulation: "Bridge", islets: "Mast" }[current.example];
   const ordered = current.example
     ? report.results
         .slice()
@@ -431,18 +450,15 @@ function inspect(r) {
   ].sort((a, b) => a - b);
   const bars = levels
     .map((k) => {
-      let x = 0,
-        y = 0,
-        together = 0;
-      for (const d of r.counts) {
-        if (d.x >= k) x++;
-        if (d.y >= k) y++;
-        if (d.x >= k && d.y >= k) together++;
-      }
-      const n = paired() ? together : Math.min(x, y);
+      const { n, audit } = current.evaluate.inspect(r.name, k, target);
+      const good = audit.status === "supported" && !audit.redundant;
       return (
-        '<div class="strip ' +
+        '<button class="strip ' +
         (k === minimum ? "current" : "") +
+        '" type="button" aria-pressed="' +
+        (k === minimum) +
+        '" data-minimum="' +
+        k +
         '"><span>≥ ' +
         fmt(k) +
         '</span><meter aria-label="Donor support" min="0" max="' +
@@ -451,7 +467,12 @@ function inspect(r) {
         n +
         '"></meter><b>' +
         n +
-        "</b></div>"
+        '</b><span class="' +
+        (good ? "met" : "below") +
+        '">' +
+        statuses[audit.status] +
+        (audit.redundant ? " *" : "") +
+        "</span></button>"
       );
     })
     .join("");
@@ -506,12 +527,22 @@ function inspect(r) {
     why +
     '<div class="rule"></div><h3>What if the cutoff changes?</h3><p>Cells required → ' +
     (paired() ? "complete pairs" : "smaller group size") +
-    "</p>" +
+    ". Select a cutoff to update the map.</p>" +
     bars +
     "<p>" +
     boundary +
     "</p>";
 }
+on("detail", (event) => {
+  const button = event.target.closest("[data-minimum]");
+  if (!button || !button.dataset.minimum) return;
+  const value = button.dataset.minimum;
+  $("minimum").value = value;
+  $("minimum").dispatchEvent(new Event("input"));
+  $("detail")
+    .querySelector('[data-minimum="' + value + '"]')
+    ?.focus({ preventScroll: true });
+});
 function step(id) {
   for (const name of ["entry", "columns", "comparison"])
     $(name).hidden = name !== id;
@@ -701,7 +732,7 @@ for (const id of ["minimum", "target"])
           "Enter whole numbers. Use ≥1 cell and ≥2 donors. Map shows previous settings.";
         return;
       }
-      report = calculate(current.input, report);
+      report = calculate(current.evaluate);
       render();
     },
     "input",
@@ -789,6 +820,16 @@ on("roster", () => save("decisions.csv", core.roster(report), "text/csv"));
 on("figure", () =>
   save("coverage.svg", coverageFigure(report), "image/svg+xml"),
 );
+on("sweep", () => {
+  const levels = [...new Set([1, 5, 10, 20, 50, 100, report.minimum])].sort(
+    (a, b) => a - b,
+  );
+  const chunks = levels.map((minimum, i) => {
+    const text = core.csv(current.evaluate({ minimum, target: report.target }));
+    return i ? text.slice(text.indexOf("\r\n") + 2) : text;
+  });
+  save("sensitivity.csv", chunks.join(""), "text/csv");
+});
 on("csv", () => save("summary.csv", core.csv(report), "text/csv"));
 on("json", () =>
   save(
@@ -800,6 +841,7 @@ on("json", () =>
 on("full", () =>
   save("donors.json", JSON.stringify(report, null, 2), "application/json"),
 );
-if (location.hash === "#batch") demo("simulation");
+if (location.hash === "#benchmark") demo("islets", true);
+else if (location.hash === "#batch") demo("simulation");
 else if (location.hash === "#islets") demo("islets");
 else example();

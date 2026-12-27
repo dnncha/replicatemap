@@ -39,13 +39,15 @@ async function run() {
           ),
         );
       await fit();
-      await page.fill("#minimum", "1");
+      await page.click('[data-minimum="1"]');
       await check("#detail", "3 / 3");
       await page.click("#map button:text-is('Bipolar-2')");
       await check("#detail", "1,384");
       await page.click("#batchDemo");
       await check("#detail", "Donor dependent");
       await check("#detail", "D5");
+      await check('[data-minimum="5"]', "Separable");
+      await check('[data-minimum="10"]', "Donor dependent");
       await check("#auditSummary", "2 of 3");
       await check("#map", "Confounded");
       await fit();
@@ -125,11 +127,44 @@ async function run() {
       );
       await page.reload();
       await check("#detail", "D5");
+      await check('[data-minimum="5"]', "Separable");
+      await check('[data-minimum="10"]', "Donor dependent");
       await page.click("#export");
       const roster = page.waitForEvent("download");
       await page.click("#roster");
       const details = fs.readFileSync(await (await roster).path(), "utf8");
       assert.ok(details.includes('"D5"') && details.includes('"below_cutoff"'));
+      await page.goto(
+        pathToFileURL(path.resolve("docs/index.html")).href + "#benchmark",
+      );
+      await page.reload();
+      await check("#detail", "P35");
+      await check("#detail", "V3 is the only batch");
+      await check("#detail", "Cramér’s V = 0.750");
+      await fit();
+      await check("#map", "4 / 3");
+      await page.click("#export");
+      const sweep = page.waitForEvent("download");
+      await page.click("#sweep");
+      const profiles = fs
+        .readFileSync(await (await sweep).path(), "utf8")
+        .trim()
+        .split("\r\n");
+      assert.equal(profiles.length, 1 + 6 * 14);
+      assert.ok(!profiles.join("").includes("P35"));
+      const example = profiles.filter((line) =>
+        line.includes('"Proliferating_Alpha"'),
+      );
+      assert.equal(example.length, 6);
+      assert.ok(
+        example.some(
+          (line) =>
+            line.includes('"20","3","Proliferating_Alpha"') &&
+            line.includes('"fragile"') &&
+            line.endsWith('"0.75"'),
+        ),
+      );
+      assert.deepEqual(errors, []);
       await page.close();
       console.log(width, "browser workflow passed");
     }

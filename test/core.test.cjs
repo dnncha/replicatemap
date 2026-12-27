@@ -211,3 +211,46 @@ test("donor roster distinguishes low, missing partner and retained profiles", ()
   for (const decision of ["retained", "incomplete_pair", "below_cutoff"])
     assert.equal(rows.filter((x) => x.includes(decision)).length, 2);
 });
+test("prepared independent batch summaries track ties and loss of the last shared batch", () => {
+  const text =
+    "d,c,k,n\na,A,x,20\nb,A,x,20\nc,B,x,15\nd,B,y,30\ne,A,y,10\nf,B,x,6";
+  const query = require("../docs/core.js").prepare(
+    read(text, { ...batchMap, count: "n" }),
+    { ...spec, design: "independent" },
+  );
+  for (const [minimum, rank, critical, status] of [
+    [11, 3, ["c"], "fragile"],
+    [16, 2, [], "confounded"],
+    [6, 3, [], "supported"],
+    [31, 0, [], "missing"],
+    [11, 3, ["c"], "fragile"],
+  ]) {
+    const row = query.inspect("All cells", minimum, 2);
+    assert.deepEqual(row, query({ minimum, target: 2 }).results[0]);
+    assert.equal(row.audit.rank, rank);
+    assert.equal(row.audit.status, status);
+    assert.deepEqual(row.audit.critical, critical);
+  }
+});
+test("a complete pair can lose only one donor as the cutoff rises", () => {
+  const query = require("../docs/core.js").prepare(dataset, config);
+  const row = query.inspect("RGC", 10, 3);
+  assert.deepEqual(row.audit.critical, ["D1"]);
+  assert.equal(row.audit.rank, 2);
+  assert.equal(query.inspect("RGC", 19, 3).audit.rank, 0);
+  assert.deepEqual(query.inspect("RGC", 1, 3).audit.critical, []);
+});
+test("batch association weights donors equally even with unequal cell counts", () => {
+  const data = read("d,c,k,n\na,A,x,1000\nb,B,x,10\nc,A,y,20\nd,B,y,50", {
+    ...batchMap,
+    count: "n",
+  });
+  const query = require("../docs/core.js").prepare(data, {
+    ...spec,
+    design: "independent",
+  });
+  assert.equal(query({ minimum: 10 }).results[0].audit.cramersV, 0);
+  assert.equal(query({ minimum: 11 }).results[0].audit.cramersV, 0.5);
+  assert.equal(query({ minimum: 21 }).results[0].audit.cramersV, 1);
+  assert.equal(query({ minimum: 100 }).results[0].audit.cramersV, null);
+});

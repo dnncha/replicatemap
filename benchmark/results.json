@@ -1,0 +1,265 @@
+{
+  "cramers_v": 102,
+  "engine": "146cd79eb5a8bfa8c1d80ec99dc45ed116a33fab9d2a287facf78d00c9295339",
+  "per_cohort": [
+    {
+      "supported": 39,
+      "missing": 58,
+      "saturated": 11
+    },
+    {
+      "supported": 67,
+      "missing": 15,
+      "fragile": 1,
+      "confounded": 1
+    },
+    {
+      "supported": 67,
+      "fragile": 4,
+      "saturated": 2,
+      "missing": 11
+    },
+    {
+      "supported": 66,
+      "missing": 14,
+      "fragile": 2,
+      "saturated": 1,
+      "confounded": 1
+    },
+    {
+      "supported": 62,
+      "fragile": 7,
+      "missing": 9
+    },
+    {
+      "supported": 74,
+      "saturated": 4,
+      "missing": 16,
+      "confounded": 2
+    },
+    {
+      "supported": 79,
+      "confounded": 1,
+      "saturated": 9,
+      "missing": 7
+    },
+    {
+      "supported": 74,
+      "saturated": 5,
+      "missing": 17
+    },
+    {
+      "supported": 234,
+      "missing": 203,
+      "saturated": 19
+    },
+    {
+      "supported": 55,
+      "fragile": 4,
+      "missing": 13
+    },
+    {
+      "supported": 50,
+      "saturated": 2,
+      "confounded": 5,
+      "missing": 14,
+      "fragile": 1
+    }
+  ],
+  "versions": {
+    "statsmodels": "0.15.0",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "pbcheck": "0.1.0",
+    "scipy": "1.18.1",
+    "anndata": "0.13.5"
+  },
+  "python": "3.12.15",
+  "node": "v24.22.1",
+  "platform": "x86_64",
+  "inputs": {
+    "docs/retina.csv": "bdd948eeaa8c1a5ebb71ecf17ceb78bb4982406359be805ebf4e07f43f485064",
+    "docs/islets.csv": "59884b5cea5c2e3821ee24122d820f047c47e95066d2d1995acf869e1a204bd6",
+    "benchmark/aging-human-skin.csv": "46729c4a698306713aa1c6b82134183c9e55bd898e5a22f93a6375de48ebd01e",
+    "benchmark/aging-brain.csv": "e3ae4c745b864907bab0d4bb104e803bbc07ae92617e8f7afc1cd625a8ebe7c6",
+    "benchmark/ad-multi-region.csv": "69b1fc5de9eb98af7f42d5ab23c660966a95c4df369453df971fe3b7cff3b631",
+    "benchmark/microglia-states.csv": "f85fd1362afd015f2809496b17e4e9791bcc93e39e1eda6e9f2c1abd07a7af78"
+  },
+  "cohorts": {
+    "0": [
+      "retina",
+      18,
+      8217
+    ],
+    "1": [
+      "islets",
+      14,
+      166303
+    ],
+    "2": [
+      "islets",
+      14,
+      168096
+    ],
+    "3": [
+      "islets",
+      14,
+      157357
+    ],
+    "4": [
+      "skin",
+      13,
+      15457
+    ],
+    "5": [
+      "mouse",
+      16,
+      43922
+    ],
+    "6": [
+      "mouse",
+      16,
+      60176
+    ],
+    "7": [
+      "mouse",
+      16,
+      40988
+    ],
+    "8": [
+      "cortex",
+      76,
+      476136
+    ],
+    "9": [
+      "microglia",
+      12,
+      66594
+    ],
+    "10": [
+      "microglia_single_batch",
+      12,
+      54827
+    ]
+  },
+  "designs": 1326,
+  "nonempty": 1005,
+  "critical": 95,
+  "candidate_deletions": 1835,
+  "all_deletions": 30861,
+  "basic": 127,
+  "basic_cells": 773720,
+  "status": {
+    "saturated": 53,
+    "supported": 867,
+    "missing": 56,
+    "fragile": 19,
+    "confounded": 10
+  },
+  "timing_ms": {
+    "current": [
+      0.49754799999999477,
+      0.5331049999999777,
+      2.3275289999999984,
+      0.7750819999999976,
+      0.46250200000000063,
+      0.5096210000000099,
+      0.595532999999989,
+      0.6183660000000089,
+      0.591856000000007
+    ],
+    "old": [
+      76.89474800000005,
+      69.77837,
+      89.06995500000005,
+      73.69478499999991,
+      52.41468099999997,
+      52.06563200000005,
+      52.5396760000001,
+      55.58826400000021,
+      66.91887799999995
+    ],
+    "including_index": [
+      11.182174999999972,
+      19.208317999999963,
+      13.43607400000002,
+      24.13485700000001,
+      12.772833999999989,
+      9.600392,
+      23.492065000000025,
+      9.711671999999965,
+      14.774617999999975
+    ],
+    "numpy_grouped": [
+      10.6613,
+      12.6717,
+      10.8056,
+      11.6792,
+      11.5704,
+      12.2878,
+      11.0779,
+      10.9764,
+      9.9832
+    ],
+    "statsmodels": [
+      282.5589,
+      260.7675,
+      247.8818,
+      252.8234,
+      256.0697,
+      270.1176,
+      266.1343,
+      258.234,
+      271.6478
+    ],
+    "limma": [
+      138.0,
+      136.0,
+      136.0,
+      124.0,
+      132.0,
+      138.0,
+      143.0,
+      144.0,
+      138.0
+    ],
+    "pbcheck": [
+      2102.7388,
+      2061.2458,
+      2058.2154,
+      2162.6551,
+      2193.3502,
+      2176.4381,
+      2220.507
+    ],
+    "csv_replicatemap": [
+      1006.0980909999998,
+      1007.0412020000003,
+      966.6881060000005,
+      911.820001,
+      1004.2582899999998,
+      1013.8979410000002,
+      1025.4773969999997
+    ],
+    "csv_pbcheck": [
+      3763.5148,
+      3803.4182,
+      3837.9849,
+      3643.742,
+      3428.2086,
+      3537.7689,
+      3346.1165
+    ]
+  },
+  "medians": {
+    "current": 0.591856000000007,
+    "old": 66.91887799999995,
+    "including_index": 13.43607400000002,
+    "numpy_grouped": 11.0779,
+    "statsmodels": 260.7675,
+    "limma": 138.0,
+    "pbcheck": 2162.6551,
+    "csv_replicatemap": 1006.0980909999998,
+    "csv_pbcheck": 3643.742
+  }
+}

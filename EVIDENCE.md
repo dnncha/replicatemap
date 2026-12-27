@@ -1,5 +1,7 @@
 # Why donor coverage?
 
+For the 1.2 release, see [head-to-head timings and agreement across six public datasets](benchmark/README.md).
+
 We compared opportunities on the consequence of an error, the gap left by current tools, the minimum data a researcher would have to share and whether a first release could be checked against public evidence. This was a review of documented capabilities, followed by a computational comparison of counting rules. It was not a user study or a head-to-head software benchmark.
 
 | Opportunity | Existing work | Decision |
@@ -65,4 +67,4 @@ diff docs/islets.csv derived-islets.csv
 
 ### Reproduce
 
-Run [the validation script](scripts/validate.py) with Python 3.11, NumPy 2.2.6, a single OpenBLAS thread and Node.js. The seed is 9017. See [Methods](METHODS.md) for commands and model scope. No expression matrix is used. We have not conducted a prospective usability study or established superiority over all other tools.
+Run [the validation script](scripts/validate.py) with Python 3.11, NumPy 2.2.6, a single OpenBLAS thread and Node.js. The seed is 9017. See [Methods](METHODS.md) for commands and model scope. No expression matrix is used. The 1.1 validation did not measure relative speed. We have not conducted a prospective usability study.
