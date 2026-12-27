@@ -45,6 +45,15 @@ async function run() {
       await check("#detail", "3 / 3");
       await page.click("#map button:text-is('Bipolar-2')");
       await check("#detail", "1,384");
+      if (width === 390) {
+        await page.click("#backTable");
+        await page.click('[data-sort="name"]');
+        assert.equal(
+          await page.locator("tbody tr:first-child button").innerText(),
+          "Amacrine",
+        );
+        await page.click("#view");
+      }
       await page.click('[data-sort="cells"]');
       assert.equal(
         await page.locator("tbody tr:first-child button").innerText(),
