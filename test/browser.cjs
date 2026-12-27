@@ -1,0 +1,115 @@
+const { chromium } = require("playwright");
+const assert = require("node:assert/strict");
+const path = require("node:path");
+const fs = require("node:fs");
+const { pathToFileURL } = require("node:url");
+async function run() {
+  const browser = await chromium.launch({ args: ["--no-sandbox"] });
+  try {
+    for (const width of [1366, 390]) {
+      const page = await browser.newPage({ viewport: { width, height: 900 } });
+      page.setDefaultTimeout(4000);
+      const errors = [];
+      page.on("pageerror", (e) => errors.push(e.message));
+      page.on("request", (r) => {
+        if (/^https?:/.test(r.url())) errors.push(r.url());
+      });
+      await page.goto(pathToFileURL(path.resolve("docs/index.html")).href);
+      assert.deepEqual(errors, []);
+      const check = async (id, s) =>
+        assert.ok(
+          (await page.innerText(id)).includes(s),
+          await page.innerText(id),
+        );
+      await check("#outcome", "6 of 18");
+      await check("#detail", "1 / 3");
+      if (process.env.SHOTS)
+        console.log(
+          "SHOT" +
+            width +
+            " " +
+            (await page.screenshot({ type: "jpeg", quality: 70 })).toString(
+              "base64",
+            ),
+        );
+      const fit = async () =>
+        assert.ok(
+          await page.evaluate(
+            () => document.documentElement.scrollWidth <= innerWidth,
+          ),
+        );
+      await fit();
+      await page.fill("#minimum", "1");
+      await check("#detail", "3 / 3");
+      await page.click("#map button:text-is('Bipolar-2')");
+      await check("#detail", "1,384");
+      await page.click("#paste");
+      await page.fill(
+        "#raw",
+        "donor,condition,cell_type,cells\nD,A,x,20\nE,B,x,40\nF,B,<img>,12",
+      );
+      await page.click("#next");
+      await page.click("#review");
+      await page.selectOption("#design", "paired");
+      await page.click("#apply");
+      await check("#error", "No donor IDs");
+      await page.selectOption("#design", "independent");
+      await page.click("#apply");
+      await check("#subtitle", "72 cells");
+      await fit();
+      await page.fill("#search", "<img");
+      await check("#map", "<img>");
+      assert.equal(await page.locator("#map img").count(), 0);
+      await page.click("#export");
+      const download = page.waitForEvent("download");
+      await page.click("#json");
+      const saved = JSON.parse(
+        fs.readFileSync(await (await download).path(), "utf8"),
+      );
+      assert.equal(saved.results.length, 2);
+      assert.ok(!saved.ids);
+      const figure = page.waitForEvent("download");
+      await page.click("#figure");
+      const svg = fs.readFileSync(await (await figure).path(), "utf8");
+      assert.ok(svg.includes("&lt;img&gt;") && !svg.includes("<img>"));
+      assert.ok(
+        await page.evaluate(
+          (text) =>
+            !new DOMParser()
+              .parseFromString(text, "image/svg+xml")
+              .querySelector("parsererror"),
+          svg,
+        ),
+      );
+      await page.keyboard.press("Escape");
+      await page.click("#reset");
+      await page.click("#paste");
+      await page.fill("#raw", "donor,condition,n\nD,A,30\nD,B,30");
+      await page.click("#next");
+      await page.selectOption("#unit", "counts");
+      await page.click("#review");
+      await check("#error", "column containing");
+      await page.selectOption("#unit", "cells");
+      await page.click("#review");
+      await page.selectOption("#design", "paired");
+      await page.click("#apply");
+      await check("#subtitle", "2 cells");
+      await page.click("#reset");
+      await page.click("#paste");
+      await page.setInputFiles("#file", "docs/retina.csv");
+      await page.click("#review");
+      await page.selectOption("#design", "paired");
+      await page.click("#apply");
+      await check("#outcome", "6 of 18");
+      assert.deepEqual(errors, []);
+      await page.close();
+      console.log(width, "browser workflow passed");
+    }
+  } finally {
+    await browser.close();
+  }
+}
+run().catch((e) => {
+  console.error(e);
+  process.exitCode = 1;
+});

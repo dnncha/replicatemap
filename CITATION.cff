@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite the software version and the original source of any example data."
+title: "ReplicateMap"
+version: "1.0.0"
+license: MIT
+authors:
+  - name: "ReplicateMap contributors"
+repository-code: "https://github.com/dnncha/replicatemap"
+url: "https://dnncha.github.io/replicatemap/"
